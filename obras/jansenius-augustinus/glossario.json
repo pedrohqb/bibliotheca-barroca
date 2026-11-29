@@ -1264,5 +1264,17 @@
     "formas": ["difficultas", "difficultatem", "difficultate", "difficultatis"],
     "pt": ["dificuldade"],
     "nota": "\"Dificuldade\": no par agostiniano *ignorantia et difficultas* (*De libero arbitrio* III, 18), as duas penas do pecado que tiram a liberdade para o bem; Jansênio identifica a *difficultas* com a concupiscência, que Agostinho também chama *necessitas* (livro I do *De gratia Christi*, cap. 7). No sentido corrente de dificuldade de uma questão (*ad multas difficultates penetrandas*), a mesma palavra."
+  },
+  {
+    "lema": "congruitas",
+    "formas": ["congruitas", "congruitatis", "congruitatem", "congruitate"],
+    "pt": ["congruidade"],
+    "nota": "\"Congruidade\": a conveniência de uma coisa (vocação, palavra, sinal, graça) com as disposições de quem a recebe; termo dos congruístas (Suárez, Belarmino), que Jansênio restringe, em Agostinho, à vocação externa (livro II do *De gratia Christi Salvatoris*, cap. 32). O adjetivo *congruus* fica \"côngruo\"; o verbo *congruere*, \"convir\"; *incongruentia*, \"incongruência\". Forma já usada em t3-gc1-17, t3-gc3-03 e t3-gc10-07; distinta de *congruentia*, \"congruência\"."
+  },
+  {
+    "lema": "vocatio congrua",
+    "formas": ["vocatio congrua", "vocationis congruae", "vocationem congruam", "vocatione congrua", "congrua vocatio", "congruae vocationis", "congruam vocationem", "congrua vocatione"],
+    "pt": ["vocação côngrua"],
+    "nota": "\"Vocação côngrua\": a vocação ajustada aos afetos de quem é chamado (*Ad Simplicianum* I,2,13: *congruenter vocati*); para Jansênio, congruência da vocação externa, não da graça interna (livro II do *De gratia Christi Salvatoris*, cap. 32)."
   }
 ]
