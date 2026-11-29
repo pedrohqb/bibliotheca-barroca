@@ -44,7 +44,15 @@ Porque Jansênio conhecia Agostinho como poucos, e as suas citações, longas e 
 
 ## Onde estão as cinco proposições
 
-A completar depois da tradução: para cada proposição, os capítulos do *Augustinus* em que a doutrina correspondente é exposta, com link. A primeira está quase literalmente no tomo III, *De gratia Christi Salvatoris*, livro III, cap. 13 (a conferir no texto transcrito: `t3-gc3-13`); as outras quatro resumem doutrina espalhada pelos tomos II e III.
+Só a primeira está quase literalmente no livro. As outras quatro resumem doutrina que Jansênio expõe com outras palavras, às vezes com matizes que a fórmula da bula não guarda. Cada lugar indicado traz no site uma nota "Proposição condenada" com o texto da bula.
+
+1. **Mandamentos impossíveis aos justos.** Tomo III, *De gratia Christi Salvatoris*, livro III, cap. 13 (`t3-gc3-13`): os corolários dos §§ 11 a 15 e o resumo do § 73, de onde a proposição parece ter sido tirada. Vizinhos: caps. 10, 14, 15 e 17 do mesmo livro.
+2. **Nunca se resiste à graça interior.** Tomo III, livro II, caps. 24 e 25 (`t3-gc2-24`, `t3-gc2-25`): a graça medicinal que "tira toda a resistência" da vontade e nunca fica sem o seu efeito; também o livro III, cap. 1 (`t3-gc3-01`), e o livro IV, cap. 6 (`t3-gc4-06`), sobre a deleitação vitoriosa. O matiz está no livro II, cap. 27 (`t3-gc2-27`), e no livro VIII, cap. 2 (`t3-gc8-02`).
+3. **Basta a liberdade de coação para o mérito.** Tomo III, livro VI, cap. 6 (`t3-gc6-06`), sobre as duas necessidades, e cap. 24, § 11 (`t3-gc6-24`), o lugar mais próximo da letra; os caps. 35 a 38 do mesmo livro e o livro VII, cap. 14 (`t3-gc7-14`). No tomo II, *De statu naturae lapsae*, livro IV, caps. 19 e 25 (`t2-nl4-19`, `t2-nl4-25`).
+4. **O erro dos semipelagianos.** Tomo I, *De haeresi Pelagiana*, livro VIII (a história dos semipelagianos), cap. 6 (`t1-hp8-06`, § 47: o erro dos massilienses está numa graça cujo uso ou abuso fica ao arbítrio de cada um); também os caps. 3, 8, 9, 11 e 20 do mesmo livro (`t1-hp8-…`), que aproximam essa graça da graça suficiente dos modernos.
+5. **Cristo não morreu por todos sem exceção.** Tomo III, livro III, cap. 21 (`t3-gc3-21`, §§ 43 e 78), e cap. 20 (`t3-gc3-20`); no tomo I, a mesma tese entre os massilienses (`t1-hp8-03`, `t1-hp8-23`).
+
+Os links para os capítulos entram quando a página de apresentação for montada no site.
 
 ---
 
@@ -55,5 +63,5 @@ A completar depois da tradução: para cada proposição, os capítulos do *Augu
 - *Catecismo*: conferir a redação portuguesa oficial dos §§ 405, 605, 1993 e 2002.
 - Trento, sessão VI, cânon 4: conferir a redação.
 - Submissão de Jansênio à Santa Sé no testamento: conferir no texto do testamento, que está no início do tomo I do PDF.
-- Proposição 1 em `t3-gc3-13`: conferir no latim transcrito.
+- Proposição 1 em `t3-gc3-13`, § 73: conferida no latim transcrito (transcrição ainda provisória). Qualificações das cinco proposições nas notas e acima: conferir no DH 2001–2005.
 - Juristas: o vínculo de Domat com Port-Royal e Pascal e o fundamento agostiniano das *Lois civiles* (o *Traité des lois*); a proximidade de Pothier com o jansenismo (atribuição corrente, a conferir); o papel de Le Paige e de Camus; a passagem de Domat e Pothier ao *Code civil* e daí ao direito brasileiro (Teixeira de Freitas, Código de 1916). Referência para o século XVIII: Dale Van Kley, *The Religious Origins of the French Revolution* (1996) e Catherine Maire, *De la cause de Dieu à la cause de la Nation* (1998).
