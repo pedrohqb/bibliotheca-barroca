@@ -63,5 +63,6 @@ Os links para os capítulos entram quando a página de apresentação for montad
 - *Catecismo*: conferir a redação portuguesa oficial dos §§ 405, 605, 1993 e 2002.
 - Trento, sessão VI, cânon 4: conferir a redação.
 - Submissão de Jansênio à Santa Sé no testamento: conferir no texto do testamento, que está no início do tomo I do PDF.
-- Proposição 1 em `t3-gc3-13`, § 73: conferida no latim transcrito (transcrição ainda provisória). Qualificações das cinco proposições nas notas e acima: conferir no DH 2001–2005.
+- Proposição 1 em `t3-gc3-13`, § 73: conferida no latim transcrito (transcrição ainda provisória).
+- Qualificações das cinco proposições nas notas: conferidas em 29/11 com a tradução inglesa do Denzinger (*The Sources of Catholic Dogma*, 1957, Dz 1092–1096) e, para a 5.ª, com o latim parcial de Schaff (*Creeds of Christendom* I, § 27). Falta conferir no DH latino a letra das proposições citada nas notas (sobretudo a 2.ª e o *hominibus* da 5.ª, que Schaff não traz).
 - Juristas: o vínculo de Domat com Port-Royal e Pascal e o fundamento agostiniano das *Lois civiles* (o *Traité des lois*); a proximidade de Pothier com o jansenismo (atribuição corrente, a conferir); o papel de Le Paige e de Camus; a passagem de Domat e Pothier ao *Code civil* e daí ao direito brasileiro (Teixeira de Freitas, Código de 1916). Referência para o século XVIII: Dale Van Kley, *The Religious Origins of the French Revolution* (1996) e Catherine Maire, *De la cause de Dieu à la cause de la Nation* (1998).
