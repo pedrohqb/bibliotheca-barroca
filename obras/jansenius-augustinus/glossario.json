@@ -1216,5 +1216,17 @@
     "formas": ["documentum", "documenta"],
     "pt": ["lição", "lições"],
     "nota": "\"Lição\": o ensinamento que os eleitos tiram da sorte dos réprobos (*documenta gratitudinis, humilitatis*), não o \"documento\" escrito; Agostinho, *Ad Simplicianum* I, q. 2 (*non solum adjutorium, sed etiam documentum*). Graça de Cristo, livro X, caps. 13 e 14."
+  },
+  {
+    "lema": "meritum de condigno",
+    "formas": ["meritum de condigno", "merita de condigno", "de condigno"],
+    "pt": ["mérito de condigno", "méritos de condigno"],
+    "nota": "Termo escolástico: mérito por justiça, em proporção com a recompensa, oposto ao *meritum de congruo*, \"mérito de côngruo\". Mantém-se a fórmula técnica. Graça de Cristo, livro IX, cap. 25."
+  },
+  {
+    "lema": "propitiatio",
+    "formas": ["propitiatio", "propitiationis", "propitiationem", "propitiatione"],
+    "pt": ["propiciação"],
+    "nota": "\"Propiciação\": Cristo como vítima que aplaca o Pai pelos pecados (1Jo 2,2, *ipse est propitiatio pro peccatis nostris*); *propitiator*, \"propiciador\"; *hostia propitiatoria*, \"vítima propiciatória\". Ao lado de *redemptio* (\"redenção\") e *pretium* (\"preço\"), na discussão de por quem Cristo morreu (livro III do *De gratia Christi Salvatoris*, cap. 21)."
   }
 ]
