@@ -194,8 +194,8 @@ O mesmo esfregam sem disfarce os modernos: *Não quis*, diz Léssio, *dar uma ab
 @n Continua a citação de Léssio. Alusões a Ef 5,15-16 (*videte quomodo caute ambuletis... redimentes tempus*) e Fl 2,12 (*cum metu et tremore vestram salutem operamini*). *Otiosae*: "ociosas", palavra que Jansênio retoma nas notas XXV e XXVIII.
 
 @s38
-Com essas palavras ele indica tacitamente que, de outro modo, aquelas advertências da Escritura não seriam feitas com razão, se a natureza não despertasse a si mesma; e não repara que esses despertares da natureza, e as solicitudes, e os temores são uma das primeiras e principais obras da graça que previne a vontade.
-@n *Praevenientis*: "que previne", na forma do glossário (*praeveniens*).
+Com essas palavras ele indica tacitamente que, de outro modo, aquelas advertências da Escritura não seriam feitas com razão, se a natureza não despertasse a si mesma; e não repara que essas excitações da natureza, e as solicitudes, e os temores são uma das primeiras e principais obras da graça que previne a vontade.
+@n *Excitationes*: "excitações", na forma do glossário (o verbo *excitare* vai acima como "despertar"). *Praevenientis*: "que previne", na forma do glossário (*praeveniens*).
 
 @s39
 Daí resulta que, onde ele próprio julga despertar a natureza para cooperar com a graça, a graça, ao contrário, prevenindo a natureza adormecida e sonolenta, a desperta para cooperar. Ninguém que entendesse a graça usaria jamais palavras desse gênero, a não ser que julgasse ter ficado na natureza algo que ele próprio, por sua diligência, despertasse para a graça.

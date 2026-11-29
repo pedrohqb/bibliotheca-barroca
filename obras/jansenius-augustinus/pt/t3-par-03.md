@@ -297,7 +297,7 @@ Coisas que superam sem comparação tudo o que puderam as forças da liberdade �
 @n *Gratis Christus mortuus est*: Gl 2,21 ("Cristo morreu em vão").
 
 @s65
-Pois o livre-arbítrio poderia, por si mesmo, com o só auxílio antigo *sem o qual não*, não só operar retamente, mas também levantar-se do próprio pecado, conforme aquilo de são Próspero, fundado nesse princípio imóvel de Agostinho: *Pois, se ainda agora permanecesse ileso aquele vigor em que a natureza foi inocente, a sua vontade poderia reconciliar cada um com Deus e absolvê-lo da pena; Cristo, morrendo, teria expiado a morte em vão; e o sangue do Cordeiro não tiraria o pecado do mundo* etc. E por que não? *Porque a sabedoria sã, a fé sã, o arbítrio são, a mente livre de doença levariam uma vida justa pela participação nos bens supremos.*
+Pois o livre-arbítrio poderia, por si mesmo, com o só auxílio antigo *sem o qual não*, não só operar retamente, mas também levantar-se do próprio pecado, conforme aquilo de são Próspero, fundado nesse princípio imóvel de Agostinho: *Pois, se ainda agora permanecesse ileso aquele vigor em que a natureza foi inocente, a sua vontade poderia reconciliar cada um com Deus e absolvê-lo da pena; Cristo, morrendo, teria expiado a morte em vão; e o sangue do Cordeiro não tiraria o pecado do mundo* etc. E por que não? *Porque a sabedoria sã, a fé sã, o arbítrio são, a mente livre de enfermidade levariam uma vida justa pela participação nos bens supremos.*
 @n Margem: Próspero, poema *De ingratis*, cap. 32 (leitura duvidosa). Os versos são vertidos em prosa. *Summorum participatu*: "pela participação nos [bens] supremos", ou "no Sumo".
 
 @s66
@@ -394,7 +394,7 @@ E de novo: *Que perseverar ou não perseverar fosse deixado ao seu livre-arbítr
 @n Margens: cap. 12; ibidem [*De correptione et gratia*]. *Committeretur arbitrium*: lit. "confiasse-se o arbítrio de perseverar".
 
 @s88
-Francisco Suárez ensina isso mesmo expressamente, atribuindo o mesmo modo de operar aos auxílios com que agora somos ajudados e àqueles com que foram ajudados os anjos e Adão. A uns e a outros, com efeito, atribui uma *graça suficiente* para que possam perseverar, e uma *côngrua* (que ele chama eficaz) pela qual perseveram em ato; pela *congruência*, bem entendido, *do auxílio em ordem ao bom uso previsto do livre-arbítrio*, como ele diz, e como costuma explicar em toda parte a congruência, ou eficácia, também nos homens decaídos.
+Francisco Suárez ensina isso mesmo expressamente, atribuindo o mesmo modo de operar aos auxílios com que agora somos ajudados e àqueles com que foram ajudados os anjos e Adão. A uns e a outros, com efeito, atribui uma *graça suficiente* para que possam perseverar, e uma *côngrua* (que ele chama eficaz) pela qual perseveram em ato; pela *congruidade*, bem entendido, *do auxílio em ordem ao bom uso previsto do livre-arbítrio*, como ele diz, e como costuma explicar em toda parte a congruidade, ou eficácia, também nos homens decaídos.
 @n Margem: "vejam-se amplamente os mesmos gêneros de auxílios quanto ao modo de operar, *De gratia*, l. 10, último capítulo".
 
 @p
@@ -783,8 +783,8 @@ Pois Pelágio foi refutado por Agostinho e pelos Padres porque, negando-a, supri
 @n Margens: (a) os Padres do Concílio de Cartago, na carta a Inocêncio; (b) os Padres do Concílio de Milevi a Inocêncio; (c) ibid.; (d) ibid.; (e) *Epist.* 95 a Inocêncio (a carta dos cinco bispos, *Epist.* 177 na numeração dos Maurinos, a conferir); (f) ibid.; (g) os Padres do Concílio de Cartago; (h) Rm 7[,24-25]. A margem interna corta as últimas palavras (*hoc est*, *hujus*), restituídas pelo sentido.
 
 @s179
-Ora, essa graça não é aquela graça suficiente de que também o primeiro homem e os anjos precisaram quando eram criados na excelência daquela primeira dignidade; mas é a graça medicinal, pela qual somos curados e libertados pelo Salvador das feridas infligidas ao livre-arbítrio. Essa graça difere daquela suficiente na mesma proporção em que a moléstia difere da doença.
-@n *Quantum morbus ab aegritudine*: a frase, como impressa, opõe *morbus* e *aegritudo*, que são quase sinônimos; o sentido esperado seria "quanto a doença difere da saúde". Pode haver erro da impressão (*aegritudine* por *sanitate*?), ou Jansênio distingue a doença grave (*morbus*) de uma indisposição (*aegritudo*); mantém-se o texto; *aegritudo* vai na forma do glossário ("doença") e *morbus* por "moléstia". Ponto a conferir.
+Ora, essa graça não é aquela graça suficiente de que também o primeiro homem e os anjos precisaram quando eram criados na excelência daquela primeira dignidade; mas é a graça medicinal, pela qual somos curados e libertados pelo Salvador das feridas infligidas ao livre-arbítrio. Essa graça difere daquela suficiente na mesma proporção em que a enfermidade difere da doença.
+@n *Quantum morbus ab aegritudine*: a frase, como impressa, opõe *morbus* e *aegritudo*, que são quase sinônimos; o sentido esperado seria "quanto a doença difere da saúde". Pode haver erro da impressão (*aegritudine* por *sanitate*?), ou Jansênio distingue a doença grave (*morbus*) de uma indisposição (*aegritudo*); mantém-se o texto; *aegritudo* vai na forma do glossário ("doença") e *morbus* por "enfermidade", como na nota do glossário a *aegritudo*. Ponto a conferir.
 
 @s180
 Assim, ninguém pode livrar-se do erro pelagiano pela confissão de nenhuma graça, seja o concurso de Deus, seja a graça habitual, seja a suficiente e côngrua, seja a *sem a qual não*, seja qualquer outra, a não ser que confesse necessária para cada ato aquela graça que não foi dada nem a Adão nem aos anjos, como a sãos, mas que foi revelada e dada ao arbítrio dos homens decaídos, como doente e cativo e escravo sob o domínio do pecado, isto é, da concupiscência, para curá-lo, redimi-lo e libertá-lo pela cruz e morte de Jesus Cristo Salvador.
@@ -823,7 +823,7 @@ NOTA LIX. *Reconhecem igualmente o mérito no início da fé; aqueles a contrago
 @p
 
 @s189
-Há ainda outros pontos de doutrina em que massilienses e modernos ou são de todo iguais, ou, se em algo discrepam, estes superam muito aqueles pela enormidade do desvio. Uns e outros, com efeito, reconhecem mérito no início da fé, que atribuem à vontade livre com a graça *potencial* de Adão, ou *sem a qual não*. Pois aqueles dizem que *é conveniente à virtude que, pelo mérito com que tiverem querido e crido poder ser curados da sua doença, alcancem tanto o crescimento da própria fé quanto o efeito de toda a sua saúde.* Disso se podem ver vários testemunhos na mesma carta.
+Há ainda outros pontos de doutrina em que massilienses e modernos ou são de todo iguais, ou, se em algo discrepam, estes superam muito aqueles pela enormidade do desvio. Uns e outros, com efeito, reconhecem mérito no início da fé, que atribuem à vontade livre com a graça *potencial* de Adão, ou *sem a qual não*. Pois aqueles dizem que *é conveniente à virtude que, pelo mérito com que tiverem querido e crido poder ser curados da sua enfermidade, alcancem tanto o crescimento da própria fé quanto o efeito de toda a sua saúde.* Disso se podem ver vários testemunhos na mesma carta.
 @n *Exorbitationis*: "desvio", saída da órbita.
 
 @p
