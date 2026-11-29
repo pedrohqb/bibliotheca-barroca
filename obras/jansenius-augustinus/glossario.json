@@ -1150,5 +1150,11 @@
     "formas": ["indifferentia contradictionis", "indifferentiae contradictionis", "indifferentiam contradictionis"],
     "pt": ["indiferença de contradição"],
     "nota": "\"Indiferença de contradição\": no vocabulário escolástico, a de agir ou não agir (querer ou não querer), distinta da indiferença de contrariedade, entre opostos (*ad bonum et malum*). Livro VIII da *Gratia Christi*, cap. 9."
+  },
+  {
+    "lema": "concordia",
+    "formas": ["concordia", "concordiae", "concordiam"],
+    "pt": ["concórdia"],
+    "nota": "\"Concórdia\": o acordo entre a graça e o livre-arbítrio (*concordia gratiae et liberi arbitrii*), tema do livro VIII do *De gratia Christi Salvatoris*; o verbo *conciliare* fica \"conciliar\" e *conciliatio*, \"conciliação\"."
   }
 ]
