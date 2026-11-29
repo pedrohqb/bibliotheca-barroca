@@ -1156,5 +1156,35 @@
     "formas": ["concordia", "concordiae", "concordiam"],
     "pt": ["concórdia"],
     "nota": "\"Concórdia\": o acordo entre a graça e o livre-arbítrio (*concordia gratiae et liberi arbitrii*), tema do livro VIII do *De gratia Christi Salvatoris*; o verbo *conciliare* fica \"conciliar\" e *conciliatio*, \"conciliação\"."
+  },
+  {
+    "lema": "zelus",
+    "formas": ["zelus", "zeli", "zelum", "zelo"],
+    "pt": ["zelo"],
+    "nota": "\"Zelo\"; *zelus animarum*, \"zelo pelas almas\" (o empenho pela salvação do próximo). *Zelus non secundum scientiam* (Rm 10,2), \"zelo não segundo a ciência\". Graça de Cristo, livro X, cap. 9."
+  },
+  {
+    "lema": "adjutorium possibilitatis",
+    "formas": ["adjutorium possibilitatis", "adjutorii possibilitatis", "adjutorio possibilitatis", "possibilitatis adjutorium", "possibilitatis adjutorio", "possibilitatis adjutorii"],
+    "pt": ["auxílio da possibilidade"],
+    "nota": "\"Auxílio da possibilidade\": o auxílio que, para Pelágio, só ajuda o poder (posse) e deixa o querer e o agir ao arbítrio; Jansênio o identifica ao auxílio sine quo non e o opõe ao auxílio da vontade e da ação (adjutorium voluntatis et actionis, \"auxílio da vontade e da ação\"). Livro II da Graça de Cristo Salvador, cap. 9."
+  },
+  {
+    "lema": "dulcedo",
+    "formas": ["dulcedo", "dulcedinis", "dulcedinem", "dulcedine"],
+    "pt": ["doçura"],
+    "nota": "\"Doçura\": em Agostinho e Jansênio, sinônimo próximo de *suavitas* para o deleite celeste da graça (*benedictio dulcedinis*, Sl 20,4; *dulcedine tua contemnatur iniquitas*), mas mantido distinto de *suavitas*, \"suavidade\" (livro IV do *De gratia Christi Salvatoris*, cap. 1). O verbo *dulcescere*, \"tornar-se doce\"; *dulcis*, \"doce\"."
+  },
+  {
+    "lema": "praemotio",
+    "formas": ["praemotio", "praemotionem", "praemotionis", "praemotione"],
+    "pt": ["premoção", "premoções"],
+    "nota": "\"Premoção\": na escola tomista (Báñez, Álvarez), a moção atual com que Deus move de antemão a vontade ao ato, descrita como qualidade transeunte (*per modum qualitatis transeuntis*); próxima de *praedeterminatio physica*, \"predeterminação física\" (livro IV do *De gratia Christi Salvatoris*, cap. 1, onde a impressão traz *praenotio*, provável erro por *praemotio*)."
+  },
+  {
+    "lema": "servitus",
+    "formas": ["servitus", "servitutis", "servitutem", "servitute"],
+    "pt": ["servidão"],
+    "nota": "\"Servidão\": a servidão do pecado e da concupiscência, à qual se opõe a *libertas* e da qual a graça liberta (Jo 8,34; Rm 8,21, *a servitute corruptionis*). Livro IX, cap. 8, onde Jansênio funda nela o sentido de *liberatio*."
   }
 ]
