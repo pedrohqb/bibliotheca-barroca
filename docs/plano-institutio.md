@@ -129,6 +129,8 @@ A tradução de Spiess vem da bibliografia, sem scan visto: confirmar título, d
 
 ## Decisões em aberto
 
+- **Contraponto em coluna paralela (Pedro, 2026-11-29).** O Pedro acha que as réplicas ficariam melhor paralelas ao texto, numa coluna, em vez de num bloco no fim do capítulo. Proposta para a próxima sessão: cada `@trecho` ganha um campo `responde: <§§>` (ex.: `responde: 6-7`), e o leitor mostra o trecho numa terceira coluna ao lado da seção de Calvino que ele responde, com o comentário do editor no topo do capítulo; no celular, a coluna vira um quadro sob a seção. Falta confirmar com ele: (a) terceira coluna ao lado do latim e do português, ou coluna que substitui o latim quando ativada; (b) o que fazer com o original dos trechos católicos (na coluna, ou só a tradução com o original recolhido).
+
 - **Unidade e ids.** Provável: capítulo = capítulo de Calvino, trecho = seção (§); ids `l1-c01`… a definir.
 - **Capítulo-piloto: II, 2** (servidão da vontade), escolhido pelo Pedro em 2026-11-29. No scan de 1559 (`institutiochrist1559calv`), o capítulo vai mais ou menos das imagens n86–91 até n103 (título: *Hominem arbitrii libertate nunc esse spoliatum, et miserae servituti addictum*; o cap. III começa em *Ex corrupta hominis natura nihil nisi damnabile prodire*). São cerca de 68 mil caracteres de OCR. O OCR é ruim (s longo lido como *f*, ligaduras, notas marginais misturadas ao corpo), então a transcrição precisa ser refeita do zero: o OCR só ajuda a achar o trecho.
 
