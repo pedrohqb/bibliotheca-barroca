@@ -103,14 +103,34 @@ Regras:
 - Não fecha cadeia de réplica: a tréplica ou o comentário do editor usa fontes não condenadas.
 - Onde Jansênio lê Agostinho mais perto de Calvino do que Belarmino, a nota do editor registra as três posições; é um dos pontos em que a controvérsia atravessa o próprio lado católico.
 
-## Decisões em aberto (perguntar ao Pedro antes de produzir)
+## Decisões tomadas (Pedro, 2026-11-29)
 
-1. **Formato do contraponto no site.** As obras atuais têm só latim e português alinhados por trecho (`@s`), com notas `@m`, `@n` e `@a`. O contraponto pede outra camada: nota por trecho, bloco por capítulo ou terceira coluna. Qualquer opção mexe em `tools/` e `site/`, o que não se faz no meio de produção de outra obra.
-2. **Do latim ou das traduções.** O Pedro falou em traduzir "usando as várias traduções existentes". A regra das outras obras (`CRITERIOS.md`, e o Digesto em `docs/plano-digesto.md`) é traduzir do latim, com as traduções só como apoio, sem copiar delas. Confirmar com ele.
-3. **Texto latino de base.** Impressão de 1559 (Genebra, Robert Estienne) digitalizada, pela regra do `CRITERIOS.md`; a de *Calvini Opera*, vol. 2 (Brunsvigae, 1864), só para conferência. Exemplar e scan ainda não escolhidos.
-4. **Traduções de apoio.** Candidatas em domínio público: o francês de Calvino (1560), Norton (1561), Allen (1813), Beveridge (1845), o espanhol de Cipriano de Valera (1597). Battles (1960) e as notas de Barth-Niesel não estão em domínio público. Falta escolher e localizar os scans.
-5. **Debate ou não.** Decidido pelo Pedro (2026-11-27): o debate de IA só se faz quando não há outra tradução. A *Institutio* tem traduções para comparar; logo, como o Digesto, sai `cotejada`, sem debate.
-6. **Unidade e ids.** Provável: capítulo = capítulo de Calvino, trecho = seção (§); ids `l1-c01`… a definir.
+1. **Formato do contraponto: bloco por capítulo.** Sob cada capítulo de Calvino, um bloco com a nota do editor, os trechos católicos e a cadeia de réplicas. Ainda falta implementar em `tools/` e `site/`, o que não se faz no meio da produção de outra obra.
+2. **Tradução feita do latim**, com as outras edições e traduções só como apoio, sem copiar delas (como no Digesto).
+3. **Texto latino de base: o mais simples e mais bem digitalizado.** O scan é consultado só quando o texto ficar muito estranho. Candidato encontrado: Genebra, Robert Estienne, 1559 (a *princeps* da edição definitiva), exemplar do Princeton Theological Seminary, archive.org `institutiochrist1559calv` (580 imagens, com OCR). Defeito: faltam as p. 545–546 e há folhas soltas; o trecho que falta se completa com outra impressão (a de 1561 ou a de *Calvini Opera*, vol. 2, 1864), com nota. Não deu para conferir exemplares no e-rara (verificação anti-robô) nem no MDZ (busca só com JavaScript); vale olhar à mão se há exemplar melhor antes de abrir a obra.
+4. **Traduções de apoio: francês, alemão, espanhol, inglês e italiano, em domínio público.** Levantamento no archive.org abaixo.
+5. **Sem debate.** A obra sai `cotejada`, como o Digesto (decisão de 27/11).
+
+### Traduções de apoio levantadas (archive.org, 2026-11-29)
+
+| Língua | Edição | Identificador |
+|---|---|---|
+| Francês | Calvino, *Institution de la religion chrestienne* (Genebra, 1562; texto de 1560) | `bub_gb_ybrk_Zmp8hcC` |
+| Francês | ed. Meyrueis, Paris, 1859, 2 v. (texto de 1560) | `institutiondelar01calv`, `institutiondelar02calv` |
+| Francês | ed. Baumgartner, Genebra, 1888 (revista sobre a de 1560; leitura mais fácil) | `institutiondelar00calvuoft` |
+| Inglês | Norton, Londres, 1561 (também 1574, 1587, 1599) | `bim_early-english-books-1475-1640_the-institution-of-chris_calvin-john_1561`; `institutionofchr1574calv` |
+| Inglês | Allen, 1813 (reimpr. 1816, 1844; ed. Filadélfia, 1909) | `institutesofchri00calv`, `institutesofchr02calv`, `institutesofchr03calv`; `institutesofchri190901calv` |
+| Inglês | Beveridge, Edimburgo, 1845, 3 v. | `instituteschrist01calvuoft`, `institutesofreli02calvuoft`, `institutesofthec03calvuoft` |
+| Espanhol | Cipriano de Valera, Londres, 1597 | `bim_early-english-books-1475-1640_institucion-dela-religio_juan-calvino_1597` |
+| Alemão | não encontrada no archive.org. Candidatas a localizar no MDZ ou no e-rara: a tradução de Heidelberg (1572) e a de Spiess (1887) | — |
+| Italiano | não encontrada no archive.org. Candidata: Giulio Cesare Pascali, *Institutione della religion christiana* (Genebra, 1557), feita sobre uma edição anterior a 1559, portanto só em parte comparável | — |
+
+As candidatas em alemão e italiano vêm de bibliografia, não de scan visto: confirmar título, data e exemplar antes de registrar em `obra.json`.
+
+## Decisões em aberto
+
+- **Unidade e ids.** Provável: capítulo = capítulo de Calvino, trecho = seção (§); ids `l1-c01`… a definir.
+- **Capítulo-piloto:** II, 2 ou IV, 17 (ver Próximos passos).
 
 ## Fontes do contraponto (edições conferidas na pesquisa)
 
@@ -146,7 +166,7 @@ As demais (Sadoleto em *Calvini Opera* 5; Francisco de Sales, trad. Mackey e ed.
 
 ## Próximos passos
 
-1. O Pedro decide as questões em aberto, a começar pelo formato do contraponto.
+1. Decisões 1 a 4 tomadas em 29/11. Falta: conferir se há exemplar de 1559 melhor que o de Princeton, localizar as traduções alemã e italiana, e implementar o bloco por capítulo em `tools/` e `site/` quando não houver outra obra em produção.
 2. **Capítulo-piloto**, de ponta a ponta (tradução, cotejo, contraponto), para testar o formato antes dos 80. Sugestões: II, 2 (servidão da vontade: Coton, Belarmino, Trento, Stapleton e a disputa sobre Agostinho, que cruza com o *Augustinus*; cadeia completa: Pighius, a *Defensio* de Calvino e a tréplica de Belarmino) ou IV, 17 (a ceia: o teste mais exigente).
 3. Pendências do mapa, sem urgência: estender a coluna U aos outros capítulos densos de Padres (III, 4, III, 5, IV, 1–2, IV, 4–5, IV, 12–13, IV, 19); conferir Báñez, Lessius, Luís de Granada, Franzelin, Fisher, Hosius, Wiseman, Vitória e as encíclicas de Leão XIII; links de página para Belarmino, Trento e Suárez; descer ao nível da seção (§) capítulo a capítulo, na própria produção.
 
