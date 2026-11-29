@@ -1120,5 +1120,35 @@
     "formas": ["excitatio", "excitationis", "excitationem", "excitatione", "excitationes", "excitationibus"],
     "pt": ["excitação", "excitações"],
     "nota": "\"Excitação\": o despertar da vontade por Deus (cf. *gratia excitans*, \"graça excitante\"); em Jansênio, frequentemente junto de *suasio* e *protectio*. Livro II da Graça de Cristo, cap. 29."
+  },
+  {
+    "lema": "sensus compositus",
+    "formas": ["sensus compositi", "sensu composito", "sensus compositus"],
+    "pt": ["sentido composto"],
+    "nota": "\"Sentido composto\": termo da lógica escolástica; uma proposição modal sobre o sujeito tomado junto com a condição que se supõe (a vontade movida pela graça, enquanto movida, não pode dissentir). Oposto a *sensus divisus*. Livro VIII da Graça de Cristo, cap. 4 e seguintes."
+  },
+  {
+    "lema": "sensus divisus",
+    "formas": ["sensu diviso", "sensus divisi", "sensus divisus", "ac divisi"],
+    "pt": ["sentido dividido"],
+    "nota": "\"Sentido dividido\": a proposição modal sobre o sujeito tomado à parte da condição suposta (a vontade movida pela graça conserva o poder de dissentir, mas não o de dissentir enquanto movida). Oposto a *sensus compositus*. Livro VIII da Graça de Cristo, cap. 4 e seguintes."
+  },
+  {
+    "lema": "perditio",
+    "formas": ["perditio", "perditionis", "perditionem", "perditione"],
+    "pt": ["perdição"],
+    "nota": "\"Perdição\": o estado do gênero humano condenado em Adão, de que Deus liberta os eleitos (*massa perditionis*, \"massa da perdição\"); junto de *damnatio* (\"condenação\") em *perditione seu damnatione* (livro X, cap. 2)."
+  },
+  {
+    "lema": "liberatio",
+    "formas": ["liberatio", "liberationis", "liberationem", "liberatione"],
+    "pt": ["libertação"],
+    "nota": "\"Libertação\": a libertação da massa condenada pela graça; *beneficia liberationis*, \"benefícios da libertação\" (livro X, cap. 2, eco da definição de predestinação do *De dono perseverantiae*). O verbo *liberare*, \"libertar\"."
+  },
+  {
+    "lema": "indifferentia contradictionis",
+    "formas": ["indifferentia contradictionis", "indifferentiae contradictionis", "indifferentiam contradictionis"],
+    "pt": ["indiferença de contradição"],
+    "nota": "\"Indiferença de contradição\": no vocabulário escolástico, a de agir ou não agir (querer ou não querer), distinta da indiferença de contrariedade, entre opostos (*ad bonum et malum*). Livro VIII da *Gratia Christi*, cap. 9."
   }
 ]
