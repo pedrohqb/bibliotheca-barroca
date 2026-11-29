@@ -108,7 +108,7 @@ Regras:
 1. **Formato do contraponto: bloco por capítulo.** Sob cada capítulo de Calvino, um bloco com a nota do editor, os trechos católicos e a cadeia de réplicas. Ainda falta implementar em `tools/` e `site/`, o que não se faz no meio da produção de outra obra.
 2. **Tradução feita do latim**, com as outras edições e traduções só como apoio, sem copiar delas (como no Digesto).
 3. **Texto latino de base: o mais simples e mais bem digitalizado.** O scan é consultado só quando o texto ficar muito estranho. Candidato encontrado: Genebra, Robert Estienne, 1559 (a *princeps* da edição definitiva), exemplar do Princeton Theological Seminary, archive.org `institutiochrist1559calv` (580 imagens, com OCR). Defeito: faltam as p. 545–546 e há folhas soltas; o trecho que falta se completa com outra impressão (a de 1561 ou a de *Calvini Opera*, vol. 2, 1864), com nota. Não deu para conferir exemplares no e-rara (verificação anti-robô) nem no MDZ (busca só com JavaScript); vale olhar à mão se há exemplar melhor antes de abrir a obra.
-4. **Traduções de apoio: as do século XIX, em francês, alemão, espanhol, inglês e italiano** (Pedro, 2026-11-29). As impressões do século XVI (francês de 1560, Norton, Valera de 1597, Pascali) e as traduções modernas, que ainda têm direitos, ficam fora.
+4. **Traduções de apoio: as do século XIX, em francês, alemão, espanhol, inglês e italiano** (Pedro, 2026-11-29). Exceções (Pedro, 2026-11-29): o francês do próprio Calvino (1560) entra sempre no cotejo, e em língua sem tradução do século XIX usa-se a antiga (no italiano, a de Pascali). Norton e o Valera de 1597 ficam fora, porque há edição do século XIX; as traduções modernas, que ainda têm direitos, também.
 5. **Sem debate.** A obra sai `cotejada`, como o Digesto (decisão de 27/11).
 
 ### Traduções de apoio do século XIX (archive.org, 2026-11-29)
@@ -121,7 +121,8 @@ Regras:
 | Inglês | Henry Beveridge, Edimburgo, 1845, 3 v. | `instituteschrist01calvuoft`, `institutesofreli02calvuoft`, `institutesofthec03calvuoft` |
 | Espanhol | Valera, ed. Luis de Usoz, *Reformistas antiguos españoles*, t. XIV (1858) | `per_reformistas-antiguos-espanoles_reformistas-antiguos-espanoles_1858_14` |
 | Alemão | Bernhard Spiess (Wiesbaden, 1887–1888), segundo a bibliografia; não encontrada no archive.org; procurar no MDZ ou no Google Books | — |
-| Italiano | não se conhece tradução do século XIX; a única histórica é a de Pascali (1557), anterior ao texto de 1559 | — |
+| Francês (Calvino) | *Institution de la religion chrestienne*, Genebra, 1562 (texto de 1560, do próprio Calvino) | `bub_gb_ybrk_Zmp8hcC` |
+| Italiano | Giulio Cesare Pascali, *Institutione della religion christiana* (Genebra, 1557), por falta de tradução do século XIX; feita sobre texto anterior a 1559, só serve onde o texto coincide; scan ainda não localizado (não está no archive.org; procurar no Google Books ou no MDZ) | — |
 
 A tradução de Spiess vem da bibliografia, sem scan visto: confirmar título, data e exemplar antes de registrar em `obra.json`. Note-se que as duas francesas e a espanhola traduzem o francês de 1560 (Meyrueis e Baumgartner) e o espanhol de 1597 (Usoz), não o latim; Allen, Beveridge e Spiess traduzem o latim de 1559.
 
