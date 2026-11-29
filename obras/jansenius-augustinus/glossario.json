@@ -1186,5 +1186,35 @@
     "formas": ["servitus", "servitutis", "servitutem", "servitute"],
     "pt": ["servidão"],
     "nota": "\"Servidão\": a servidão do pecado e da concupiscência, à qual se opõe a *libertas* e da qual a graça liberta (Jo 8,34; Rm 8,21, *a servitute corruptionis*). Livro IX, cap. 8, onde Jansênio funda nela o sentido de *liberatio*."
+  },
+  {
+    "lema": "indifferentia contrarietatis",
+    "formas": ["indifferentia contrarietatis", "indifferentiae contrarietatis", "indifferentiam contrarietatis"],
+    "pt": ["indiferença de contrariedade"],
+    "nota": "\"Indiferença de contrariedade\": no vocabulário escolástico, a de querer ou fazer um de dois contrários (*ad bonum et malum*), distinta da indiferença de contradição (agir ou não agir). Livro VIII da Graça de Cristo, cap. 20."
+  },
+  {
+    "lema": "derelictio",
+    "formas": ["derelictio", "derelictionis", "derelictionem", "derelictione"],
+    "pt": ["desamparo"],
+    "nota": "\"Desamparo\": quase sinônimo de *desertio* (\"abandono\"), com que vem em par (*desertio ac derelictio*, livro X, cap. 11); o verbo *derelinquere*, \"desamparar\", *derelicti*, \"desamparados\". Usado assim nos capítulos anteriores do livro X."
+  },
+  {
+    "lema": "religio",
+    "formas": ["religio", "religionis", "religionem", "religione"],
+    "pt": ["religião"],
+    "nota": "\"Religião\": a virtude moral pela qual se presta a Deus o culto devido, que Agostinho põe sob a justiça; Jansênio a reduz ao amor de Deus (livro V, cap. 5). *Cultus Dei*, \"culto de Deus\"."
+  },
+  {
+    "lema": "pietas",
+    "formas": ["pietas", "pietatis", "pietatem", "pietate"],
+    "pt": ["piedade"],
+    "nota": "\"Piedade\": em Agostinho, o culto de Deus (*pietas cultus Dei est*, Ep. 140, com Jó 28,28 na Vetus Latina: *ecce pietas est sapientia*); livro V, cap. 5."
+  },
+  {
+    "lema": "documentum",
+    "formas": ["documentum", "documenta"],
+    "pt": ["lição", "lições"],
+    "nota": "\"Lição\": o ensinamento que os eleitos tiram da sorte dos réprobos (*documenta gratitudinis, humilitatis*), não o \"documento\" escrito; Agostinho, *Ad Simplicianum* I, q. 2 (*non solum adjutorium, sed etiam documentum*). Graça de Cristo, livro X, caps. 13 e 14."
   }
 ]
