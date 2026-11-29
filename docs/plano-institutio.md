@@ -108,24 +108,22 @@ Regras:
 1. **Formato do contraponto: bloco por capítulo.** Sob cada capítulo de Calvino, um bloco com a nota do editor, os trechos católicos e a cadeia de réplicas. Ainda falta implementar em `tools/` e `site/`, o que não se faz no meio da produção de outra obra.
 2. **Tradução feita do latim**, com as outras edições e traduções só como apoio, sem copiar delas (como no Digesto).
 3. **Texto latino de base: o mais simples e mais bem digitalizado.** O scan é consultado só quando o texto ficar muito estranho. Candidato encontrado: Genebra, Robert Estienne, 1559 (a *princeps* da edição definitiva), exemplar do Princeton Theological Seminary, archive.org `institutiochrist1559calv` (580 imagens, com OCR). Defeito: faltam as p. 545–546 e há folhas soltas; o trecho que falta se completa com outra impressão (a de 1561 ou a de *Calvini Opera*, vol. 2, 1864), com nota. Não deu para conferir exemplares no e-rara (verificação anti-robô) nem no MDZ (busca só com JavaScript); vale olhar à mão se há exemplar melhor antes de abrir a obra.
-4. **Traduções de apoio: francês, alemão, espanhol, inglês e italiano, em domínio público.** Levantamento no archive.org abaixo.
+4. **Traduções de apoio: as do século XIX, em francês, alemão, espanhol, inglês e italiano** (Pedro, 2026-11-29). As impressões do século XVI (francês de 1560, Norton, Valera de 1597, Pascali) e as traduções modernas, que ainda têm direitos, ficam fora.
 5. **Sem debate.** A obra sai `cotejada`, como o Digesto (decisão de 27/11).
 
-### Traduções de apoio levantadas (archive.org, 2026-11-29)
+### Traduções de apoio do século XIX (archive.org, 2026-11-29)
 
 | Língua | Edição | Identificador |
 |---|---|---|
-| Francês | Calvino, *Institution de la religion chrestienne* (Genebra, 1562; texto de 1560) | `bub_gb_ybrk_Zmp8hcC` |
-| Francês | ed. Meyrueis, Paris, 1859, 2 v. (texto de 1560) | `institutiondelar01calv`, `institutiondelar02calv` |
-| Francês | ed. Baumgartner, Genebra, 1888 (revista sobre a de 1560; leitura mais fácil) | `institutiondelar00calvuoft` |
-| Inglês | Norton, Londres, 1561 (também 1574, 1587, 1599) | `bim_early-english-books-1475-1640_the-institution-of-chris_calvin-john_1561`; `institutionofchr1574calv` |
-| Inglês | Allen, 1813 (reimpr. 1816, 1844; ed. Filadélfia, 1909) | `institutesofchri00calv`, `institutesofchr02calv`, `institutesofchr03calv`; `institutesofchri190901calv` |
-| Inglês | Beveridge, Edimburgo, 1845, 3 v. | `instituteschrist01calvuoft`, `institutesofreli02calvuoft`, `institutesofthec03calvuoft` |
-| Espanhol | Cipriano de Valera, Londres, 1597 | `bim_early-english-books-1475-1640_institucion-dela-religio_juan-calvino_1597` |
-| Alemão | não encontrada no archive.org. Candidatas a localizar no MDZ ou no e-rara: a tradução de Heidelberg (1572) e a de Spiess (1887) | — |
-| Italiano | não encontrada no archive.org. Candidata: Giulio Cesare Pascali, *Institutione della religion christiana* (Genebra, 1557), feita sobre uma edição anterior a 1559, portanto só em parte comparável | — |
+| Francês | ed. Meyrueis, Paris, 1859, 2 v. (texto francês de 1560) | `institutiondelar01calv`, `institutiondelar02calv` |
+| Francês | ed. Baumgartner, Genebra, 1888 (revista sobre a de 1560) | `institutiondelar00calvuoft` |
+| Inglês | John Allen, 1813 (reimpr. 1816, 1844) | `institutesofchri00calv`, `institutesofchr02calv`, `institutesofchr03calv` |
+| Inglês | Henry Beveridge, Edimburgo, 1845, 3 v. | `instituteschrist01calvuoft`, `institutesofreli02calvuoft`, `institutesofthec03calvuoft` |
+| Espanhol | Valera, ed. Luis de Usoz, *Reformistas antiguos españoles*, t. XIV (1858) | `per_reformistas-antiguos-espanoles_reformistas-antiguos-espanoles_1858_14` |
+| Alemão | Bernhard Spiess (Wiesbaden, 1887–1888), segundo a bibliografia; não encontrada no archive.org; procurar no MDZ ou no Google Books | — |
+| Italiano | não se conhece tradução do século XIX; a única histórica é a de Pascali (1557), anterior ao texto de 1559 | — |
 
-As candidatas em alemão e italiano vêm de bibliografia, não de scan visto: confirmar título, data e exemplar antes de registrar em `obra.json`.
+A tradução de Spiess vem da bibliografia, sem scan visto: confirmar título, data e exemplar antes de registrar em `obra.json`. Note-se que as duas francesas e a espanhola traduzem o francês de 1560 (Meyrueis e Baumgartner) e o espanhol de 1597 (Usoz), não o latim; Allen, Beveridge e Spiess traduzem o latim de 1559.
 
 ## Decisões em aberto
 
@@ -166,7 +164,7 @@ As demais (Sadoleto em *Calvini Opera* 5; Francisco de Sales, trad. Mackey e ed.
 
 ## Próximos passos
 
-1. Decisões 1 a 4 tomadas em 29/11. Falta: conferir se há exemplar de 1559 melhor que o de Princeton, localizar as traduções alemã e italiana, e implementar o bloco por capítulo em `tools/` e `site/` quando não houver outra obra em produção.
+1. Decisões 1 a 4 tomadas em 29/11. Falta: conferir se há exemplar de 1559 melhor que o de Princeton, localizar a tradução de Spiess, e implementar o bloco por capítulo em `tools/` e `site/` quando não houver outra obra em produção.
 2. **Capítulo-piloto**, de ponta a ponta (tradução, cotejo, contraponto), para testar o formato antes dos 80. Sugestões: II, 2 (servidão da vontade: Coton, Belarmino, Trento, Stapleton e a disputa sobre Agostinho, que cruza com o *Augustinus*; cadeia completa: Pighius, a *Defensio* de Calvino e a tréplica de Belarmino) ou IV, 17 (a ceia: o teste mais exigente).
 3. Pendências do mapa, sem urgência: estender a coluna U aos outros capítulos densos de Padres (III, 4, III, 5, IV, 1–2, IV, 4–5, IV, 12–13, IV, 19); conferir Báñez, Lessius, Luís de Granada, Franzelin, Fisher, Hosius, Wiseman, Vitória e as encíclicas de Leão XIII; links de página para Belarmino, Trento e Suárez; descer ao nível da seção (§) capítulo a capítulo, na própria produção.
 
