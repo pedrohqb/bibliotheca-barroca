@@ -1,0 +1,11 @@
+[
+ {"lema": "liberum arbitrium", "formas": ["liberum arbitrium", "liberi arbitrii", "libero arbitrio", "arbitrii libertate"], "pt": ["livre-arbítrio", "liberdade do arbítrio"], "nota": "\"Livre-arbítrio\", como no *Augustinus*; *arbitrii libertas*, \"liberdade do arbítrio\"."},
+ {"lema": "servitus", "formas": ["servitus", "servitutem", "servituti", "servitute"], "pt": ["servidão"], "nota": "\"Servidão\", como no *Augustinus*."},
+ {"lema": "ratio", "formas": ["ratio", "rationem", "rationis", "rationi", "ratione"], "pt": ["razão", "modo", "motivo", "maneira"], "nota": "\"Razão\" quando é a faculdade; no sentido comum (*ratio cavendi*, *qua ratione*), \"modo\", \"maneira\" ou \"motivo\"."},
+ {"lema": "voluntas", "formas": ["voluntas", "voluntatem", "voluntatis", "voluntati", "voluntate"], "pt": ["vontade"], "nota": "\"Vontade\"."},
+ {"lema": "appetitus", "formas": ["appetitus", "appetitum", "appetitu"], "pt": ["apetite"], "nota": "\"Apetite\", a faculdade de desejar da psicologia filosófica."},
+ {"lema": "intellectus", "formas": ["intellectus", "intellectum", "intellectu"], "pt": ["intelecto"], "nota": "\"Intelecto\", como no *Augustinus*."},
+ {"lema": "sensus", "formas": ["sensus", "sensum", "sensui", "sensu"], "pt": ["sentido"], "nota": "\"Sentido\", no singular, quando é a faculdade inferior da alma (a percepção sensível) oposta à razão."},
+ {"lema": "electio", "formas": ["electio", "electionem", "electionis", "electione"], "pt": ["eleição", "escolha"], "nota": "\"Eleição\" no sentido teológico (a eleição divina); \"escolha\" na psicologia dos filósofos (*libera electio*, a escolha livre)."},
+ {"lema": "virtus", "formas": ["virtus", "virtutem", "virtutis", "virtuti", "virtute"], "pt": ["virtude", "força"], "nota": "\"Virtude\" no sentido moral; \"força\" quando Calvino a opõe à *virtus Dei*, o poder de Deus (II, 2, 1)."}
+]

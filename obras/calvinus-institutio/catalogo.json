@@ -1,0 +1,13 @@
+{
+  "nota": "Capítulos na ordem da obra: id l<livro>-c<capítulo> (dois dígitos). 'colunas' traz as páginas impressas da edição de 1559 (obra.json usa referencia: pagina); 'scan' abre a imagem no Internet Archive. As folhas do exemplar estão em parte fora de ordem no scan: conferir a página ao produzir. Catalogado até agora: só o piloto, II, 2.",
+  "capitulos": [
+    {
+      "id": "l2-c02",
+      "livro": "Liber secundus",
+      "capitulo": "Caput II",
+      "titulo": "Hominem arbitrii libertate nunc esse spoliatum, et miserae servituti addictum",
+      "colunas": "83-",
+      "scan": "https://archive.org/details/institutiochrist1559calv/page/n88/mode/1up"
+    }
+  ]
+}

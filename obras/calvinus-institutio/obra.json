@@ -1,0 +1,36 @@
+{
+  "id": "calvinus-institutio",
+  "autor": "Ioannes Calvinus",
+  "autor_pt": "João Calvino",
+  "titulo": "Institutio christianae religionis",
+  "titulo_pt": "Instituição da religião cristã",
+  "descricao": "A Instituição da religião cristã de Calvino na edição definitiva (Genebra, 1559), traduzida do latim, capítulo a capítulo, com o contraponto católico: o que Calvino afirma, o que os católicos responderam, as réplicas e onde a discussão parou.",
+  "referencia": "pagina",
+  "edicao_base": {
+    "titulo": "Institutio christianae religionis, in libros quatuor nunc primum digesta",
+    "local": "Genevae",
+    "local_pt": "Genebra",
+    "impressor": "Oliva Roberti Stephani",
+    "ano": 1559,
+    "exemplar": "Princeton Theological Seminary Library, digitalizado pelo Internet Archive",
+    "urn": "archive.org/details/institutiochrist1559calv",
+    "nota": "Primeira impressão da edição definitiva, a última revista por Calvino. No exemplar faltam as p. 545-546 e há folhas soltas fora de ordem no scan. O capítulo é o capítulo de Calvino (id l<livro>-c<capítulo>); o trecho é a seção numerada."
+  },
+  "idiomas": {
+    "la": "Latim (Genebra, 1559)",
+    "pt": "Português"
+  },
+  "licenca": {
+    "transcricao": "CC BY-NC-ND 4.0",
+    "traducao": "CC BY-NC-ND 4.0"
+  },
+  "traducoes_cotejadas": [
+    "Francês: a tradução do próprio Calvino (1560), na edição de Frank Baumgartner, *Institution de la religion chrétienne* (Genebra, E. Beroud, 1888), e na impressão de Genebra de 1562.",
+    "Inglês: Henry Beveridge, *Institutes of the Christian Religion*, 3 vols. (Edimburgo, Calvin Translation Society, 1845); John Allen (1813).",
+    "Espanhol: Cipriano de Valera, *Institucion de la religion christiana* (Londres, 1597), e a reedição de Luis de Usoz (1858).",
+    "Alemão: Bernhard Spiess (Wiesbaden, 1887-1888), a localizar.",
+    "Italiano: Giulio Cesare Pascali, *Institutione della religion christiana* (Genebra, 1557), feita sobre texto anterior a 1559; a localizar.",
+    "Cada capítulo indica, no cabeçalho, as traduções efetivamente cotejadas. A tradução portuguesa é feita do latim; as demais servem ao cotejo, e as divergências de sentido vão em nota."
+  ],
+  "rotulo_edicao": "1559 · Genebra, Robert Estienne"
+}
