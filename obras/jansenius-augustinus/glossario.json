@@ -1228,5 +1228,23 @@
     "formas": ["propitiatio", "propitiationis", "propitiationem", "propitiatione"],
     "pt": ["propiciação"],
     "nota": "\"Propiciação\": Cristo como vítima que aplaca o Pai pelos pecados (1Jo 2,2, *ipse est propitiatio pro peccatis nostris*); *propitiator*, \"propiciador\"; *hostia propitiatoria*, \"vítima propiciatória\". Ao lado de *redemptio* (\"redenção\") e *pretium* (\"preço\"), na discussão de por quem Cristo morreu (livro III do *De gratia Christi Salvatoris*, cap. 21)."
+  },
+  {
+    "lema": "exercitatio",
+    "formas": ["exercitatio", "exercitationis", "exercitationem", "exercitatione", "exercitationes", "exercitationum", "exercitium"],
+    "pt": ["exercício", "exercícios"],
+    "nota": "\"Exercício\": o treino da virtude dos eleitos pela oposição dos maus (Graça de Cristo, livro X, cap. 15); *exerceri*, \"exercitar-se\", \"ser exercitado\". Vem junto de *profectus*, \"progresso\"."
+  },
+  {
+    "lema": "profectus",
+    "formas": ["profectus", "profectum", "profectu", "profectuum"],
+    "pt": ["progresso", "progressos"],
+    "nota": "\"Progresso\" (na virtude, na vida espiritual); o verbo *proficere*, \"progredir\", e, com *de*, \"tirar proveito\". Par de *exercitatio*, \"exercício\" (Graça de Cristo, livro X, caps. 12 e 15)."
+  },
+  {
+    "lema": "comminatio",
+    "formas": ["comminatio", "comminationis", "comminationem", "comminatione"],
+    "pt": ["ameaça"],
+    "nota": "\"Ameaça\": a ameaça das penas com que a lei e a pregação produzem o temor (livro V do *De gratia Christi Salvatoris*, cap. 15); o verbo *comminari*, \"ameaçar\". *Minae*, \"ameaças\", fica igual."
   }
 ]
