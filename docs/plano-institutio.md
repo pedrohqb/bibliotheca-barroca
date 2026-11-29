@@ -130,7 +130,7 @@ A tradução de Spiess vem da bibliografia, sem scan visto: confirmar título, d
 ## Decisões em aberto
 
 - **Unidade e ids.** Provável: capítulo = capítulo de Calvino, trecho = seção (§); ids `l1-c01`… a definir.
-- **Capítulo-piloto:** II, 2 ou IV, 17 (ver Próximos passos).
+- **Capítulo-piloto: II, 2** (servidão da vontade), escolhido pelo Pedro em 2026-11-29. No scan de 1559 (`institutiochrist1559calv`), o capítulo vai mais ou menos das imagens n86–91 até n103 (título: *Hominem arbitrii libertate nunc esse spoliatum, et miserae servituti addictum*; o cap. III começa em *Ex corrupta hominis natura nihil nisi damnabile prodire*). São cerca de 68 mil caracteres de OCR. O OCR é ruim (s longo lido como *f*, ligaduras, notas marginais misturadas ao corpo), então a transcrição precisa ser refeita do zero: o OCR só ajuda a achar o trecho.
 
 ## Fontes do contraponto (edições conferidas na pesquisa)
 
