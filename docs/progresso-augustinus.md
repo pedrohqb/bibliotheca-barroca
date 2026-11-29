@@ -4,26 +4,35 @@ Estado da produção, atualizado ao fim de cada sessão. O plano está em `docs/
 
 ## Etapa atual
 
-**Obra inteira em rascunho, quase completa (27/11/2026, 0h).** Mudança de método (decisão do Pedro, 26/11 à noite): debates só nos caps. t2-lp-01 a 09; do t2-lp-10 em diante, transcrição conferida e tradução em rascunho sem debate (`docs/brief-capitulo-rascunho.md`), com revisão independente por um segundo agente Claude (`docs/brief-revisao-agente.md`); os debates com Codex e Gemini ficam para a revisão.
+**Obra inteira transcrita e traduzida (29/11/2026).** Os 636 capítulos dos três tomos estão publicados: 9 debatidos (t2-lp-01 a 09) e 627 em rascunho sem debate (`docs/brief-capitulo-rascunho.md`). Auditoria de uniformidade feita em todos os livros (a *Praefatio*, t1-hp-00, é capítulo único e não precisou). Validador: 0 erros.
 
-| Tomo | Prontos | Total |
-|---|---|---|
-| II | 215 (9 debatidos) | 215 |
-| I | 172, completo | 172 (a *Historia*, livro I, saiu em 12 partes, t1-hp1-01 a 12) |
-| III | 187 | 249 |
+| Tomo | Capítulos |
+|---|---|
+| I | 172 (a *Historia*, livro I, em 12 partes) |
+| II | 215 (9 debatidos) |
+| III | 249 |
 
-**Parado pelo limite semanal do Claude** (Pedro: parar em 85%; parou em 82%, 26/11 23h45). Renova sábado 28/11, 23h. Retomar então:
+Origem: Claude (Opus) em quase todos; 7 capítulos por Codex (t3-gc10-07, piloto; t1-hp8-12, 16, 18, 23; t3-gc1-02, 03), com o processo indicado no cabeçalho. A última leva (62 capítulos do tomo III, 29/11) foi feita com Opus em esforço médio.
 
-1. Produção dos 62 pendentes, todos do tomo III (`node tools/situacao.mjs jansenius-augustinus` lista os `pendente`), pelo brief de rascunho. Em 27/11 o Codex fez 7 capítulos (t3-gc10-07, piloto; t1-hp8-12, 16, 18, 23; t3-gc1-02, 03) até esgotar o limite; o Gemini esgotou a cota antes de terminar algum (no piloto, latim fiel; tradução não avaliada). Executor para modelos externos: `docs/producao-augustinus/executor_externo.py`.
-2. Auditorias de fim de livro que faltam: t1-hp5, t1-hp6 e t3-gc6 (interrompidas, parte das correções no commit 230c8e4), t1-hp (Praefatio, bloqueada pelo hook) e as dos livros do tomo III que fecharem.
-3. Revisão independente (pausada em 26/11, 22h40, para poupar o limite): 69 capítulos revistos. Fila: `python3 -I docs/producao-augustinus/fila_revisao.py "<excluir>" [--esperar SEG]`. Prioridade: os 7 capítulos do Codex (o piloto t3-gc10-07 teve 5 erros de transcrição em meia coluna, corrigidos; o Codex tende a normalizar o latim).
-4. Correções de catálogo anotadas em `docs/producao-augustinus/correcoes-catalogo.txt`.
-5. Propostas de glossário dos livros: relatórios das auditorias em `docs/producao-augustinus/relatorios/` (lista única para o Pedro a montar).
-6. Apresentação da obra: `docs/apresentacao-augustinus-rascunho.md`, a completar e publicar depois da tradução.
+**O que falta (revisão):**
 
-Ferramentas da produção em massa: `docs/producao-augustinus/` (glossário por script com trava, fila de revisão com reservas, prompt do Codex). O hook de leitura do plugin RBSA bloqueia arquivos de mais de 16 KB; o Pedro autorizou ler pelo terminal os arquivos deste repositório.
+1. Revisão independente por segundo agente (`docs/brief-revisao-agente.md`): ~70 capítulos revistos. Fila: `python3 -I docs/producao-augustinus/fila_revisao.py "<excluir>" [--esperar SEG]`. Prioridade: os 7 capítulos do Codex (o piloto teve 5 erros de transcrição em meia coluna; o Codex tende a normalizar o latim).
+2. Decisões de glossário do Pedro: propostas consolidadas por livro nos relatórios das auditorias, em `docs/producao-augustinus/relatorios/` (as mais recorrentes: *delectatio*, *recentiores*, *dilectio*, *cupiditas* em dois sentidos, *electio* "eleição"/"escolha", *adjutorium quo*/*sine quo non*, *intellectus*, *beatitudo*, *superbia*).
+3. Correções de catálogo: `docs/producao-augustinus/correcoes-catalogo.txt` e os campos `catalogo` dos relatórios (títulos como impressos, colunas reais); o campo `ordem` está defasado em vários capítulos do tomo III (o site ordena pelo catálogo).
+4. Debates com Codex e Gemini, por prioridade (ver discussão de 27/11: rodada única no geral, debate completo nos livros centrais).
+5. Apresentação da obra: `docs/apresentacao-augustinus-rascunho.md`, a completar e publicar.
+
+Ferramentas da produção em massa em `docs/producao-augustinus/` (glossário por script com trava, fila de revisão com reservas, executor e prompt para Codex/Gemini). O hook de leitura do plugin RBSA bloqueia arquivos de mais de 16 KB; o Pedro autorizou ler pelo terminal os arquivos deste repositório.
 
 ## Sessões
+
+### 29/11/2026
+
+- Últimos 62 capítulos do tomo III com 5 workflows (Opus, esforço médio), ~50 min; auditorias de 16 livros (inclusive as três interrompidas em 26/11 e a *Historia*). Limite semanal do Claude de 1% a 8%.
+
+### 27/11/2026
+
+- Piloto com Codex (t3-gc10-07) e 6 capítulos do Codex até o limite dele; o Gemini esgotou a cota antes de terminar algum capítulo (no piloto, latim fiel, mas lento).
 
 ### 26/11/2026, noite (produção em massa)
 

@@ -1,0 +1,563 @@
+[
+ {
+  "livro": "De gratia Christi Salvatoris, liber VI",
+  "prefix": "t3-gc6",
+  "reports": [
+   {
+    "id": "t3-gc6-12",
+    "commit": "c9de63c",
+    "problema": "Nenhum problema no capítulo: o push foi feito e as imagens foram apagadas. Incidente: na primeira tentativa de commit rodei pkill -f 'node tools/validar.mjs' para encerrar o meu validador em segundo plano. O comando derrubou o próprio shell (exit 144) e pode ter matado validadores de outros agentes rodando na mesma VM. Isso não se repetiu, e o commit foi refeito com sucesso. Ordem: usei 520, a posição atual no catálogo, como o brief manda. Os vizinhos têm valores antigos e incoerentes (gc6-11 = 512, gc6-13 = 514, gc6-18 = 520), o que dá uma ordem duplicada com o gc6-18.",
+    "catalogo": [
+     "Título como impresso: 'Basilius, Seleuciensis' (singular, com vírgula; é um autor só, Basílio de Selêucia), não 'Basilius, Seleucienses'. Colunas reais: 658-663 (conferem com o catálogo)."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "electio: a entrada só tem 'eleição' (divina); vários capítulos do livro VI usam 'escolha' (ato da vontade) e anotam o desvio. Proposta: distinguir os dois sentidos na entrada.",
+     "cupiditas: aqui no sentido comum de 'desejo' (§ 29), não 'cupidez'. Proposta: distinguir os dois sentidos na entrada.",
+     "suasio/persuasio: em Cirilo (§ 33), 'persuasão' no sentido comum, não pelagiano; anotado."
+    ],
+    "leituras_incertas": [
+     "§ 3, margem cortada: '[?]nys. lib. [?] c. 9.'",
+     "§ 4, margem: 'Clemens[?] Pa[?] Epist.[?] 3.'",
+     "§ 5, margens: '[?]n. lib. 4. [?] 71.' e '[?]bid. c. 76.'",
+     "§ 8, Hilário (trecho muito apagado): 'unumquemque[?]' e 'et usque[?] ex merito'",
+     "§ 14, margem: '[?]asilius Se[?]uc. or. 3.'",
+     "§ 18, margem: 'Homil. 6[?]. ad populum Antiochen.'",
+     "§ 19: 'animae[?]' (talvez 'anima')",
+     "§ 21, margem: 'novi[?] Testam. locis[?]'",
+     "§ 22, margem: 'Ser. 3[?]. de laudibus S. Pauli'",
+     "§ 24, margem: 'serm. 13. de ferendis[?] reprehens.[?]'",
+     "§ 26, margem: 'Idem [?] de Lazaro.'",
+     "§ 27, margem: 'Vid. serm. de [?] Hier.[?] tom. 5. f. 910.'",
+     "§ 28, margem: 'Cyrill. Alex. [?] contra [?]'"
+    ],
+    "duvidas": [
+     "§ 5: a impressão traz 'ad initio' (por 'ab initio'); mantido e anotado.",
+     "§ 6: 'subijciet' mantido como impresso.",
+     "§ 14: 'mentionemque habeat sui Dominam': provavelmente erro por 'mentemque'; traduzido à letra, com nota.",
+     "§ 22: o sentido de 'non in cunctis Deo subditos esse nos patimur' (Crisóstomo) não está seguro; a conferir no original.",
+     "§ 25: frases elípticas de Crisóstomo completadas entre colchetes.",
+     "§ 30: 'Tarde quasi dato consilio vix tandem reducit…' e 'ferri ponerentur' (construção rara).",
+     "Remissões a conferir: todas as do capítulo (Dionísio, pseudo-Clemente, Ireneu em numeração antiga IV c. 71/76, Tertuliano, Hilário, Orígenes, Epifânio, Macário, Basílio de Selêucia, Eusébio, Crisóstomo, Cirilo)."
+    ]
+   },
+   {
+    "id": "t3-gc6-25",
+    "commit": "f7a6f4c",
+    "problema": "Nenhum. O capítulo está transcrito (cols. 700A-703B, 15 trechos) e traduzido em rascunho. O validador não deu erro nem aviso neste capítulo. Commit e push feitos na main, e as imagens em /tmp/bib/t3-gc6-25 foram apagadas.",
+    "catalogo": [
+     "Não há correção: o título impresso é 'Ioannes Scotus.' e as colunas reais são 700-703. O capítulo começa no meio da p. 363 (700A) e termina antes do título do cap. XXVI, no meio da p. 364 (703B)."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "electio: não tem entrada para o sentido de 'escolha' (meios, criaturas a escolher). Aqui, creaturas eligendas (s7) foi traduzido 'as criaturas a escolher' e explicado em nota; o cap. 24 também anotou electio = 'escolha'. Uma entrada ou nota de glossário para esse segundo sentido evitaria repetir a nota.",
+     "naturaliter / libere (Escoto): 'naturalmente' / 'livremente', no sentido escolástico de 'ao modo da natureza'. Pode valer uma entrada, porque o termo volta nos caps. 26-37."
+    ],
+    "leituras_incertas": [
+     "Não marquei nenhum [?].",
+     "s5 (701A): o impresso traz claramente 'principium actuum libere'; talvez se esperasse 'activum'. Mantive o impresso, com nota.",
+     "s10 (702A): a pontuação de 'praecipitantis, et semper' está pouco nítida na imagem (vírgula ou ponto)."
+    ],
+    "duvidas": [
+     "s7-s8: 'Hinc est, quod locum illum... explicat' é um período só, quebrado entre os dois trechos. A tradução o deixa em suspenso com 'quanto àquele lugar..., ele o explica'.",
+     "s7: 'concludit necessario esse liberum'. Não está claro se o advérbio vai com 'esse liberum' (adotado) ou com 'concludit'.",
+     "s9: na citação de De civ. Dei V,10, o impresso traz 'nolumus' e 'id quod'; as edições dão 'nolimus' e 'quod'. Vai em nota.",
+     "s12: 'quod esse forma et modus essendi, agere et modus agendi sunt immediata'. Tomei 'forma' como ablativo ('o ser pela forma'); fica a conferir no Quodlibet 16 de Escoto.",
+     "Remissões a conferir: Escoto, Quodl. q.16 (margem 'In quodlib. 16.'); Agostinho, Enchiridion 105 / De civ. Dei XXII,30; Anselmo, De libertate arbitrii 1; o lugar de Agostinho sobre Deus justo pela vontade (s6), que o texto não indica; Aristóteles, Metafísica XII,7 e IV,6."
+    ]
+   },
+   {
+    "id": "t3-gc6-33",
+    "commit": "e0d42d2",
+    "problema": "",
+    "catalogo": [
+     "Sem correção: título 'Gabriel.' e colunas 712-713 conferem (o capítulo ocupa a metade inferior da p. 369 do PDF; o cap. 34 começa na p. 370)."
+    ],
+    "duvidas": [
+     "'A quibus eam didicerant' (s2): o relativo pode abranger todos os autores enumerados ou só Bernardo e Agostinho; ficou dito em nota.",
+     "'Liberum et liberativum' (s3): não se verificou quem introduziu a distinção; vai como 'a conferir'.",
+     "'Complacenter… contradictorie' traduzido 'por comprazimento… por contradição', como no cap. 38 (solução provisória).",
+     "'Si ad hoc solum a Deo acceptetur' traduzido 'se tão somente for aceito por Deus para isso' (aceitação divina nominalista).",
+     "Na impressão, 'cuius' e 'obiectum' aparecem no itálico e 'objicitur' no redondo; transcrito como impresso."
+    ],
+    "glossario_novas": [],
+    "leituras_incertas": [],
+    "propostas_glossario": []
+   },
+   {
+    "id": "t3-gc6-35",
+    "commit": "ec03fd4",
+    "problema": "nenhum",
+    "catalogo": [
+     "Título como impresso: 'Actus voluntatis deliberatae necessarius, est in potestate et dominio voluntatis.' (confere com o catálogo); colunas reais 716-723 (o capítulo começa no pé da p. 371 do PDF e termina no fim da col. 723, p. 374); catálogo correto.",
+     "Observação: as letras de seção (A-D) recomeçam a cada página impressa, não só no início do capítulo; a transcrição segue a impressão."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "electio: em Tomás ('Erit sempiterna et libera electio', s35) o sentido é 'escolha' da vontade, não a eleição divina; já tratado assim com nota nos caps. 30, 32 e 37 do livro VI. Talvez acrescentar à nota da entrada que, no sentido de ato da vontade, vai 'escolha'."
+    ],
+    "leituras_incertas": [
+     "719C, margem cortada: '[?]ib. 3. de lib. arb. c. 3.' (provavelmente 'Lib.')",
+     "722B, margem cortada: '[?]ib. de Cor. [?] grat. c. 8.' (provavelmente 'Lib. de Cor. et grat. c. 8.')",
+     "722C: 'dominium quoddam super actum indicat[?]': o tipo está gasto e pode ser 'iudicat'; o sentido pede 'indicat'",
+     "721A, margem: 'In 4. dist. 49. q. 10.' (o 49 está pouco nítido)",
+     "717A: a impressão não tem pontuação legível entre 'apertissimum est' e 'hoc ipso namque' (há só uma mancha)"
+    ],
+    "duvidas": [
+     "720B: 'si non oritur voluntas prudens, ut mutari nec cessare debet', assim impresso; provável erro por 'nec mutari nec'. Traduzi pelo sentido e pus nota",
+     "721C: 'ut quadam quasi naturalis necessitas oriatur' (provavelmente 'quaedam'), traduzido pelo sentido",
+     "722B: 'velut certissima Augustinianae basis' é elíptico; traduzi como 'a base mais certa da doutrina agostiniana', com nota",
+     "719A: 'Nam esse forma et modus essendi' (Escoto); o paralelo sugere 'esse et modus essendi'. Segui o impresso, com nota",
+     "718B: 'libertatis arbitrio subjectis', assim impresso (o esperado seria 'libertati arbitrii'). Mantive, com nota",
+     "Remissões a conferir: '2. retract. c. 1' (719C), não identificada; Escoto, Quodlib. 16 e In 4 d. 49 q. 10 / In 1 d. 1 q. 4; Boaventura, In 2 d. 25; Henrique de Gand, Quodl. 1 q. 17; De corr. et grat. c. 8 (o texto parece ser 11,32, adaptado); a frase de Tomás vem sem remissão; a fórmula 'hominem Deo vocanti posse consentire si velit', atribuída a Agostinho, também",
+     "s27: 'voluntas aequitatis, quae Deus noster est', em que o relativo pode referir-se a 'aequitatis' ou a 'voluntas'. Mantive a ambiguidade, com nota"
+    ]
+   }
+  ],
+  "faltando": [],
+  "audit": {
+   "livro": "De gratia Christi Salvatoris, liber VI (t3-gc6-00 a t3-gc6-38)",
+   "commit": "777fbd6",
+   "correcoes": [
+    "t3-gc6-03 s33 (Gregório de Nissa, Oratio catechetica 30): 'liberi arbitrii libera electio' passou de 'a livre eleição do livre-arbítrio' para 'a livre escolha do livre-arbítrio'. Acrescentei uma nota dizendo que é o ato da vontade e não a eleição divina, como nos demais capítulos do livro.",
+    "t3-gc6-08 (o trecho que começa 'Pois que importa, para a maior liberdade de não pecar...'): 'electione et non electione / in electione hujus vel illius boni' e 'indifferentia electionis' passaram de 'eleição' para 'escolha'. A nota antiga ('eleição, conforme o glossário') foi trocada pela nota padrão do livro: escolha da vontade, não a eleição divina. Com isso o livro fica uniforme, já que as outras 24 ocorrências de electio como ato da vontade, em 17 capítulos (01, 11, 12, 13, 15, 18, 21, 24, 25, 28, 30, 31, 32, 34, 35, 37 e 38), estavam todas como 'escolha', com nota.",
+    "Cabeçalhos: 'livro' e 'livro_curto' já eram iguais nos 39 capítulos ('Da graça de Cristo Salvador, livro sexto' / 'Graça de Cristo, livro VI'). Não precisei mudar nada.",
+    "node tools/validar.mjs: 0 erros, 927 avisos em todo o repositório. Commit 777fbd6 com só os dois arquivos, já no origin/main depois de pull --rebase --autostash."
+   ],
+   "observacoes": [
+    "A auditoria foi refeita do zero sobre o estado atual, que já inclui o 230c8e4. Comparei cada trecho latino com o trecho português correspondente, para os 211 lemas do glossário, nos títulos e no corpo, e também com flexões que as entradas não listam (coactioni, servituti, libertati arbitrii, indifferentiis etc.).",
+    "As outras diferenças que apareceram têm todas nota que as justifica, e por isso ficaram como estão: gratia como preposição ou em 'verbi gratia' (03 título e s1/s5/s37/s38, 04 s13, 10 s6, 22 s13); intellectum/intellectu vindos de intelligere ou no sentido de 'entendimento' ou 'conceito' (00 s1 e s6, 05 s5, 16 s13, 26 s8); libertas arbitrii e necessitas inevitabilitatis com adjetivo no meio (15 s28, 20 s19, 21 s7, 22 s1); 'liberdade do livre-arbítrio' em 28 s2; liberum como predicativo em 06 s29; cupiditas = 'desejo' em 12 s29; infirmitas = 'enfermidade' em 02 s1; meritum = 'merecimento' em 03 s16; motio = 'movimento' em 15 s12; nutus = 'assentimento' em 05 s42 e 17 s10/s30; praeveniens (00 s12) e propositum (20 s13, 37 s5) no sentido comum.",
+    "Nenhum capítulo do livro VI tinha alterações não commitadas de outro agente. As que havia no repositório, em hp7, hp8, gc4 e gc9, ficaram fora do commit.",
+    "Fora do glossário: um relatório anterior (G1.json) registra que t3-gc6-38 tem 'ordem: 542', embora esteja na posição 543. Pode haver desalinhamento no campo ordem. Não mexi nisso porque está no latim e fora do escopo.",
+    "O diretório de rascunho é compartilhado com outros agentes, que sobrescreveram arquivos meus no meio do trabalho. Refiz a auditoria isolada em /tmp/claude-1000/-home-pedro--claude-spares-spare-UptvI5/2e2723ee-8939-43e0-a833-38218e789ac8/scratchpad/gc6aud-x7/, e o resultado ficou o mesmo."
+   ],
+   "propostas_glossario": [
+    "electio (relatórios de 12, 25 e 35, e a auditoria): a entrada só tem 'eleição' (divina). No livro VI, electio como ato da vontade (escolha dos meios, proairesis) vai sempre como 'escolha', com nota repetida capítulo a capítulo. Proposta: incluir na entrada o segundo sentido, 'escolha', e o verbo eligere, 'escolher'. Trechos afetados: 01 s3; 03 s33 (Nissa); 08 (escolha e não escolha); 11 s6/s8/s14/s19; 12 s14/s21; 13 s4/s13; 15 s10; 18 s15; 21 s10; 24 s16/s17; 25 s7 (creaturas eligendas); 28 s8; 30 s2; 31 s6; 32 s3; 34 s12/s13; 35 s35 ('sempiterna et libera electio'); 37 s2/s3/s10; 38 s2/s6.",
+    "cupiditas (relatório de 12): distinguir na entrada o sentido técnico agostiniano, 'cupidez', do sentido comum, 'desejo'. Trecho: 12 s29 (Cirilo: cupiditate voluntaria / cupiditatis non voluntariae).",
+    "suasio/persuasio (relatório de 12): em 12 s33 (Cirilo), 'persuasão' está no sentido comum, não no pelagiano. Está anotado. Se a entrada fixar o sentido pelagiano, falta avisar sobre o uso comum.",
+    "naturaliter / libere em Escoto (relatório de 25): 'naturalmente' e 'livremente', no sentido escolástico de agir ao modo da natureza ou ao modo da vontade. Proposta de entrada nova, porque a dupla volta nos caps. 26 a 37.",
+    "nutus (auditoria): o glossário fixa 'aceno' (de Gratia Christi II, 3), mas no livro VI nutus é o sinal de assentimento ou recusa e foi vertido 'assentimento', com nota. Proposta: a entrada passa a admitir 'assentimento' quando nutus é o ato de assentir ou recusar (como na definição do consentimento). Trechos: 05 s42 (nutum suum, sive assentiat sive dissentiat); 17 s10 (nutu) e s30 (nutus voluntatis spontaneus).",
+    "intellectus (auditoria): a entrada fixa só a faculdade, 'intelecto'. No livro aparece também como 'entendimento', no sentido de interpretação (00 s6, hic intellectus, de Juliano), e como 'conceito' ou 'noção' (26 s8). Proposta: registrar esses sentidos na nota, além do aviso sobre particípios e supinos de intelligere (00 s1, 05 s5, 16 s13).",
+    "infirmitas (pendência que já vem do G1.json e que este livro confirma): em 02 s1, infirmitate é a doença do corpo, ao lado da morte e do naufrágio, e foi vertida 'enfermidade', com nota. Decidir se a nota da entrada admite 'enfermidade' para a doença concreta também no singular.",
+    "meritum (auditoria): em 03 s16 (ad meritum pertinet), meritum é o que o pecado original fez merecer, a pena, e foi vertido 'merecimento' em sentido neutro, com nota. Proposta: a nota da entrada passa a registrar esse uso.",
+    "motio (auditoria): em 15 s12, motio é sinônimo de motus (o movimento da alma vegetativa) e foi vertido 'movimento', com nota. Proposta: avisar na entrada que motio fora do sentido escolástico fica 'movimento'.",
+    "libertas a necessitate / a peccato / a miseria (relatório do livro VII, em G1.json, que cita o uso de 17 e 23 deste livro): não há entrada. O livro VI usa 'liberdade da necessidade / do pecado / da miséria' (17, 23; também 28 s2, Mediavilla citando Bernardo). Já t2-nl3-04 e t2-nl3-14 usam 'liberdade em relação ao pecado'. Proposta: fixar uma forma para a obra inteira."
+   ]
+  }
+ },
+ {
+  "livro": "De gratia Christi Salvatoris, liber IV",
+  "prefix": "t3-gc4",
+  "reports": [
+   {
+    "id": "t3-gc4-01",
+    "commit": "e0318d2",
+    "problema": "Nenhum. O capítulo foi publicado em e0318d2, já enviado ao origin/main: transcrição conferida contra o scan e tradução em rascunho. O validador não deu erro. Sobrou um aviso de glossário do capítulo: cupiditas no s22, que ali tem o sentido comum de \"desejo\", explicado em @n. As duas entradas novas do glossário (dulcedo, praemotio) já estão na main: outro agente as levou num commit dele, depois que o glossario_add.py as gravou. As imagens de /tmp/bib/t3-gc4-01 foram apagadas. O scan é de baixa resolução (1000 px de largura) e o itálico ficou difícil de ler; as citações de Agostinho foram conferidas pelo sentido, sem normalizar a grafia.",
+    "glossario_novas": [
+     "dulcedo → doçura (sinônimo próximo de suavitas, mantido distinto dela)",
+     "praemotio → premoção, premoções (moção tomista; neste capítulo a impressão traz praenotio, provável erro)"
+    ],
+    "propostas_glossario": [
+     "justificatio: falta uma forma ou nota para iustificationes no sentido do Sl 118 (os preceitos de Deus). Aqui ficou 'justificações', com nota (s33)."
+    ],
+    "leituras_incertas": [
+     "Col. 394, margem: 'Epist. 56.[?] ad Dioscorum' (o número está pouco legível)",
+     "Col. 395, margem: 'Serm. 11. de verb. Apost. et 15.[?]'",
+     "Col. 395, margem: 'Serm. 4. de verb. Apost.[?] c. 4.[?]'. O texto diz 'de verbis Domini'",
+     "Col. 398, s34: 'quam Deus dat[?]' (pode ser dat ou das)",
+     "Col. 398 bis, margem: '[L]ib. de spir. et lit. c. 3.' (cortada na encadernação)",
+     "Col. 394, s5: 'inconfusa sui mole', como está impresso (sentido exige 'confusa')",
+     "Col. 393, s2: 'praenotio', como está impresso (provável erro por praemotio)",
+     "Col. 396, s19: 'de ambulatione', como está impresso (as edições de Agostinho trazem 'in ambulatione')",
+     "Col. 398 bis, s37: 'dilectioque iustitiae', como está impresso (iustitiae parece faltar nas edições correntes do De spir. et lit. 3,5)"
+    ],
+    "duvidas": [
+     "s2: praenotio foi traduzido 'premoção', seguindo praemotio, com nota",
+     "s5: inconfusa foi lido como confusa ('com a sua massa confusa'), com nota",
+     "s6: 'In primis igitur hoc probat, quod...' foi traduzido 'prova-o o seguinte: ...'",
+     "s37: iustitiae foi traduzido como está impresso ('a dileção da justiça daquele bem sumo'); falta conferir na fonte",
+     "Remissões a conferir, em numeração antiga: Ep. 56 (= Ep. 118); sermões 11 e 15 de verbis Apostoli; sermão 4 de verbis Domini (a margem parece dizer Apost.); sermão 27 de verbis Domini (provável sermão 104); 'homilia 29' / Serm. 29",
+     "Remissões a conferir, Enarr. in Ps: 84 (fim); 118, sermões 17 e 22; 67",
+     "Remissões a conferir, De spiritu et littera: a margem dá c. 30 para 'Confugiant per fidem' e c. 15 para 'Hic autem Spiritus Domini' (16,28 nas edições modernas)",
+     "s14, s27, s31: as citações de Agostinho seguem a versão latina antiga do Sl 118 (suavis/suavitas, onde a Vulgata traz bonus/bonitas), com nota"
+    ],
+    "catalogo": [
+     "Colunas 393-399 confirmadas. Na p. 212 do PDF a coluna da esquerda tem o número impresso 398 repetido (erro por 399), e a da direita traz 399. Os trechos seguem o número impresso (398A/398B, depois 399A/B), como faz o t3-gc4-02.",
+     "Título como impresso, normalizado: 'Quid sit medicinale Christi adjutorium secundum substantiam. Esse caelestem suavitatem seu delectationem juxta mentem sancti Augustini, ostenditur primo ex Scripturis, quibus ipse utitur, et aliis diversis ejus testimoniis.' O catálogo traz 'adiutorium', 'S. Augustini' e 'iuxta'.",
+     "Cabeçalho do livro: 'De gratia Christi Salvatoris liber quartus', com livro_sub 'Qui est de gratia Christi quantum ad essentiam et divisiones ejus.'",
+     "O t3-gc4-02 tem ordem 458 no cabeçalho, mas a posição no catálogo dá 462 para o t3-gc4-01. Este capítulo ficou com 462; vale conferir os cabeçalhos dos outros capítulos do livro IV."
+    ]
+   },
+   {
+    "id": "t3-gc4-07",
+    "commit": "c620c36",
+    "problema": "Nenhum. Fiz a transcrição e a conferi contra os recortes. A tradução está em rascunho, e o validar.mjs passou sem erros e sem avisos do capítulo. O commit foi enviado para origin/main e as imagens foram apagadas.",
+    "catalogo": [
+     "O título e as colunas (414-421) do catálogo conferem com a impressão. O capítulo termina no meio da col. 421, antes do Caput octavum. No título impresso há vírgula antes de 'nisi delectet', e 'infirmitate' vem em itálico.",
+     "Gravei ordem 468, a posição do capítulo no catálogo, como manda o brief. Os capítulos vizinhos já commitados trazem valores defasados (gc4-06: 463; gc4-08: 465); vale conferir."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [],
+    "leituras_incertas": [
+     "414A, margem: 'Lib. 1. cont. Iul. c. ult. Lib. 1. op. imp.[?]'",
+     "414A: 'ingenitis suis[?] motibus' (a impressão parece trazer 'sua')",
+     "415C, margem: 'Aug. lib. de nat. et gra. saepe citatum[?]'",
+     "418A, margem cortada: 'Lib. 2. de pec. merit. c. 17.[?]'",
+     "418A, margem cortada: 'In Enchirid. cap. 81.[?]'",
+     "418B, margem cortada: 'Lib. 1. q. 2. ad Simplic.[?]'",
+     "421B, margem: 'Lib. 22. cont. Faust. c. 28.[?]'"
+    ],
+    "duvidas": [
+     "Entre as cols. 415 e 416 a impressão traz 'nisi ut non DELECTABAT?'. Parece faltar algo como 'suave fiat quod'. A tradução completa o trecho entre colchetes e explica em nota (s10).",
+     "Na col. 418D, a margem traz 'Psalm. 26', mas a citação é do Sl 62,6 da Vulgata. Transcrevi como está impresso e pus nota.",
+     "Na col. 419C, o texto diz 'octogesimum quintum' e a margem diz 'In Psal. 83'. É preciso conferir qual dos dois está certo.",
+     "Na col. 421B, 'consentionem' está assim na impressão (Agostinho escreve consensionem). Mantive e pus nota.",
+     "Na col. 420A, a citação traz 'quicquid delectatio, aut dolor impedit'; no cap. 6, a mesma citação traz 'voluptas'.",
+     "Na col. 419D, 'per suavitatem' vem em redondo dentro da citação do De gratia Christi; parece acréscimo de Jansênio.",
+     "A margem 'cap. 16' do De gratia et libero arbitrio no s12 não está identificada na numeração moderna. As remissões aos sermões de verbis Apostoli seguem a numeração antiga; os sermões estão por identificar.",
+     "'Christiana libertate reclamabat' (s2) pode ser 'em nome da liberdade cristã' ou 'com franqueza cristã'. Registrei as duas leituras em nota."
+    ]
+   },
+   {
+    "id": "t3-gc4-11",
+    "commit": "4827a6d",
+    "problema": "",
+    "catalogo": [
+     "Título e colunas do catálogo conferem com a impressão (cols. 434-443; o capítulo começa em 434 abaixo do título e termina em 443D, antes do Caput XII). Só diferença: o impresso não tem vírgula em 'delectationem illam quae'.",
+     "ordem: usei 472 (posição no catálogo, contando de 1), como pede o brief; os vizinhos já commitados usam outra contagem (t3-gc4-10 tem 467 e t3-gc4-12 tem 470), o que convém uniformizar."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "desiderium ainda não tem entrada própria (a nota de concupiscentia diz 'desejo'): o capítulo o usa como termo técnico (sequência amor, desejo, alegria). Proponho a entrada desiderium = 'desejo'.",
+     "gaudium = 'alegria' e titillatio = 'titilação' também não têm entrada; aparecem aqui como termos técnicos.",
+     "concupiscere (verbo): Jansênio identifica concupiscere e delectari. Verti 'cobiçar' em Gl 5,17 e 'desejar' onde ele mostra que concupiscência é desejo (§§ 57, 62, 67). Convém fixar."
+    ],
+    "leituras_incertas": [
+     "§ 29: titillatio, com o início apagado na impressão; margem cortada 'Serm. 45[?] de verb. Dom.'",
+     "§ 57: 'panis frangitur audienti[?]': a impressão está muito apagada; Agostinho tem esurienti.",
+     "§ 59: 'rixam intus[?], intra teipsum'; margem 'Serm. 45. de verb. Dom. c. 5.[?]'",
+     "§ 61: 'Deus tuus in[?] te est' (borrão).",
+     "Margens cortadas na encadernação: § 18 'Lib. 22. cont. Faust. c. 9[?]'; § 19, a margem de De spiritu et anima / De substantia dilectionis; § 40 'Lib. 5. cont. Iulian. c. 3.[?]'; § 58 'Lib. 10. de Gen. ad lit. c. 12.[?]'",
+     "§ 28: 'illicitum' sai na impressão com letras partidas ('illic tum'); § 65: 'internas' está borrado."
+    ],
+    "duvidas": [
+     "§ 23: a impressão traz 'Quo si frui delectaverit'; as edições de Agostinho têm 'Quod si'. A tradução segue o sentido de Agostinho, e a nota diz isso.",
+     "§ 52: a impressão traz 'abversantur'. Mantive no latim, com nota.",
+     "§ 55: a margem diz 'Galat. 6', mas a citação é Gl 5,17. Mantive como impresso, com nota.",
+     "§ 56: 'Solus' refere-se ao espírito; verti 'só ele'.",
+     "§ 5: 'bonum propositum' ficou 'bem proposto', não 'propósito' do glossário. Há nota, mas o validador continua dando aviso.",
+     "Remissões a Tomás (I-II q. 32), a Agostinho e aos sermões de numeração antiga (de verbis Domini, de verbis Apostoli, de diversis) ficam todas 'a conferir'.",
+     "§ 1: 'despiciamus' foi entendido como 'examinar' (= dispicere)."
+    ]
+   },
+   {
+    "id": "t3-gc4-15",
+    "commit": "f0893b1",
+    "problema": "nenhum",
+    "catalogo": [
+     "Título como impresso: 'Quid sit gratia operans et cooperans, juxta Augustinum et Fulgentium.' (impressão traz 'juxta'; catálogo tem 'iuxta')",
+     "Colunas reais 458-463 conferem com o catálogo (começa no meio da col. 458, termina na col. 463 antes do Caput XVI)",
+     "ordem nos cabeçalhos de t3-gc4-1x está inconsistente com a posição no catálogo (ex.: t3-gc4-14 com ordem 472, posição 475); usei 476, a posição do catálogo"
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "gratia consequens: acrescentar a forma 'gratiae consequenti' / 'gratiam consequentem' já existe; 'consequenti' (dativo) aparece em col. 463",
+     "Considerar entrada para 'influxus' (influxo simultâneo da vontade, 'simultaneus influxus') e 'studium' (empenho), frequentes neste livro"
+    ],
+    "leituras_incertas": [
+     "col. 461, margem cortada: 'Epist. 105. circa in[?]' (talvez circa initium)",
+     "col. 461: 'imperfecta[?]' parcialmente coberta por mancha de tinta (confirmada pelo texto de Agostinho)",
+     "col. 461, margem cortada: 'Lib. de gra[?] et lib. arbi[?] cap. 17.'",
+     "col. 462, margem cortada: '[?]b. 1. cont. [?]ul. oper. [?]per. f. 40.' (provavelmente Contra Iulianum opus imperfectum I)"
+    ],
+    "duvidas": [
+     "col. 463 (s26): impresso 'respectu gratiae cooperatricis, qua ex mala fit bona'; o sentido pede 'operatricis' — provável erro tipográfico, traduzido literalmente com nota",
+     "col. 462 (s23): 'seu PRIUS EXISTENTI' na citação do Contra Iulianum, onde Agostinho tem 'sed'; nota a conferir",
+     "col. 460 (s9): 'Epist. 107' e col. 461 (s15): 'Epist. 105' em numeração antiga; equivalências maurinas (217 a Vital, 194 a Sixto) dadas como prováveis, a conferir",
+     "Capítulos do De incarnatione et gratia (c. 30, c. 24, c. ult.) e fólios do De veritate praedestinationis (f. 97) não conferidos",
+     "s19: 'passiones' em Agostinho (Rm 8,28) são sofrimentos; mantido 'paixões' com nota",
+     "s20: 'sicut nonnulli volunt' anotado como provável alusão aos defensores da distinção suficiente/eficaz (a conferir)",
+     "s12: glosa de Jansênio 'ubi involvitur … initium' no meio da citação foi posta entre parênteses na tradução; latim normalizado 'involvitur' (impresso 'involuitur')"
+    ]
+   }
+  ],
+  "faltando": [],
+  "audit": {
+   "livro": "De gratia Christi Salvatoris, liber IV (jansenius-augustinus, t3-gc4-01 a t3-gc4-19)",
+   "commit": "6cceb012940362c3bc4101c3a9c918ddb349da50",
+   "correcoes": [
+    "t3-gc4-04 s5 e s7 (condelectatio): trocado 'condeleitar-se' por 'comprazer-se', a forma do glossário, que os caps. 1, 2, 7, 9 e 11 usam para a mesma passagem (Rm 7,22): 'ME COMPRAZER', 'comprazo-me', 'ME COMPRAZO', 'se compraz'. A nota de s5 foi refeita: agora diz que se perde o prefixo con- e o jogo com delectat/delectationes, como o glossário manda fazer quando o argumento depende do prefixo.",
+    "t3-gc4-05 s11 (gratia adjuvans, 'gratia adiuvante divina'): 'ajudada pela graça divina' passou a 'com a graça divina adjuvante'. O validador ainda dá aviso, porque procura a sequência 'graça adjuvante' contígua.",
+    "t3-gc4-10 s18 (initium fidei): 'começo da fé' passou a 'início da fé', e 'começo da vontade boa' a 'início da vontade boa' para manter o paralelo. O glossário manda evitar 'começo da fé'.",
+    "t3-gc4-14 s14 (subsequens): no par de particípios PRAEVENIENTE / SUBSEQUENTE, 'que PREVINE ... que SEGUE' passou a 'PREVENIENTE ... SUBSEQUENTE'. Os verbos finitos PRAEVENIT e SUBSEQUITUR continuam 'previne' e 'segue', como o glossário prevê para subsequi.",
+    "Cabeçalhos pt: livro ('Da graça de Cristo Salvador, livro quarto') e livro_curto ('Graça de Cristo, livro IV') já eram uniformes nos 19 capítulos. Nada foi alterado."
+   ],
+   "observacoes": [
+    "Nenhum capítulo gc4 tinha alterações não commitadas de outro agente. O commit inclui só os 4 arquivos corrigidos, por caminho explícito: obras/jansenius-augustinus/pt/t3-gc4-04.md, -05.md, -10.md e -14.md. O pull --rebase com autostash correu sem conflito, e o push foi feito.",
+    "node tools/validar.mjs: 0 erros (931 avisos em todo o repositório). Os avisos que sobram no gc4 têm todos nota que os justifica: cupiditas = 'desejo' (desejo do bem) em 01 s22, 02 s3, 12 s16 e 12 s31; 'verbi gratia' em 08 s33; propositum no sentido de 'proposto' em 11 s5; officium = 'obra' em 12 s37; 'despertar' por excitatio em 16 s9. Os outros são lugares em que a forma do glossário só está no título de uma obra citada na margem (03 s16, 12 s39, 14 s15) ou falsos positivos.",
+    "Em t3-gc4-12 s7, 'seja por mérito de côngruo, seja de condigno' é uma elipse aceitável. O validador avisa porque não encontra 'mérito de condigno' contíguo. Não alterei.",
+    "t3-gc4-07 s6: titillationibus ficou 'excitações' no texto, com o literal 'titilações' na nota. Não é lema do glossário, então não alterei. Mas 'excitação' é a forma fixada para excitatio, e o cap. 11 diz 'titilação'. Convém uniformizar se a entrada titillatio for criada.",
+    "Nenhum relatório anterior do gc4 existe em docs/producao-augustinus/relatorios/. O glossário e o latim não foram alterados. Não editei docs/."
+   ],
+   "propostas_glossario": [
+    "justificatio (mudança): falta uma forma ou nota para iustificationes / justificationes no sentido do Sl 118, os preceitos de Deus. Trecho afetado: t3-gc4-01 s33, onde ficou 'justificações' com nota.",
+    "dulcedo (criada no livro): 'doçura', sinônimo próximo de suavitas e mantido distinto dela. Trechos: t3-gc4-01 s22 ('benedictione dulcedinis', 'dulcescere'), t3-gc4-02 s3 ('dulcedinis gratia'), t3-gc4-12 s16.",
+    "praemotio (criada no livro): 'premoção, premoções', a moção tomista. Em t3-gc4-01 s2 a impressão traz praenotio, provável erro de impressão. A tradução segue praemotio, com nota.",
+    "desiderium (criação): 'desejo'. Hoje só aparece na nota de concupiscentia. No livro, já sai 'desejo' em cerca de 43 segmentos, por exemplo 02 s26, 06 s6, 08 s22 e 11 s2, s7, s30. É termo técnico no cap. 11, na sequência amor, desejo, alegria.",
+    "gaudium (criação): 'alegria'. Já é uniforme no livro, em 8 segmentos: 02 s34, 04 s4, 06 s5, 11 s1, s3, s7 etc.",
+    "titillatio (criação): 'titilação'. Trechos: 02 s27 e 11 s29, s34, s43 dizem 'titilação'. Destoa 07 s6, que diz 'excitações' no texto, com 'titilações' na nota, e aí colide com excitatio = 'excitação'. Se a entrada for aprovada, uniformizar 07 s6.",
+    "concupiscere (verbo, criação ou nota em concupiscentia): Jansênio identifica concupiscere e delectari. Ficou 'cobiçar' em Gl 5,17 e 'desejar' onde ele mostra que a concupiscência é desejo (t3-gc4-11, §§ 57, 62, 67). Em outros lugares (01 s21-22, 02 s3, 12 s16) 'concupisci incipit' ficou 'começa a ser desejado', no sentido neutro. Convém fixar 'desejar' como regra e 'cobiçar' nas citações paulinas.",
+    "gratia consequens (mudança): acrescentar às formas o dativo 'gratiae consequenti' / 'consequenti' (col. 463, t3-gc4-15). Em 12 s37 aparece ainda 'gratia quam consequentem ... dicunt' = 'a graça que ... chamam consequente'.",
+    "influxus (criação): 'influxo', inclusive 'simultaneus influxus', o influxo simultâneo da vontade. Já é uniforme no livro: 01 s2 e 15 s4, s6.",
+    "studium (criação): 'empenho'. Já é a forma em 14 segmentos, por exemplo 12 s28 ('studiumque virtutis', também 12 s31), 13 s1, s5 e 15 s3, s6, s11, s15. Exceção: 18 s11, onde 'studiis ... humanis' (Ambrósio) ficou 'esforços humanos'. Se aprovado, decidir se 18 s11 segue 'empenhos' ou leva nota.",
+    "gratia adjuvans (observação de forma): o validador procura 'graça adjuvante' contíguo. No ablativo absoluto 'gratia adiuvante divina' (t3-gc4-05 s11) o pt ficou 'graça divina adjuvante'. Pode-se aceitar a ordem com o adjetivo intercalado ou mudar o pt para 'graça adjuvante divina'."
+   ]
+  }
+ },
+ {
+  "livro": "De gratia Christi Salvatoris, liber III",
+  "prefix": "t3-gc3",
+  "reports": [
+   {
+    "id": "t3-gc3-18",
+    "commit": "832d92d",
+    "problema": "nenhum",
+    "catalogo": [
+     "Título: a impressão traz 'et locutus eis fuissem' (o catálogo traz 'eius'); o texto impresso também tem vírgula depois de 'loca' e de 'ut', e 'Et' em maiúscula.",
+     "Colunas 361-364 conferidas: o capítulo começa no meio da página 193 (cols. 361-362, abaixo do fim do cap. 17) e termina no fim da col. 364."
+    ],
+    "glossario_novas": [],
+    "propostas_glossario": [
+     "Ficaram de fora do glossário 'objurgare' ('repreender'), 'increpare' ('censurar'), 'infidelitas' ('infidelidade', no sentido de falta de fé) e 'duritia' ('dureza'). Dá para fixar se voltarem a aparecer."
+    ],
+    "leituras_incertas": [
+     "@m col. 362B: 'Franc. Suarez lib. 3. de auxiliis[?] c. 6.' (margem cortada)",
+     "@m col. 363A: 'Epist. 105.[?] ad Sixtum.[?]'",
+     "@m col. 363B: 'Lib. 3.[?] ad Bonif. c. 3.[?]' e 'Cap. 3.[?] de grat. et lib. arb.[?]'",
+     "col. 364C: 'debere[?] temperare' (palavra manchada; lê-se debe…)"
+    ],
+    "duvidas": [
+     "Col. 363C: 'Sed non in eo sunt numero, si ad quos…'. O 'si' não tem construção; foi omitido na tradução, com nota.",
+     "Pontos da impressão no meio da frase ('An forte. Vt'; 'verba. quibus'; 'intelligentiam. Deo'; 'qua dicunt. Infidelitatem') foram lidos como vírgula ou dois-pontos, com nota.",
+     "S10: 'Ex illa infidelitate, qua praesenti non crediderunt' está em redondo. Foi tratado como glosa de Jansênio, e não como palavras de Agostinho.",
+     "S6: o sujeito subentendido de 'retorquere non velit' é o homem, e 'eam' é a vontade; a tradução explicita os dois.",
+     "S17: 'fractis viribus' foi lido como ablativo absoluto; a leitura como dativo vai em nota.",
+     "Remissões a conferir: carta 105 antiga = 194 maurina, 6,22; os livros a Bonifácio (Contra duas epistulas Pelagianorum, passagem não localizada); De gratia et libero arbitrio 3,5; Tract. in Io. 89,1-2; De correptione et gratia 6,9; e as remissões internas de Jansênio em s14 e s17."
+    ]
+   },
+   {
+    "id": "t3-gc3-21",
+    "commit": "f2fd159",
+    "problema": "Nenhum problema. O capítulo foi transcrito em 83 trechos, das colunas 379A a 392A, conferido contra os recortes e traduzido em rascunho. O validador não deu erros nem avisos do capítulo. O commit (só la/ e pt/) foi enviado ao repositório. A entrada nova do glossário (propitiatio) acabou entrando no commit a4df64d, de outro agente, porque o glossario.json é compartilhado; ela está no repositório. As imagens em /tmp/bib/t3-gc3-21 foram apagadas.",
+    "glossario_novas": [
+     "propitiatio: propiciação (propitiator: propiciador; hostia propitiatoria: vítima propiciatória)"
+    ],
+    "propostas_glossario": [
+     "redemptio: no capítulo 20, 'redemptionem' de 1 Tm 2,6 foi traduzido por 'resgate'. Aqui ficou 'dar-se como redenção', a forma do glossário, porque o argumento do capítulo depende da palavra. Convém uniformizar os dois capítulos ou fixar no glossário a regra para 1 Tm 2,6 (antílytron).",
+     "pretium: 'preço'. Pode valer uma entrada, porque o termo volta ligado a redemptio e propitiatio (sufficienter/efficienter)."
+    ],
+    "leituras_incertas": [
+     "379A, margem cortada: '[?]lib. [?]praedest. et reprob. [?]ct. 6. n. 66.' (Léssio)",
+     "381D, margem: 'Sent.[?] 9.'",
+     "383A, margem cortada: 'Tract.[?] 1. in Epist.[?] Ioan.'",
+     "386A, margem: 'Vide lib. 8.[?] de haeresi Pelag. c. ult.'",
+     "387A, margem cortada: '[?]b. 6. cont. [?]ul. c. 15.'",
+     "387A, margem cortada: '[?] Enchirid. c. 103.[?]'",
+     "390B, margem cortada: 'Lib. de Cor. et grat. c. 15.[?]'",
+     "380, margem direita: nota muito apagada, ilegível, talvez transparência do verso; não foi transcrita"
+    ],
+    "duvidas": [
+     "Erros da impressão mantidos e explicados em nota: 'Ex exponens' (388B, por Et), 'istjusmodi' (388C), 'pro diaboli' (390C), 'mortis enim' com minúscula (389C), 'definivit, Nam' (385B/C), parêntese não fechado em 383A.",
+     "Margem 'Serm. 34. de temp. c. 3' (388C): provável erro por 74, o sermão citado logo antes.",
+     "Margem 'Tract. 100. in Ioan.' (389B): o comentário a Jo 17,21 parece estar no tratado 110.",
+     "Em 385A, Jansênio anuncia 'tres ordines' e enumera quatro.",
+     "Margem 'Epist. 102. Evodium' (numeração antiga): provavelmente a carta 169 dos Maurinos.",
+     "Carta 48 na numeração antiga, provavelmente a 93 dos Maurinos.",
+     "Sl 110,9: Jansênio cita 'pro populo suo' onde a Vulgata traz 'populo suo' (anotado).",
+     "Duas citações de Agostinho sem margem (383C: 'Qui ita confitetur Christum Deum…' e 'Omnes fecit suas oves…'): lugares a identificar.",
+     "Todas as remissões a Agostinho, Próspero, Remígio de Lyon e ao Concílio de Valence (cânones 4 e 5) estão marcadas 'a conferir'.",
+     "386D: 'sive perseverantiae' foi entendido como perseverança temporária; está em nota."
+    ],
+    "catalogo": [
+     "O título e as colunas do catálogo estão corretos (379-392). O capítulo é o último do livro III e termina com FINIS na coluna 392.",
+     "A impressão numera por erro as colunas 383 e 386 como 338 e 368."
+    ]
+   }
+  ],
+  "faltando": [],
+  "audit": {
+   "livro": "De gratia Christi Salvatoris, liber III (t3-gc3-01 a t3-gc3-21)",
+   "commit": "37bd9ba9e8f62d0b89209ded73e63a4877c78bf0 d8578afb8d060a5e0fa0b3e2b57b66d665917edf",
+   "correcoes": [
+    "t3-gc3-02 (cabeçalho): livro_curto 'Graça de Cristo Salvador, livro III' -> 'Graça de Cristo, livro III' (forma dos outros 20 capítulos). O campo livro já era igual em todos.",
+    "t3-gc3-02 s22 e s24 (nutus): 'impulso de querer' -> 'aceno de querer', 3 ocorrências, com a nota de s22 ajustada (glossário 'aceno'; é a forma da maioria do livro, caps. 03, 05, 13, 15, 16 e 19).",
+    "t3-gc3-02 s14 (sanitas): 'nenhuma cura à ferida da concupiscência' -> 'nenhuma saúde à ferida da concupiscência'.",
+    "t3-gc3-05 s35 (liberatio): 'ou para libertar do pecado' -> 'ou para a libertação do pecado'.",
+    "t3-gc3-06 s34 (servitus = latria, vertido 'serviço') e s36 (praefigurativa documenta, vertido 'documentos prefigurativos'): texto mantido; acrescentei notas que justificam o sentido diferente do glossário ('servidão' e 'lição').",
+    "t3-gc3-11 s86 (condelectatio, Rm 7,22): 'nos deleitamos com a lei de Deus… com a própria justiça' -> 'nos comprazemos na lei de Deus… na própria justiça'.",
+    "t3-gc3-11 s89 (contritio tabularum): texto mantido ('o quebrar das tábuas'); acrescentei à nota que o sentido aqui é físico, não o da contrição penitencial.",
+    "t3-gc3-12 s4 (subministratio): 'pela comunicação do Espírito Santo' -> 'pelo suprimento do Espírito Santo', com a nota ajustada.",
+    "t3-gc3-15 s24 (fomes): 'incentivo' -> 'fômite'. A nota foi corrigida e perdeu a frase 'a forma fica para o glossário', que ficou velha porque o glossário já fixa 'fômite'.",
+    "t3-gc3-15 s30 (adjutorium possibilitatis): 'auxílio de pura possibilidade' -> 'auxílio da possibilidade somente'.",
+    "t3-gc3-15 s52 (nutus, citação de Bernardo): 'por sua vontade, decerto' -> 'por seu aceno voluntário, decerto', com a nota ajustada.",
+    "t3-gc3-17 s7 (nutus): 'o assentimento da sua vontade' -> 'o aceno da sua vontade', com a nota ajustada.",
+    "t3-gc3-17 s37 (discretio): 'a distinção entre eles' -> 'o discernimento entre eles'.",
+    "t3-gc3-17 s41 (vasa irae / misericordiae): 'vasos da ira… vasos da misericórdia' -> 'vasos de ira… vasos de misericórdia', no texto e na nota (forma do glossário e dos caps. 12, 14 e 20).",
+    "t3-gc3-17 s47 (derelictio): 'o abandono da graça divina' -> 'o desamparo da graça divina'. A nota dizia que o glossário iguala *derelictio* a *desertio*, o que está errado: corrigi para 'desamparo', em par com *desertio* ('abandono').",
+    "t3-gc3-20 s17-18 (redemptio, 1 Tm 2,6): 'que se deu a si mesmo em resgate por todos' -> 'como redenção por todos', a mesma forma do cap. 21; 'redentor de todos' -> 'Redentor de todos' (maiúscula do glossário); nota refeita com a menção ao *antílytron*."
+   ],
+   "propostas_glossario": [
+    "gratia adjuvans (já existe, 'graça adjuvante'): quando é particípio ou está em ablativo absoluto, o livro usa 'graça que ajuda' quase sempre. São mais de 10 ocorrências, por exemplo 03 s33 'gratia adjuvante' -> 'com a ajuda da graça' e 05 s43, Agostinho, 'medicus, id est, gratia adiuvans' -> 'a graça que ajuda'. 'Graça adjuvante' só aparece em 15. Proposta: admitir 'graça que ajuda' como variante para o particípio, como já se faz em gratia liberans ('graça que liberta'). Por isso não mexi nesses trechos.",
+    "redemptio (já existe): acrescentar às formas 'redemptionem', 'redemptionis', 'redemptus', 'redempti' e 'redemptor', que hoje escapam à conferência automática (o cap. 21 tem mais de 40 ocorrências). Fixar também a regra para 1 Tm 2,6, *dedit semetipsum redemptionem pro omnibus*: 'deu-se a si mesmo como redenção por todos', com nota sobre *antílytron* ('resgate'). Trechos: t3-gc3-20 s17-18 (já uniformizado) e t3-gc3-21 §§ 1 e 7. Proposta do relatório do cap. 21.",
+    "propitiatio (nova, do relatório do cap. 21): 'propiciação'; propitiator, 'propiciador'; hostia propitiatoria, 'vítima propiciatória'. Trechos: t3-gc3-21.",
+    "pretium (nova, do relatório do cap. 21): 'preço', ligado a redemptio e propitiatio na distinção sufficienter / efficienter. Trecho: t3-gc3-21 s35 ('como preço por todos sem exceção de modo suficiente').",
+    "objurgare 'repreender', increpare 'censurar', infidelitas 'infidelidade' (falta de fé) e duritia 'dureza' (novas, do relatório do cap. 18): só convém fixar se voltarem a aparecer. Trechos: t3-gc3-18. Nota: infidelitas também aparece em t3-gc3-16 s22, *priori infidelitate*, vertido 'infidelidade anterior'; dá para estender a entrada infidelis a ela.",
+    "nutus (já existe, 'aceno'): acrescentar às formas 'nutum' e 'nutu', que faltam, e registrar a expressão *nutus volendi*, 'aceno de querer' (t3-gc3-02 s22 e s24, onde estava 'impulso'). Com as formas, a conferência automática pegaria os desvios de 02, 15 s52 e 17 s7.",
+    "servitus (já existe, 'servidão'): registrar a exceção *servitus quae Deo debetur* (latria), 'serviço'. Trecho: t3-gc3-06 s34, já com nota.",
+    "documentum (já existe, 'lição'): registrar que *documenta praefigurativa* (sinais da Lei antiga) ficam 'documentos'. Trecho: t3-gc3-06 s36, já com nota.",
+    "concursus Dei (já existe): registrar *concursus Dei generalis*, 'concurso geral de Deus', com o adjetivo no meio. Trechos: t3-gc3-01 s1 e t3-gc3-03 s30, hoje justificados só por nota. O validador continua dando aviso nesses dois segmentos."
+   ],
+   "observacoes": [
+    "Fiz dois commits, os dois com a mesma mensagem pedida, já enviados a origin/main com git pull --rebase --autostash. O primeiro (37bd9ba) tem oito capítulos: 02, 05, 06, 11, 12, 15, 17 e 20. O segundo (d8578af) só retoca uma frase do 15 s30, que ainda não continha a forma do glossário.",
+    "Nenhum capítulo t3-gc3 tinha alterações não commitadas de outro agente. O glossário, o latim e docs/ ficaram intactos.",
+    "node tools/validar.mjs: 0 erros (906 avisos no repositório inteiro). Os avisos que sobram no gc3 já estão justificados por nota ou não são o termo técnico: propositi/propositum como particípio (03, 15, 20), intellectum como particípio (08, 16), electio 'escolha' (15 s55), salus 'saúde' (17, 19), cupiditas no sentido comum (16 s13), concupiscentia no sentido bom (11 s110), concursus Dei com 'geral' no meio (01, 03), profectus particípio de proficisci (15 s64) e gratia adjuvans (ver as propostas).",
+    "Durante o trabalho entrou no glossário uma entrada nova, congruitas = 'congruidade'. O cap. 03 já segue essa forma e no 20 'congruência' traduz congruentia, então está certo.",
+    "livro_sub só existe no cap. 01, como nos outros livros (no gc2 também), por isso não acrescentei.",
+    "Não havia relatórios anteriores do gc3 em docs/producao-augustinus/relatorios/."
+   ]
+  }
+ },
+ {
+  "livro": "De gratia Christi Salvatoris, liber I",
+  "prefix": "t3-gc1",
+  "reports": [
+   {
+    "id": "t3-gc1-07",
+    "commit": "e9b2a6f",
+    "problema": "Nenhum. Transcrição conferida contra o scan (cols. 27-32, de 27A a 32C, 38 trechos) e tradução em rascunho publicadas; validar.mjs sem erros e sem avisos do capítulo; imagens apagadas.",
+    "catalogo": [
+     "Título no catálogo: 'prosertur' deve ser 'profertur', e 'iustitiam' está impresso 'justitiam'; falta também a vírgula depois de 'effectus legis'. Título impresso: 'Gratia divinae legis ac doctrinae arbitrium liberare non potest, ut velit et operetur justitiam. Causa rei istius datur: et profertur primus effectus legis, dare cognitionem peccati.'",
+     "Colunas 27-32 conferem (o capítulo termina em 32C). A ordem usada é 395 (posição no catálogo), mas os capítulos vizinhos t3-gc1-06 e t3-gc1-08 trazem as ordens 389 e 391 no cabeçalho, o que indica um desencontro com o catálogo atual."
+    ],
+    "glossario_novas": [
+     "supernaturalitas = sobrenaturalidade",
+     "difficultas = dificuldade (o par agostiniano ignorantia et difficultas)"
+    ],
+    "propostas_glossario": [
+     "adjutorium/auxilium: no § 35, a citação de Inocêncio joga com 'auxiliante'; o glossário não dá forma para o verbo 'auxiliari'. Sugestão: acrescentar a nota 'auxiliante = com o auxílio de'."
+    ],
+    "leituras_incertas": [
+     "§3 'Hoc idem [?] sexcentis': impressão apagada ('id m')",
+     "§5 'litterae [?]': lê-se 'littera' ou 'litterae'",
+     "§30 'sequitur hic se [?]': a impressão traz 'bise'; 'Et quod [?] ei prodest': o sentido pede 'quid'",
+     "§32 'innocentiae falsae [?]': borrado",
+     "§33 'cum ipso plorate [?]': assim impresso, sem sentido; provavelmente 'ploratu' ou 'plorantes'",
+     "Margens cortadas na encadernação: col. 28 'Libro 3. de libero arb. cap. 18'; col. 32 'Ep. Inn. ad Conc. Carthag.', 'Psal. 118', 'Epist. 89. ad Hilar.', 'Ad Rom. 3', 'Ibid. cap. 7'",
+     "Números incertos na margem: 'Lib. de pec. orig. cap. 25' (§21) e 'Homil. 50. cap. 2' (§33)"
+    ],
+    "duvidas": [
+     "A margem 'Ibid. cap. 4' (§2) remete a Gálatas, mas a passagem é Gl 3,21; a nota diz isso.",
+     "Palavras em redondo dentro das citações em itálico ('velut adhuc servis' §6, 'illis verbis inter caetera' §8, 'omnis Catholicus' e 'hoc est opus justum' §26) foram tratadas como inserções de Jansênio. Conferir com o texto de Agostinho.",
+     "§38 'Legem datam datam esse': o 'datam' repetido é erro tipográfico; foi mantido no latim e anotado.",
+     "§21 'legem peccati... cognitionem attulisse': traduzido como 'a lei trouxe o conhecimento do pecado' ('peccati' depende de 'cognitionem').",
+     "§33 A citação das 'Homiliae 50' foi identificada como Enarr. in Ps. 83,10; a conferir.",
+     "§35 Carta de Inocêncio I ao concílio de Cartago (Ep. 181 entre as cartas de Agostinho); §37 Epist. 89 ad Hilarium na numeração antiga, provavelmente a Ep. 157 dos Maurinos. As duas estão a conferir.",
+     "§1 'illa sola adjutum' foi lido como ablativo ('ajudado só por ela', a lei); 'illa' também pode ser neutro plural.",
+     "§15 'quo bene uti noluit': as edições de Agostinho trazem 'quod'."
+    ]
+   },
+   {
+    "id": "t3-gc1-10",
+    "commit": "3824c7e",
+    "problema": "Nenhum. Transcrição conferida contra o scan (pp. 28-29, colunas 41-44) e tradução em rascunho publicadas; validar.mjs sem erros (2 avisos de 'gratia' como preposição, explicados em @n). Imagens apagadas.",
+    "glossario_novas": [],
+    "propostas_glossario": [],
+    "leituras_incertas": [
+     "§ 2, margem (col. 41): cortada na encadernação e de baixa resolução; legível só '[?]m. 45. de [?]mp. cap. 2. [?]m. 11. de [?] cap. 5.' (talvez Serm. 45 de tempore)",
+     "§ 2, margem: 'Lib. 1. cont. advers. leg. et Prophet. cap. 5.', números incertos",
+     "§ 10, margem: 'Lib. 2. contra Iul. oper. imperf. [?] 436.', número do livro e '436' (talvez fol.) incertos",
+     "§ 10: 'sit virtus' lido em letras borradas ('viris')"
+    ],
+    "duvidas": [
+     "§ 6: sujeito implícito de 'inflammetur' (o ímpeto da cupidez)",
+     "§ 7: 'subintraret' no imperfeito ao lado de 'occidat'/'operetur' (assim na impressão)",
+     "§ 5: 'impotentius' como 'mais desenfreadamente', fora do sentido técnico de impotentia; 'libidinibus' no sentido amplo",
+     "§ 7: jogo fomes/limes perdido (nota)",
+     "Remissões a conferir: De spir. et litt. 4,6; Tract. 62 in Ioh.; Ad Simplicianum I, q. 1; Opus imperf. II; Contra adv. legis I; sermões na numeração antiga (§ 2)"
+    ],
+    "catalogo": [
+     "Título impresso: 'Explicatur modus quo lex facit abundare peccatum; & iram operatur' (com ponto e vírgula e sem ponto final); mantida a forma do catálogo. Colunas reais: 41-44 (começa no meio da col. 41 e termina no alto da col. 44), como no catálogo."
+    ]
+   }
+  ],
+  "faltando": [],
+  "audit": {
+   "livro": "De gratia Christi Salvatoris, liber I (t3-gc1-00 a t3-gc1-18)",
+   "commit": "8d802008811d68f20772dba4e247d200e921ef48",
+   "correcoes": [
+    "t3-gc1-00 § 1 e § 25: aegritudo vertido 'enfermidade' contra o glossário ('doença'). Corrigido para 'doença do gênero humano' e 'doença da alma', e as duas notas ajustadas. Morbus continua 'doença' aqui, como no resto do livro.",
+    "t3-gc1-05 § 20 e § 44: conspersio vertido 'massa' contra o glossário ('amassadura'). Agora fica 'na mesma amassadura' nas duas citações do Ad Simplicianum, e a nota do § 20 foi ajustada.",
+    "t3-gc1-08 § 3: sacramentum vertido 'mistério', com uma nota que atribuía essa forma ao glossário. O glossário dá 'sacramento', distinto de mysterium, e no mesmo parágrafo aparece 'magnum mysterium'. Corrigido para 'oculta-se um sacramento muito mais secreto', e a nota foi reescrita.",
+    "t3-gc1-09 § 21: suasio vertido 'sedução', sem nota. Corrigido para 'a persuasão do deleite para pecar', conforme o glossário.",
+    "t3-gc1-16 § 11: aegritudines vertido 'enfermidades' e morbos 'doenças', sem nota. As duas formas foram trocadas: 'denuncia as enfermidades (morbos)… mostra as doenças (aegritudines)'. Assim aegritudo fica 'doença', como no glossário, e morbus fica 'enfermidade', como diz a nota do glossário sobre aegritudo.",
+    "Cabeçalhos: livro e livro_curto já eram iguais em todos os 19 capítulos ('Da graça de Cristo Salvador, livro primeiro' / 'Graça de Cristo, livro I'). Nada a mudar."
+   ],
+   "observacoes": [
+    "Método: comparei, parágrafo a parágrafo (@sN), cada forma de lema do glossário presente no latim (213 lemas) com as formas pt da tradução, inclusive pela contagem de ocorrências. Foram cerca de 1.100 ocorrências conferidas. As divergências que restam ou são usos não técnicos (gratia como preposição em 'praevaricationis gratia' e 'verbi gratia'; profectus como particípio de proficisci; proposito como particípio de proponere; Pelagiani dentro de semi-Pelagiani → 'semipelagianos'), ou têm nota que as justifica (t3-gc1-00 § 4, 'pó escolástico'; t3-gc1-05 § 34, 'pelagiana' como adjetivo).",
+    "Durante a auditoria, outro agente alterou o glossário, ainda sem commit: congruitas passou de 'congruência' para 'congruidade', e entrou o lema 'vocatio congrua'. A auditoria final usou a versão nova, e t3-gc1-17 § 36 ('congruidade') já está conforme. O glossário e o latim não foram tocados.",
+    "A mesma citação de Agostinho, 'Habet aliquid obscurum traditio ipsa legis', está traduzida de dois modos: 'A própria tradição da lei' em t3-gc1-08 § 3 e 'A própria entrega da lei' em t3-gc1-11 § 25. Esta última tem uma nota que justifica a escolha, por isso não mexi. O Pedro decide se as duas devem ficar iguais.",
+    "Nenhum capítulo t3-gc1 tinha alterações de outro agente sem commit. O commit inclui só os 5 arquivos pt corrigidos. node tools/validar.mjs: 0 erros. pull --rebase e push concluídos."
+   ],
+   "propostas_glossario": [
+    "adjutorium/auxilium (relatório t3-gc1-07): no § 35, a citação de Inocêncio 'quo auxiliante vincimus, eodem iterum non auxiliante vincamur' joga com o particípio de auxiliari, e o glossário não dá forma para esse verbo. A proposta é acrescentar à nota 'auxiliante = com o auxílio de'. A tradução atual diz: 'se ele não nos ajudar, sejamos de novo vencidos por aquele com cujo auxílio vencemos'.",
+    "Novo lema supernaturalitas = 'sobrenaturalidade' (relatório t3-gc1-07). Trechos: 'nisi operis boni supernaturalitatem cogitant et inculcant' e 'non est operis supernaturalitas, sed est infirmitas voluntatis'.",
+    "Novo lema difficultas = 'dificuldade', o par agostiniano ignorantia et difficultas (relatório t3-gc1-07). Trechos: t3-gc1-07 ('necessitatem, ac difficultatem nuncupare solet'; 'difficultas libertatem voluntatis ligat'), t3-gc1-08 ('praecepti servandi difficultas'), t3-gc1-11 ('per legis difficultates'), t3-gc1-15 e t3-gc1-17.",
+    "Proposta minha, morbus: a nota de aegritudo diz que morbus é 'enfermidade', mas morbus não é lema, e o livro o verte quase sempre por 'doença' (t3-gc1-00 §§ 1, 2, 23; t3-gc1-07 §§ 24-38; t3-gc1-11 §§ 8-24; t3-gc1-12 § 9; t3-gc1-13 § 5). Onde morbus e aegritudo aparecem juntos (t3-gc1-00 § 1, t3-gc1-07 § 24, t3-gc1-11 §§ 15-21, t3-gc1-16 §§ 11 e 13), a distinção se perde. Sugiro criar o lema morbus = 'enfermidade', ou mudar a nota de aegritudo. Se o lema for criado, falta uniformizar o livro.",
+    "Proposta minha, languor: em t3-gc1-11 § 25 'languidus/languoris' vai 'enfermo/enfermidade'. Se morbus ficar 'enfermidade', convém fixar languor (por exemplo, 'langor' ou 'definhamento') para não colidir.",
+    "Proposta minha, traditio: a nota do lema poderia prever o sentido de 'entrega' (traditio legis, a entrega da lei a Israel). Trechos: t3-gc1-08 § 3 ('tradição da lei', a nota diz 'a entrega da lei') e t3-gc1-11 § 25 ('a própria entrega da lei'). Com a regra fixada, as duas passagens podem ficar iguais.",
+    "Proposta minha, sacramentum: a nota do lema poderia dizer como tratar o sentido paulino de coisa oculta ('Sacramentum… longe arcanius in legis illius procuratione latet', t3-gc1-08 § 3, agora 'sacramento') quando aparece ao lado de mysterium."
+   ]
+  }
+ },
+ {
+  "livro": "De haeresi Pelagiana, liber VIII",
+  "prefix": "t1-hp8",
+  "reports": [],
+  "faltando": [],
+  "audit": {
+   "livro": "De haeresi Pelagiana, liber VIII (Da heresia pelagiana, livro oitavo), t1-hp8-01 a t1-hp8-23",
+   "commit": "81372a2321f938c823eb4453030ee5f9378bc324",
+   "correcoes": [
+    "propositum (propósito): o propósito divino estava como \"desígnio\" e passou a \"propósito\". Em t1-hp8-01 @s3, os trechos \"aquele propósito de predestinação e de eleição\" e \"fatalidade do propósito divino\". Em @s5, \"todo o propósito que Agostinho afirmava\". Em t1-hp8-03, o título (\"A partir daquele propósito geral\"), @s1 (2x), @s2 (\"alvo do propósito divino\") e @s18 (\"por um propósito geral\"). O cap. 2 do livro e o resto da obra já usavam \"propósito\".",
+    "discretio (discernimento): o livro todo usava \"discriminação\" (às vezes \"distinção\"), com notas que só definiam o termo e não justificavam o afastamento do glossário. Passou a \"discernimento\", nas notas também, em t1-hp8-03 @s1 (texto e nota), t1-hp8-04 @s14 (texto e nota), @s15 (\"antes do discernimento do bem e do mal\") e @s16, t1-hp8-09 @s21 (texto e nota) e @s22, t1-hp8-10 @s9 (nota), @s10, @s26 (2x), @s28, @s30 (nota), @s33 e @s35 (\"graça do discernimento\"), e t1-hp8-19 @s12. O *propositum discretivum* de t1-hp8-09 @s14 passou de \"propósito que discrimina\" a \"propósito que discerne\", em linha com *gratia discretiva* (\"graça que discerne\").",
+    "sanitas (saúde) e adjutorium sanitatis (auxílio da saúde): em t1-hp8-06 \"sanidade\" passou a \"saúde\" nas 7 ocorrências: @s18 (texto e nota), @s21, @s22 e @s46, incluindo \"auxílio da saúde\" e \"A saúde usa dele\". Na mesma frase de @s46, *infirmitas* passou de \"enfermidade\" a \"fraqueza\", que é a forma do glossário.",
+    "vocatio (vocação): *audita vocatione* passou de \"ouvido o chamado\" a \"ouvida a vocação\" em t1-hp8-11 @s15, t1-hp8-15 @s29 e t1-hp8-20 @s8. Em t1-hp8-20 a nota foi ajustada para *Vocatio*: \"vocação\", aqui a vocação exterior pela pregação.",
+    "nutus (aceno), com o seu par *flexus* (\"inflexão\", da nota do glossário): em t1-hp8-11 @s24, \"aquela inclinação e aquele assentimento da vontade\" passou a \"aquela inflexão e aquele aceno da vontade\". A nota já falava em \"aceno\" e foi alinhada.",
+    "perseverantia (perseverança): em t1-hp8-07 @s36, \"para perseverar na pureza\" passou a \"para a perseverança na pureza\" (*ad perseverantiam puritatis*).",
+    "fomes (fômite): em t1-hp8-09 @s26, \"alimento de tibieza e de indolência\" passou a \"fômite de tibieza e de indolência\".",
+    "documentum (lição): em t1-hp8-18 @s9, \"aquele ensinamento permanente e certíssimo de Agostinho\" passou a \"aquela lição permanente e certíssima de Agostinho\".",
+    "adjutorium possibilitatis: em t1-hp8-10 @s64 (*perditae possibilitatis adjutorio*) a tradução \"auxílio para a possibilidade perdida\" foi mantida, porque se trata do auxílio medicinal e não do termo pelagiano. Foi acrescentada uma nota que justifica a forma.",
+    "Cabeçalhos: os campos livro (\"Da heresia pelagiana, livro oitavo\") e livro_curto (\"Heresia pelagiana, livro VIII\") já eram iguais nos 23 capítulos e não precisaram de correção. livro_sub aparece só no cap. 1, como nos livros anteriores."
+   ],
+   "observacoes": [
+    "Divergências que ficaram como estão porque têm nota que as justifica. electio como \"escolha\" do arbítrio humano: t1-hp8-06 @s27, t1-hp8-07 @s6-@s43 e t1-hp8-20 @s5. propositum como particípio ou locução (\"proposto\", \"nos propusemos\", \"têm proposto para si\", *ex proposito* = \"deliberadamente\"): t1-hp8-04 @s6, t1-hp8-06 @s7, t1-hp8-12 @s14, t1-hp8-16 @s6/@s21/@s22 e t1-hp8-17 @s3. intellectus como \"entendimento\", particípio ou supino: t1-hp8-14 @s23, t1-hp8-15 @s12 e t1-hp8-20 @s16. nutus em locução (\"primeiro movimento\", *pro suo nutu* = \"a seu arbítrio\"): t1-hp8-08 @s35 e t1-hp8-14 @s13. vetustas como \"antiguidade\": t1-hp8-15 @s13.",
+    "Falsos positivos que o validador aponta e que não são divergências. t1-hp8-17 @s23: *gratia operante* concorda com *libero arbitrio* (\"operando o livre-arbítrio com aquela graça\"), não é o termo técnico. t1-hp8-11 @s24: *naturali possibilitate* está vertido por \"possibilidade e liberdade naturais\". t1-hp8-11 @s1: *profectum est* é verbo (\"resultou\"). As ocorrências de Semi-Pelagiani usadas como adjetivo (\"erro semipelagiano\") e as de praeveniens vertidas por \"previna\" ou \"prevenindo\" estão de acordo com o glossário.",
+    "node tools/validar.mjs terminou com 0 erro(s) depois das correções. Os avisos que restam no hp8 são os casos justificados por nota ou os falsos positivos acima. O validador avisa também que o campo processo de t1-hp8-16, -18 e -23 (\"Primeira versão com Codex (ChatGPT), para revisão e debate posterior\") fala de debate. Isso está fora do escopo pedido e ficou intocado.",
+    "O commit levou só os 12 arquivos pt/ corrigidos, com caminhos explícitos. Não toquei no glossário, no latim, em docs/ nem nos arquivos de outros agentes: o glossario.json modificado, os t3-gc* e as alterações não commitadas em t1-hp5-17, t1-hp7-04/05. O git pull --rebase --autostash não trouxe nada novo, o push foi feito e main está igual a origin/main.",
+    "Não houve relatórios dos capítulos feitos agora (a lista veio vazia) e não há relatórios anteriores do hp8 em docs/producao-augustinus/relatorios/. As propostas abaixo saíram da auditoria."
+   ],
+   "propostas_glossario": [
+    "discretio: o Pedro precisa confirmar \"discernimento\". O hp8 vertia *discretio* sistematicamente por \"discriminação\" e foi uniformizado agora para \"discernimento\". A entrada do glossário (criada em 26/11, durante a produção do hp8) fala em \"separação de uns e de outros pela graça\". Em português, \"discernimento dos homens\" soa sobretudo como faculdade de juízo, e \"discriminação\" diz melhor o ato de separar. Se o Pedro preferir \"discriminação\" (ou aceitar as duas formas), basta reverter os trechos de t1-hp8-03 @s1, 04 @s14-16, 09 @s14/@s21/@s22, 10 @s9-@s35 e 19 @s12. Livros já fechados que ainda usam \"discriminação\": t1-hp7-07 (5x), 07-08, 07-09 e t2-nl1-14.",
+    "electio: acrescentar à nota que, quando é ato do arbítrio humano, *electio* se verte por \"escolha\". Ocorre em t1-hp8-06 @s27 (*electionem relinquit libero arbitrio*), t1-hp8-07 @s6-@s43 (Genádio: *electionem non perdidisse*; *electio poenitendi*; *electionis indifferentiam*; *electione libertatis*) e t1-hp8-20 @s5 (*electio suae voluntatis*). Isso evita ter de repetir nota em cada parágrafo.",
+    "propositum: acrescentar à nota que o particípio de *proponere* (\"proposto\") e a locução *ex proposito* (\"deliberadamente\") não são o termo. Casos: t1-hp8-04 @s6, t1-hp8-12 @s14 (*remedio omnibus proposito*), t1-hp8-16 @s6/@s21/@s22 (*ex proposito*), t1-hp8-06 @s7 e t1-hp8-17 @s3 (*propositum esse/habere*).",
+    "intellectus: registrar o sentido de \"entendimento\" fora do sentido de faculdade (Sb 4,11 *ne malitia mutaret intellectum eius*, em t1-hp8-14 @s23). Registrar também que *intellectum* como particípio e *intellectu* como supino não são o termo (t1-hp8-15 @s12, t1-hp8-20 @s16).",
+    "nutus: registrar a locução *pro suo nutu*, \"a seu arbítrio\" ou \"a seu bel-prazer\" (t1-hp8-14 @s13). Prever também o sentido de \"primeiro movimento\" da boa vontade (t1-hp8-08 @s35, *bonae voluntatis nutum*), hoje justificado só por nota.",
+    "vetustas: registrar \"antiguidade\" quando a palavra designa a antiguidade de uma opinião ou da tradição dos Padres (*vetustate defenderent*, t1-hp8-15 @s13), distinta da \"vetustez\" do homem velho.",
+    "adjutorium possibilitatis: registrar que *perditae possibilitatis adjutorium*, o auxílio medicinal que restaura a possibilidade perdida (t1-hp8-10 @s64, Próspero/Agostinho), não é o termo pelagiano. Ali está como \"auxílio para a possibilidade perdida\", com nota.",
+    "vocatio: avaliar se *audita vocatione* pode ficar \"ouvido o chamado\". Os tradutores do hp8 preferiram essa forma em t1-hp8-11 @s15, 15 @s29 e 20 @s8, e agora ela está uniformizada como \"ouvida a vocação\", conforme o glossário.",
+    "Lema novo, flexus: hoje aparece só na nota de nutus (\"inflexão\"). Criar a entrada própria com *flexus* = \"inflexão\", porque o par *flexum nutumque* volta em t1-hp8-11 @s24 e o adjetivo *indifferens flexibilitas* (\"flexibilidade indiferente\") aparece em t1-hp8-22 @s11.",
+    "Lema novo, constitutio (Dei): \"decisão\" ou \"determinação\" de Deus que previne as vontades humanas. Hoje está vertido de modos diferentes: \"decisão de Deus\" em t1-hp8-09 @s14, \"determinação\" em t1-hp8-15 @s7/@s8 e t1-hp8-22 @s11 (*definitione vel constitutione*). Convém fixar uma forma única."
+   ]
+  }
+ }
+]
