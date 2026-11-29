@@ -50,6 +50,33 @@ Ex qua fide Apostolus exserte pro se ipso dicit: *Gratia Dei sum id quod sum*; �
 
 Histórico da tradução, no cabeçalho de `pt/`: `estado` (`rascunho`, `cotejada`, `debatida`, `revisada`, `publicada`) dá o selo do capítulo; `processo` diz só como a versão foi feita (ex.: "Primeira versão com Claude, revista por um segundo agente"), sem falar de debate nem de revisão pendente; `debate: AAAA-MM-DD` é gravado pelo `tools/debate.mjs aplicar`. A linha do capítulo ("Debatida com Codex e Gemini em …, N rodadas" ou "Ainda sem debate") sai desses campos e de `debate/<obra>/<id>/`, e o validador recusa `estado: debatida` sem o resumo do debate.
 
+### Contraponto (bloco por capítulo)
+
+Obra que traz a resposta de outros autores a cada capítulo (a *Institutio* de Calvino) guarda-a em `contraponto/<capitulo>.md`, mostrada no leitor abaixo do texto, em duas colunas como o resto:
+
+```
+---
+id: l2-c02
+estado: rascunho
+---
+@nota
+Comentário do editor (parágrafos separados por linha em branco).
+@secao Cadeia de réplicas
+@trecho Fonte católica
+autor: Alberto Pighius
+obra: De libero hominis arbitrio
+lugar: L. II, fól. 22
+edicao: Colônia, 1542
+scan: https://…
+@la
+Texto original…
+@pt
+Tradução…
+@n Nota.
+```
+
+O rótulo de `@trecho` diz o papel do texto (documento oficial, fonte católica, réplica, tréplica católica); o comentário do editor sai sempre identificado como tal. O validador recusa trecho sem `@la` ou `@pt` e contraponto sem capítulo correspondente.
+
 O latim e a tradução precisam ter os mesmos trechos, na mesma ordem: é isso que alinha as colunas do leitor, e o validador recusa o que estiver desalinhado.
 
 ## Comandos

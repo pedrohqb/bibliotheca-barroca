@@ -46,6 +46,25 @@ ${scripts}
 const chamadas = (html, tid, lg) => html.replace(/\s*\{a(\d+)\}/g, (_, n) => `<sup class="ac"><a href="#${tid}-${lg}-a${n}" id="${tid}-${lg}-c${n}" title="Acréscimo ${n}">a${n}</a></sup>`);
 const rodape = (lista, tid, lg, rot, gl) => lista.map((a, k) => `<div class="ac" id="${tid}-${lg}-a${k + 1}"><b><a href="#${tid}-${lg}-c${k + 1}">a${k + 1}</a> ${esc(rot)}</b>${formatar(a, gl)}</div>`).join('');
 const escrever = (rel, html) => { const f = path.join(SAIDA, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
+
+// Contraponto (bloco por capítulo): comentário do editor, subtítulos e trechos das fontes com original e tradução lado a lado.
+const ESTADO_CONTRA = { rascunho: 'Rascunho, ainda sem revisão do tradutor', revisado: 'Revisto pelo tradutor' };
+const linkar = h => h.replace(/https?:\/\/[^\s<)]+[^\s<).,;:]/g, u => `<a href="${u}">${u}</a>`);
+const contraponto = (c) => {
+  const k = c.contraponto; if (!k) return '';
+  let n = 0;
+  const corpo = k.blocos.map(b => {
+    if (b.tipo === 'nota') return `<div class="ed"><b>Comentário do editor</b>${b.texto.map(p => `<p>${linkar(formatar(p))}</p>`).join('')}</div>`;
+    if (b.tipo === 'secao') return `<h3>${esc(b.titulo)}</h3>${b.texto.map(p => `<p class="ed-p">${linkar(formatar(p))}</p>`).join('')}`;
+    const f = b.info, id = `cp${++n}`;
+    const ref = [f.autor && esc(f.autor), f.obra && `<i>${formatar(f.obra).replace(/<\/?i>/g, '')}</i>`, f.lugar && formatar(f.lugar)].filter(Boolean).join(', ');
+    return `<div class="cp-cab" id="${id}"><span class="papel">${esc(b.titulo)}</span>${ref}${f.edicao ? `<span class="ed-ref">${formatar(f.edicao)}${f.scan ? `; <a href="${esc(f.scan)}">ver o scan</a>` : ''}</span>` : ''}</div>
+<div class="t cp"><div class="gut"></div><div class="la" lang="la">${(b.la || []).map(p => `<p>${formatar(p)}</p>`).join('')}</div><div class="pt">${(b.pt || []).map(p => `<p>${formatar(p)}</p>`).join('')}${b.notas.map(x => `<div class="nt"><b>Nota</b>${linkar(formatar(x))}</div>`).join('')}</div></div>`;
+  }).join('\n');
+  return `<section class="contra" id="contraponto"><h2>Contraponto católico</h2>
+<p class="aviso">${esc(ESTADO_CONTRA[k.meta.estado] || k.meta.estado || '')}. Textos históricos traduzidos do original; o comentário do editor é identificado como tal e não é obra dos autores antigos.</p>
+${corpo}</section>`;
+};
 // Histórico do debate, tirado do registro (debate/<obra>/<id>/resumo.md) e da data gravada pelo debate.mjs (campo "debate").
 const REPO = 'https://github.com/pedrohqb/bibliotheca-barroca/blob/main';
 const dataBr = d => { const m = String(d || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[3]}/${m[2]}/${m[1]}` : ''; };
@@ -163,6 +182,9 @@ ${grupos(o.capitulos).map(([livro, cs]) => `<h3 class="livro">${esc(livro)}</h3>
 <div class="pt">${p ? `<p>${chamadas(formatar(p.texto), t.id, 'pt')}</p>${rodape(p.acrescimos, t.id, 'pt', rotAc)}${p.notas.map(n => `<div class="nt"><b>Nota</b>${formatar(n)}</div>`).join('')}` : '<p class="nt">Tradução ainda não feita.</p>'}</div>
 </div>`;
     }).join('\n');
+    if (c.contraponto) c.contraponto.blocos.filter(b => b.tipo === 'trecho').forEach((b, k) => {
+      for (const lg of ['la', 'pt']) if (b[lg]?.length) indice.push({ obra: o.meta.titulo, cap: nomeCap(c) + ' (contraponto)', url: `${o.id}/${c.id}.html`, id: `cp${k + 1}`, lg, txt: textoPlano(b[lg].join(' ')) });
+    });
     const usados = o.glossario.filter(g => la.trechos.some(t => g.formas.some(f => new RegExp(`(?<![\\p{L}])${f}(?![\\p{L}])`, 'u').test(t.texto))));
     const titulo = pt?.meta.titulo || la.meta.titulo;
     escrever(`${o.id}/${c.id}.html`, pagina({
@@ -178,12 +200,13 @@ ${grupos(o.capitulos).map(([livro, cs]) => `<h3 class="livro">${esc(livro)}</h3>
 <p class="liv">${esc(o.meta.autor_pt || o.meta.autor)}, <i>${esc(o.meta.titulo)}</i>${la.meta.tomo ? ', tomo ' + esc(la.meta.tomo) : ''} · ${esc(pt?.meta.livro || la.meta.livro || '')}</p>
 <h1>${esc(titulo)}</h1>
 <p class="lat" lang="la">${esc(la.meta.capitulo)}. ${esc(la.meta.titulo)}</p>
-<p class="aviso"><b>${esc(estadoTraducao(c, o).replace(/^./, s => s.toUpperCase()))}.</b> ${pt?.meta.tradutor ? 'Tradução de ' + esc(pt.meta.tradutor) + '. ' : ''}${pt?.meta.processo && limparProcesso(pt.meta.processo) ? esc(limparProcesso(pt.meta.processo)) + '. ' : ''}${historico(o, c)}${la.meta.colunas ? `${['pagina', 'lei'].includes(o.meta.referencia) ? 'Páginas' : 'Colunas'} ${esc(la.meta.colunas)} da edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}` : `Edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}`}${scan ? `; <a href="${esc(scan)}">ver o scan</a>` : ''}.</p>
+<p class="aviso"><b>${esc(estadoTraducao(c, o).replace(/^./, s => s.toUpperCase()))}.</b> ${pt?.meta.tradutor ? 'Tradução de ' + esc(pt.meta.tradutor) + '. ' : ''}${pt?.meta.processo && limparProcesso(pt.meta.processo) ? esc(limparProcesso(pt.meta.processo)) + '. ' : ''}${historico(o, c)}${la.meta.colunas ? `${['pagina', 'lei'].includes(o.meta.referencia) ? 'Páginas' : 'Colunas'} ${esc(la.meta.colunas)} da edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}` : `Edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}`}${scan ? `; <a href="${esc(scan)}">ver o scan</a>` : ''}.${c.contraponto ? ' <a href="#contraponto">Ver o contraponto católico</a>.' : ''}</p>
 </div>
 <div class="colhead"><span></span><span class="hla">${esc(nomeOrig)}</span><span class="hpt">Português</span></div>
 <div class="texto">
 ${linhas}
 </div>
+${contraponto(c)}
 ${usados.length ? `<section class="glos"><h2>Glossário deste capítulo</h2><dl>${usados.map(g => `<div><dt lang="la">${esc(g.lema)}<span>${esc(g.pt.join(', '))}</span></dt><dd>${formatar(g.nota)}</dd></div>`).join('')}</dl></section>` : ''}
 <nav class="navcap">${ant ? `<a href="${ant.id}.html">← ${esc(nomeCap(ant))}</a>` : '<span></span>'}${prox ? `<a href="${prox.id}.html">${esc(nomeCap(prox))} →</a>` : '<span></span>'}</nav>
 </main>`,

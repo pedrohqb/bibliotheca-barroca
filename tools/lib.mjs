@@ -80,8 +80,15 @@ export function lerObra(id) {
       (caps[cid] ||= { id: cid })[lg] = c;
     }
   }
+  const dc = path.join(dir, 'contraponto');
+  if (fs.existsSync(dc)) for (const f of fs.readdirSync(dc).filter(f => f.endsWith('.md'))) {
+    const k = lerContraponto(path.join(dc, f));
+    const cid = k.meta.id || f.replace(/\.md$/, '');
+    if (caps[cid]) caps[cid].contraponto = k; else (caps._orfaos ||= []).push(k);
+  }
+  const orfaos = caps._orfaos || []; delete caps._orfaos;
   const capitulos = Object.values(caps).sort((a, b) => (+(a.la?.meta.ordem ?? 1e9)) - (+(b.la?.meta.ordem ?? 1e9)) || a.id.localeCompare(b.id));
-  return { id, dir, meta, glossario, idiomas, capitulos };
+  return { id, dir, meta, glossario, idiomas, capitulos, orfaos };
 }
 
 export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -111,3 +118,30 @@ export const limparProcesso = s => String(s || '')
   .replace(/\s+,/g, ',').replace(/[,\s]+$/, '').trim();
 
 export const textoPlano = s => s.replace(/\*/g, '').replace(/\s*\{a\d+\}/g, '');
+
+// Contraponto de um capítulo (obras/<obra>/contraponto/<id>.md): cabeçalho e blocos.
+//   @nota            comentário do editor (parágrafos separados por linha em branco)
+//   @secao Título    subtítulo, seguido de parágrafos opcionais
+//   @trecho Papel    trecho de fonte: linhas "chave: valor" (autor, obra, lugar, edicao, scan),
+//                    depois @la (original), @pt (tradução) e @n (notas, uma por @n)
+export function lerContraponto(arquivo) {
+  const { meta, corpo } = lerCabecalho(fs.readFileSync(arquivo, 'utf8'), arquivo);
+  const blocos = [];
+  let b = null, campo = null;
+  const paras = t => t.split(/\n\s*\n/).map(x => x.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean);
+  const fechar = () => { if (!b) return; for (const k of ['texto', 'la', 'pt']) if (typeof b[k] === 'string') b[k] = paras(b[k]); b.notas = (b.notas || []).map(n => n.replace(/\s*\n\s*/g, ' ').trim()); blocos.push(b); };
+  for (const linha of corpo.split('\n')) {
+    const m = linha.match(/^@(nota|secao|trecho|la|pt|n)\b\s*(.*)$/);
+    if (m && ['nota', 'secao', 'trecho'].includes(m[1])) { fechar(); b = { tipo: m[1], titulo: m[2].trim(), texto: '', info: {} }; campo = m[1] === 'trecho' ? 'info' : 'texto'; continue; }
+    if (m && b?.tipo === 'trecho') {
+      if (m[1] === 'n') { (b.notas ||= []).push(m[2]); campo = 'n'; } else { b[m[1]] = m[2] ? m[2] + '\n' : ''; campo = m[1]; }
+      continue;
+    }
+    if (!b) continue;
+    if (campo === 'info') { const kv = linha.match(/^(\w+):\s*(.*)$/); if (kv) b.info[kv[1]] = kv[2].trim(); continue; }
+    if (campo === 'n') { if (linha.trim()) b.notas[b.notas.length - 1] += '\n' + linha; else campo = null; continue; }
+    if (campo) b[campo] += linha + '\n';
+  }
+  fechar();
+  return { arquivo, meta, blocos };
+}

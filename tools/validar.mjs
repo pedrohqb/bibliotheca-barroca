@@ -82,6 +82,12 @@ for (const o of obras) {
 
 for (const a of avisos) console.log('aviso ' + a);
 for (const e of erros) console.error('ERRO ' + e);
+for (const o of obras) {
+  for (const k of o.orfaos || []) erros.push(`${rel(k.arquivo)}: contraponto sem capítulo "${k.meta.id}" na obra`);
+  for (const c of o.capitulos) if (c.contraponto) c.contraponto.blocos.forEach((b, i) => {
+    if (b.tipo === 'trecho' && (!b.la?.length || !b.pt?.length)) erros.push(`${rel(c.contraponto.arquivo)}: trecho ${i + 1} ("${b.titulo}") sem @la ou @pt`);
+  });
+}
 const n = obras.reduce((s, o) => s + o.capitulos.length, 0);
 console.log(`${obras.length} obra(s), ${n} capítulo(s): ${erros.length} erro(s), ${avisos.length} aviso(s)`);
 process.exit(erros.length ? 1 : 0);
