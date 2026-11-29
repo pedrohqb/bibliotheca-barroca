@@ -1246,5 +1246,11 @@
     "formas": ["comminatio", "comminationis", "comminationem", "comminatione"],
     "pt": ["ameaça"],
     "nota": "\"Ameaça\": a ameaça das penas com que a lei e a pregação produzem o temor (livro V do *De gratia Christi Salvatoris*, cap. 15); o verbo *comminari*, \"ameaçar\". *Minae*, \"ameaças\", fica igual."
+  },
+  {
+    "lema": "sterilis",
+    "formas": ["sterilis", "sterile", "sterilia", "steriliter"],
+    "pt": ["estéril", "estéreis", "esterilmente"],
+    "nota": "\"Estéril\": a obra boa que, segundo Juliano e os escolásticos, não frutifica para a vida eterna (*steriliter boni*, \"esterilmente bons\", *Contra Iulianum* IV,3); Jansênio, com Agostinho, nega que haja obra boa estéril. Graça de Cristo, livro V, cap. 12."
   }
 ]
