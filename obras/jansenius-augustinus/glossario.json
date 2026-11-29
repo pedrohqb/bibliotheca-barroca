@@ -1252,5 +1252,17 @@
     "formas": ["sterilis", "sterile", "sterilia", "steriliter"],
     "pt": ["estéril", "estéreis", "esterilmente"],
     "nota": "\"Estéril\": a obra boa que, segundo Juliano e os escolásticos, não frutifica para a vida eterna (*steriliter boni*, \"esterilmente bons\", *Contra Iulianum* IV,3); Jansênio, com Agostinho, nega que haja obra boa estéril. Graça de Cristo, livro V, cap. 12."
+  },
+  {
+    "lema": "supernaturalitas",
+    "formas": ["supernaturalitas", "supernaturalitatem", "supernaturalitate", "supernaturalitatis"],
+    "pt": ["sobrenaturalidade"],
+    "nota": "\"Sobrenaturalidade\": o caráter sobrenatural da obra boa, em que os escolásticos fundam a necessidade da graça; Jansênio recusa esse fundamento e põe a causa na fraqueza da vontade ferida pela concupiscência (livro I do *De gratia Christi*, cap. 7). O adjetivo *supernaturalis*, \"sobrenatural\"."
+  },
+  {
+    "lema": "difficultas",
+    "formas": ["difficultas", "difficultatem", "difficultate", "difficultatis"],
+    "pt": ["dificuldade"],
+    "nota": "\"Dificuldade\": no par agostiniano *ignorantia et difficultas* (*De libero arbitrio* III, 18), as duas penas do pecado que tiram a liberdade para o bem; Jansênio identifica a *difficultas* com a concupiscência, que Agostinho também chama *necessitas* (livro I do *De gratia Christi*, cap. 7). No sentido corrente de dificuldade de uma questão (*ad multas difficultates penetrandas*), a mesma palavra."
   }
 ]
