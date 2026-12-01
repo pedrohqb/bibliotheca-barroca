@@ -1,0 +1,74 @@
+[
+  {
+    "cap": "d10-01",
+    "modelo": "opus",
+    "trechos_alinhados": true,
+    "trechos": "26/26",
+    "vazios": 0,
+    "glossario_fora": 0,
+    "glossario_usos": 14,
+    "mesoclises": 0,
+    "notas": 17,
+    "razao_palavras": 1.38
+  },
+  {
+    "cap": "d10-01",
+    "modelo": "sonnet",
+    "trechos_alinhados": true,
+    "trechos": "26/26",
+    "vazios": 0,
+    "glossario_fora": 1,
+    "glossario_usos": 14,
+    "mesoclises": 0,
+    "notas": 14,
+    "razao_palavras": 1.36
+  },
+  {
+    "cap": "d13-01",
+    "modelo": "opus",
+    "trechos_alinhados": true,
+    "trechos": "32/32",
+    "vazios": 0,
+    "glossario_fora": 0,
+    "glossario_usos": 29,
+    "mesoclises": 0,
+    "notas": 19,
+    "razao_palavras": 1.41
+  },
+  {
+    "cap": "d13-01",
+    "modelo": "sonnet",
+    "trechos_alinhados": true,
+    "trechos": "32/32",
+    "vazios": 0,
+    "glossario_fora": 0,
+    "glossario_usos": 29,
+    "mesoclises": 0,
+    "notas": 24,
+    "razao_palavras": 1.44
+  },
+  {
+    "cap": "d18-05",
+    "modelo": "opus",
+    "trechos_alinhados": true,
+    "trechos": "14/14",
+    "vazios": 0,
+    "glossario_fora": 0,
+    "glossario_usos": 16,
+    "mesoclises": 0,
+    "notas": 12,
+    "razao_palavras": 1.39
+  },
+  {
+    "cap": "d18-05",
+    "modelo": "sonnet",
+    "trechos_alinhados": true,
+    "trechos": "14/14",
+    "vazios": 0,
+    "glossario_fora": 0,
+    "glossario_usos": 16,
+    "mesoclises": 0,
+    "notas": 19,
+    "razao_palavras": 1.45
+  }
+]

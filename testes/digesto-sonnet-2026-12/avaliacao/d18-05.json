@@ -1,0 +1,41 @@
+{
+  "titulo": "d18-05",
+  "candidatas": {
+    "A": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s3",
+          "latim": "antequam fuerit res secuta",
+          "traducao": "antes que a coisa tenha tido seguimento",
+          "problema": "Calque latinizante que só se entende relendo o latim ou a nota; o sentido é 'antes de qualquer execução'. Repetido em s6 ('se a coisa não tiver tido seguimento')."
+        }
+      ],
+      "menores": 8,
+      "fidelidade": 4,
+      "registro": 3,
+      "glossario": 4,
+      "nota_geral": 7,
+      "comentario": "Fiel ao latim em todas as leis, sem omissão nem inversão de solução, e com notas precisas sobre as escolhas de tradução (cita corretamente o alemão). O registro é o ponto fraco: calques e inversões pontuais ('fica liberado de passagem', 'adversário' pelo outro contratante, 'mesmo que' por etiam si, 'nos seus dias', 'das adversárias o vendedor venceu uma', 'instituído herdeiro por este depois de morto Seio') e a ação nomeada ora *actio ex empto* (s3), ora *actio empti* (s8). Menores contados: s1 'mesmo que'; s1 'e se tenha de perguntar' (negação ambígua); s1 'de passagem'/'adversário'; s3-s8 nome da ação em duas formas; s6 repetição do calque; s11 'depois de morto Seio'; s14 'nos seus dias'; s14 inversão."
+    },
+    "B": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s10",
+          "latim": "tutore auctore … sine tutore auctore",
+          "traducao": "com a autorização do tutor … sem a autorização do tutor",
+          "problema": "A forma fixada é 'com a autoridade do tutor', que o próprio trecho usa quatro vezes; a alternância com 'autorização' verte o mesmo termo de duas formas no mesmo trecho."
+        }
+      ],
+      "menores": 5,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 4,
+      "nota_geral": 8,
+      "comentario": "Também fiel em todas as leis e mais legível: 'antes que tenha havido execução', 'liberada a outra parte', 'por via de consequência', 'nos prazos', 'sem nenhuma contestação'. As notas explicam institutos (pacto de desagrado, cláusula comissória, ação pretoriana pelo escravo) e registram o aparato, que não pude conferir. Menores contados: s3 'certamente' por quidem; s3 'juízo de boa-fé' onde o glossário fixa 'ações de boa-fé'; s5 ordem 'dá ao vendedor, ou o vendedor ao comprador, por recebido'; s14 'a partir do dia' (ex die) obscuro; 'afastar-se da compra/do negócio' como calque recorrente de discedere."
+    }
+  },
+  "melhor": "B",
+  "observacao": "As duas acertam o sentido de todas as catorze leis, inclusive as respostas de Cévola e o caso do pupilo; nenhuma inverte solução, omite frase ou erra inscrição. A diferença está no registro: A verte literalmente expressões que em português não se entendem sem nota (res secuta, obiter, adversarius, suis diebus) e oscila no nome latino da ação; B escolhe o equivalente corrente e só escorrega na alternância autoridade/autorização do tutor e em 'juízo de boa-fé'. As notas de A documentam melhor as escolhas de tradução contra as versões de apoio; as de B são mais úteis ao leitor sobre os institutos."
+}

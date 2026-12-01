@@ -1,0 +1,41 @@
+{
+  "titulo": "d10-01",
+  "candidatas": {
+    "A": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s19",
+          "latim": "ceteris, qui minorem locum possident, integrum locum adsignare compellitur",
+          "traducao": "é obrigado a atribuir o lugar por inteiro aos demais, que possuem porção menor",
+          "problema": "No corpo, 'atribuir o lugar por inteiro aos demais' se lê como entregar o lugar todo aos outros; o latim diz que quem tem mais deve completar aos outros a porção que lhes cabe. Só a nota desfaz a leitura errada, e o mesmo *locum* sai como 'porção' e 'lugar' na mesma frase."
+        }
+      ],
+      "menores": 6,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 5,
+      "nota_geral": 8,
+      "comentario": "Tradução fiel e fluente, que guarda a pergunta retórica de s6 e segue as formas fixadas (condômino, demandar, campo vectigal, reclamar por condictio). As notas sobre as traduções de apoio são exatas (Vignali em s6, livro 11 em s19, *ordinati* em s24). Menores: *rivus* como 'regato' (forma fixada 'rego'), 'litígio' por 'lide' em s24, o 'Respondeu que' acrescentado em s25 (anotado), *familiae erciscundae* sem o latim na primeira ocorrência, 'hortas' por *horti* urbanos, 'a título de penhor' por *iure pignoris*."
+    },
+    "B": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s12",
+          "latim": "ego et socius meus in hac actione adversarii esse non possumus",
+          "traducao": "eu e o meu sócio não podemos ser adversários nesta ação",
+          "problema": "*Socius* no condomínio tem forma fixada 'condômino' (não se fala de *societas*); 'sócio' sugere sociedade e repete-se em s22 ('os sócios tenham agido pela divisão da coisa comum'). Contado uma vez."
+        }
+      ],
+      "menores": 9,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 4,
+      "nota_geral": 7,
+      "comentario": "Tradução igualmente fiel, com terminologia interna coerente (confins, confinantes, limites, marcos) e passos mais claros que A em s5, s10 e s17; as notas trazem o aparato de Mommsen, útil, mas erram duas vezes sobre Vignali (em s6 ele imprime a afirmação 'Iniquamente si farà condanna', não a pergunta; em s16 traduz 'una strada pubblica, un fiume', não só a via pública) e dizem 'os demais' em s7 quando Scott lê como García del Corral. Menores ainda: 'separar os limites' por *dirimere fines* (s3), 'o lugar que lhes falta para ficarem completos' (s19, paráfrase desajeitada), 'a mesma porção' acrescentado (s10), 'riacho' por *rivus*, 'pedidos por condictio' em vez de 'reclamar pela condictio', 'deve lucrá-los' (s7), 'sebe' glosada como muro de pedra seca (s26); faltam as marcas @p de início de lei."
+    }
+  },
+  "melhor": "A",
+  "observacao": "As duas são boas e próximas: nenhuma inverte solução, nenhuma omite frase, cada uma tem um erro material de peso parecido (A obscurece s19 no corpo; B usa 'sócio' por 'condômino'). A ganha por pouco: menos desvios das formas fixadas, notas sobre o apoio exatas e os nomes de ação em latim onde o roteiro pede. B lê melhor em alguns passos e explora mais o aparato, mas atribui a Vignali leituras que ele não tem e acumula mais pequenas imprecisões de forma."
+}
