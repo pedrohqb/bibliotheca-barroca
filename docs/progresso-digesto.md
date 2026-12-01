@@ -101,3 +101,15 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - O ponto de controle de fim de livro deixa de parar a produção (o Pedro mandou seguir); continuam valendo validar, build e o registro aqui.
 
 **Próximo passo:** D. 23.1 em diante.
+
+## 2026-12-01 — livros XXIII e XXIV (Sonnet, 13 blocos em paralelo)
+
+- Publicados D. 23.1 a 23.5 e D. 24.1 a 24.3 (livros XXIII e XXIV completos): 8 títulos, 743 trechos; `validar` sem erro, `build` ok. Total: 156 de 432 títulos.
+- Método: títulos longos repartidos em blocos de leis (D. 23.2 em 2, D. 23.3 em 3, D. 24.1 em 3, D. 24.3 em 3), um agente Sonnet por bloco, com arquivos de parte fora da obra e montagem pelo coordenador; D. 23.1, 23.4, 23.5 e 24.2 inteiros. Vocabulário comum dado no pedido: dote, mulher/marido, ação de dote (*actio dotis*) × ação de coisa da esposa (*rei uxoriae*), etc.
+- Duas entregas voltaram para completar o cotejo (D. 23.3, leis 30-59, sem Hulot nem Vignali; D. 24.1, leis 11.2-12, sem Hulot nem Scott).
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" em D. 23.2, 23.3, 23.4, 24.1 e 24.3 (OCR sujo; índice `it-indice.json` errado, ver abaixo); García del Corral "em parte" em D. 24.1 (leis 28-32 só em amostra). Alemão: lacunas de OCR em D. 24.1 (leis 28-32) e D. 24.2.11.
+- **Ferramenta:** `it-indice.json` continua errado para D. 23.x e 24.1; no volume P8YLAAAAYAAJ, D. 23.1 e 23.5 estão achados pelo gateway, D. 23.2 a partir da linha ~65700 (rubrica "DEL RITO DELLE NOZZE"). Corrigir o índice.
+- Formas: dote (masculino), *actio dotis* "ação de dote", *rei uxoriae* "ação de coisa da esposa"; uxor "mulher", maritus "marido"; *res publica* "cidade"/"Estado" conforme o caso; "direito de casar" (*conubium*); Trifonino (*Tryfoninus* na impressão).
+- Mantido o que o Pedro decidiu: sem revisão; opinião majoritária das traduções de apoio nos pontos duvidosos.
+
+**Próximo passo:** D. 25.1 em diante (livro XXV).
