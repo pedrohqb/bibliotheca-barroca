@@ -92,3 +92,12 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Sete avisos de *aequum* em D. 21.1 sem "equitativo" (explicar ou ajustar).
 
 **Próximo passo:** ponto de controle do livro XXI; depois publicar o livro XXII (D. 22.1 a 22.6, já produzido em parte) e seguir em D. 23.1.
+
+## 2026-12-01 — livro XXII (Sonnet, em blocos) e decisões
+
+- Publicados D. 22.1 a 22.6 (livro XXII completo, 220 trechos); `validar` sem erro, `build` ok. Total: 148 de 432 títulos.
+- Decisão do Pedro: não revisar; seguir a opinião majoritária das traduções de apoio. Aplicado em D. 21.1.17.9 ("não é fugitivo") e D. 22.6.9.1 ("não corre", latim mantido como impresso, com nota).
+- `processo` com "Vignali (1857, em parte)" em D. 22.1, 22.3, 22.5 e 22.6 (italiano parcial). Alemão (D. 22.1, leis 1-3.1) e espanhol (D. 22.1, leis 1-4.pr; D. 22.5) também parciais.
+- O ponto de controle de fim de livro deixa de parar a produção (o Pedro mandou seguir); continuam valendo validar, build e o registro aqui.
+
+**Próximo passo:** D. 23.1 em diante.
