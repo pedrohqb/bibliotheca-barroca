@@ -113,3 +113,16 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Mantido o que o Pedro decidiu: sem revisão; opinião majoritária das traduções de apoio nos pontos duvidosos.
 
 **Próximo passo:** D. 25.1 em diante (livro XXV).
+
+## 2026-12-01 — livros XXV, XXVI e XXVII (Sonnet, 16 blocos em paralelo)
+
+- Publicados D. 25.1 a 25.7, D. 26.1 a 26.10 e D. 27.1 a 27.10 (livros XXV a XXVII completos): 27 títulos; `validar` sem erro, `build` ok. Total: 183 de 432 títulos.
+- Método: planejador `trabalho/planejar.py` repartiu os títulos em blocos (títulos pequenos juntos, grandes em partes: D. 26.7 em 3, D. 27.1 em 3); atribuição em `trabalho/blocos-b25.md`; vocabulário e regras em `trabalho/vocabulario-b25.md`. 16 agentes Sonnet em paralelo; montagem pelo coordenador.
+- Voltaram para completar cotejo: D. 26.7 (bloco G: alemão nas leis 13-14) e D. 27.2-27.3 (bloco M: espanhol e alemão).
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" em quase todos os títulos (OCR sujo; índice `it-indice.json` errado); García del Corral "em parte" em D. 27.1; Hulot "em parte" em D. 26.10 (leis 1 a 3.7); Vignali não lido em D. 27.2 e 27.3 (fora do `processo`).
+- Uniformizações: *calumnia* "calúnia" (D. 25.6, como D. 22.3); "ação de tutela", "juízo de tutela", "ação de contas desviadas"; *excusatio* "escusa"; tutor nomeado/honorário/testamentário/legítimo; "acusar como suspeito".
+- **Inconsistência conhecida:** a versão latina "[id est: …]" dos trechos gregos de Modestino está no rodapé na impressão de 1889; foi retirada do latim em D. 26.3, 26.5 e 26.6, mas mantida inline em D. 27.1 (blocos J e K). Uniformizar pela impressão (tirar de D. 27.1) quando houver revisão.
+- D. 26.8.22 e D. 26.9.8 foram separados em trechos novos (`@s37` de d26-08 e `@s9` de d26-09, no fim do título).
+- D. 27.9.5.2 (texto corrompido): seguida a maioria das traduções ("vale").
+
+**Próximo passo:** D. 28.1 em diante (livro XXVIII).
