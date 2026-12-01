@@ -1,0 +1,106 @@
+{
+  "capitulo": "C4",
+  "candidatas": {
+    "X": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s8",
+          "latim": "vt supra disputatione 1. late explicui",
+          "traducao": "como expliquei acima, na disputa 1, em sentido lato",
+          "problema": "'late' modifica 'explicui' (expliquei amplamente); a versão o transforma em qualificação do sentido do contrato ('em sentido lato'), que o latim não diz."
+        },
+        {
+          "trecho": "s10",
+          "latim": "signum constitutiui formalis [...] est, quo posito res ponitur, et quo ablato aufertur",
+          "traducao": "é aquilo posto o qual a coisa é posta, e removido o qual é removida",
+          "problema": "Decalque latinizante do ablativo absoluto com relativo; a frase só se entende relendo o latim (desvio de registro que atrapalha a leitura)."
+        },
+        {
+          "trecho": "s15",
+          "latim": "vt constitutissimum huius materiae dogma",
+          "traducao": "como o dogma mais constitutivo desta matéria",
+          "problema": "'constitutissimum' é 'o mais firmemente estabelecido', não 'mais constitutivo'; erro de sentido, agravado porque 'constitutivo' é termo técnico do capítulo (constitutiuum formale)."
+        }
+      ],
+      "menores": 8,
+      "fidelidade": 4,
+      "registro": 3,
+      "glossario": 4,
+      "nota_geral": 7,
+      "comentario": "Fiel no conjunto e sem erro no fio do argumento, com glossário respeitado (gratuitos, recíprocos, condução, pacto, convenção). Tropeça em três pontos de sentido ou clareza (late, constitutissimum, o 'posto o qual') e tem prosa mais dura: 'propriíssimamente', 'afecções', 'formalíssimo', 'enquanto durar' solto em s9, 'I. C.' duplicado em s6, 'ideo' omitido em s4, 'a sua definição ... do contrato' em s2. Falta a nota de 'condução' que o glossário exige."
+    },
+    "Y": {
+      "graves": [],
+      "materiais": [],
+      "menores": 4,
+      "fidelidade": 5,
+      "registro": 4,
+      "glossario": 5,
+      "nota_geral": 9,
+      "comentario": "Não encontrei erro material: acerta os pontos em que as outras erram (minimum = 'no mínimo duas vontades', 'quam ideo ... reprehendit', probanda, late, constitutissimum, 'per Metaphysicas genus et differentiam', medium = termo médio) e liga corretamente a explicação de s6 a Molina. Glossário cumprido, inclusive a nota obrigatória de 'condução'; notas pertinentes e corretas (D. 50,16,19; Inst. 1,9,1; dúvida sobre 2.2. q. 1). Restam miudezas: 'ou seja, atualmente ou habitualmente' em s1, 'D. Thom.' deixado em latim, 'com mais competência', concordância 'não se extingue' em s11, e notas em número um pouco excessivo."
+    },
+    "Z": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s4",
+          "latim": "affert nobis ipse Camitolus p. 1. c. 4. §. 10. suam definitionem",
+          "traducao": "Mas o próprio Comitolo nos oferece a sua definição",
+          "problema": "Remissão 'p. 1. c. 4. §. 10.' omitida."
+        },
+        {
+          "trecho": "s4",
+          "latim": "minimum duarum voluntatum [...] legitima consensio",
+          "traducao": "a concordância mínima de duas vontades [...], consentimento legítimo para fazer",
+          "problema": "'minimum' quantifica as vontades (pelo menos duas); virou 'concordância mínima', e 'consensio' foi vertido duas vezes (concordância / consentimento), deformando a definição de Comitolo."
+        },
+        {
+          "trecho": "s4",
+          "latim": "prolixior est alia, quam ideo ipsemet Comitolus reprehendit",
+          "traducao": "é ainda mais prolixa que a outra, e por isso mesmo o próprio Comitolo a censura",
+          "problema": "Objeto trocado: Comitolo censurou a outra definição (a de Conrado) por prolixa; a versão o faz censurar a própria definição, o que apaga a ironia do argumento."
+        },
+        {
+          "trecho": "s6",
+          "latim": "Quarta ergo, et probanda definitio est",
+          "traducao": "Resta, pois, a quarta definição, que é preciso provar",
+          "problema": "'probanda' é 'a que se deve aprovar' (cf. nota marginal 'est probanda'); 'que é preciso provar' muda a posição do autor, que aqui adota a definição. 'Resta' é acréscimo. Inconsistente com s4, onde 'probandam' saiu 'digna de aprovação'."
+        },
+        {
+          "trecho": "s6",
+          "latim": "illa Labeonis enunciatio formalis non sit, sed sit effectiue interpretanda",
+          "traducao": "aquele enunciado formal de Labeão não seja formal, mas deva ser interpretado de modo efetivo",
+          "problema": "'formalis' é predicativo; a versão o duplica como atributo e cria contradição ('enunciado formal ... não seja formal'). 'De modo efetivo' também é ambíguo em português."
+        },
+        {
+          "trecho": "s7",
+          "latim": "quod per genus, et differentiam lata non sit",
+          "traducao": "porque não é dada por gênero e diferença, mas é larga",
+          "problema": "'lata' é particípio de 'fero' (dada); a versão o traduz duas vezes e inventa uma crítica ('mas é larga') que o latim não faz."
+        },
+        {
+          "trecho": "s12",
+          "latim": "manet obligatio, et reatus eius",
+          "traducao": "permanece a obrigação e a culpa (*reatus*) dele",
+          "problema": "'reatus' vertido por 'culpa' aqui e por 'reato' em s1: termo técnico impreciso (o reato é a sujeição à pena, não a culpa) e com duas formas no capítulo; a nota comenta 'Reato', palavra que não está no trecho."
+        },
+        {
+          "trecho": "s13",
+          "latim": "retinendam esse, et probandam Labeonis definitionem",
+          "traducao": "deve ser retida e provada",
+          "problema": "Mesmo erro de s6: 'probandam' é 'aprovada', não 'provada'."
+        }
+      ],
+      "menores": 10,
+      "fidelidade": 2,
+      "registro": 3,
+      "glossario": 3,
+      "nota_geral": 4,
+      "comentario": "Lê-se com fluência, mas tem oito erros materiais, concentrados em s4, s6 e s7: leituras de superfície do latim (minimum, lata, probanda, formalis, o relativo 'quam ideo') e uma remissão omitida. Nenhum inverte a tese central, por isso não marquei graves, mas vários deformam a discussão das definições alheias. Miudezas: 'quidditativa' e 'propríssimo' (grafias), 'plerosque' = 'muitos' (duas vezes), 'tractatione' = 'disputa' (termo do glossário para disputatio), 'inter DD.' omitido em s7, 'propríssimo' acrescentado em s13, 'pacto obrigatório' na definição final, 'formais e essenciais', 'direitos citados', a referência a Cícero tirada do texto para a nota, falta da nota de 'condução'."
+    }
+  },
+  "melhor": "Y",
+  "pior": "Z",
+  "observacao": "Y é a única sem erro material e a mais atenta à sintaxe do latim nos pontos difíceis (s4, s6, s8, s15), com glossário e notas em ordem. X é fiel no argumento, mas tem três deslizes pontuais e registro mais duro, com decalques. Z tem a prosa mais solta, porém erra repetidamente em palavras-chave (probanda, lata, minimum, formalis, reatus) e omite uma remissão, o que compromete a exposição das definições criticadas pelo autor."
+}

@@ -1,0 +1,88 @@
+{
+  "capitulo": "C3",
+  "candidatas": {
+    "X": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s5",
+          "latim": "et ibi Ias. I. C. glos. et DD. et ipse tex. enumerans singulatim quasi contractus",
+          "traducao": "*… et ibi Ias. I. C. glos. et DD. et ipse tex. enumerans singulatim quasi contractus.*",
+          "problema": "Prosa do autor dentro da remissão deixada em latim (\"e ali Jasão, a glosa e os doutores, e o próprio texto, que enumera um a um os quase contratos\"); o sujeito \"Iustinianus Imp.\" e \"DD.\" (glossário: doutores) também ficam sem tradução. Conteúdo não vertido."
+        },
+        {
+          "trecho": "s5",
+          "latim": "qui tres eam diuisionem persequuntur, et explicant. tria dicta memb. et alii moderni",
+          "traducao": "*… qui tres eam diuisionem persequuntur, et explicant. tria dicta memb. et alii moderni.*",
+          "problema": "Oração inteira do autor (\"os quais três desenvolvem essa divisão e explicam os três membros referidos, e outros modernos\") deixada em latim dentro do itálico; o leitor do português não a recebe."
+        }
+      ],
+      "menores": 7,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 4,
+      "nota_geral": 7,
+      "comentario": "Tradução segura e limpa no corpo do argumento, sem erro de sentido em s6-s10, com os termos do glossário respeitados e as notas necessárias (condução, distrato, diuisum). O defeito real está em s5: as remissões foram copiadas em latim por inteiro, inclusive as orações do próprio autor que deviam ser traduzidas. Deslizes pequenos: \"fere\" deslocado em s4 (\"quase a matéria\"), \"meio\" por termo médio, \"indiviso\" literal e opaco, \"Disso conclui\", \"produzam ou destruam\" por oração causal, perimit e destruere fundidos em \"destruir\"."
+    },
+    "Y": {
+      "graves": [],
+      "materiais": [],
+      "menores": 5,
+      "fidelidade": 5,
+      "registro": 4,
+      "glossario": 5,
+      "nota_geral": 9,
+      "comentario": "A mais fiel das três: não encontrei erro de sentido, acerta a sintaxe difícil de s1 (ut final e ut consecutivo), de s8 (alterius voluntate ... interueniente) e de s10, e é a única que traduz por inteiro a prosa das remissões de s5, com DD. como \"doutores\". Lê \"indiuiso\" como \"in diuiso\" em s6, contra a transcrição, mas o declara em nota e a leitura é a que o argumento pede. Reparos menores: palavras raras (\"condistinto\", \"claudica\", ainda que anotadas), \"perimit\" ora \"extingue\" ora \"suprime\", \"trabalharmos sobre um equívoco\", e notas com recado de processo (\"Conferir no scan\") e em número um pouco excessivo."
+    },
+    "Z": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s2",
+          "latim": "naturalem aequitatem seruandam esse praecipiens",
+          "traducao": "prescrevendo que nessas trocas se observe a igualdade natural",
+          "problema": "\"Aequitas\" vertida por \"igualdade\", confundida com a \"aequalitas rei ad rem\" da linha seguinte; termo técnico impreciso (equidade natural), e a gradação do autor (equidade em geral, depois igualdade comutativa) se perde."
+        },
+        {
+          "trecho": "s5",
+          "latim": "et ibi Ias. I. C. glos. et DD. et ipse tex. enumerans singulatim quasi contractus",
+          "traducao": "*… et ibi Ias. I. C. glos. et DD. et ipse tex. enumerans singulatim quasi contractus.*",
+          "problema": "Prosa do autor dentro da remissão deixada em latim (Jasão, a glosa, os doutores e o próprio texto que enumera os quase contratos); \"DD.\" fora do glossário aqui e na remissão seguinte (\"et DD. communiter\")."
+        },
+        {
+          "trecho": "s5",
+          "latim": "qui tres eam diuisionem persequuntur, et explicant. tria dicta memb.",
+          "traducao": "os quais seguem e explicam essa divisão em três membros, *tria dicta memb.*",
+          "problema": "\"Tres\" são os três autores (Molina, Filliucci, Reginaldo), não os membros da divisão; a tradução transfere o numeral para \"três membros\" e ainda deixa \"tria dicta memb.\" em latim, duplicado. Remissão alterada."
+        },
+        {
+          "trecho": "s7",
+          "latim": "vt consensus sit proprius ipsorum contrahentium, et de quorum rebus contrahitur",
+          "traducao": "que o consentimento seja próprio dos contraentes e sobre as coisas de que se contrata",
+          "problema": "\"De quorum rebus\" são as pessoas de cujas coisas se contrata (o dono), não o objeto do consentimento. Perde-se o requisito do consentimento do dono, que é justamente o que falta ao quase contrato em s8."
+        },
+        {
+          "trecho": "s8",
+          "latim": "sed alterius voluntate, nec tacita, nec expressa interueniente",
+          "traducao": "e sim pela vontade de um deles, sem que intervenha nenhum consentimento, nem expresso nem tácito",
+          "problema": "O latim nega a intervenção da vontade do outro contratante; a tradução nega \"nenhum consentimento\", sem dizer de quem, e troca \"voluntas\" por \"consentimento\" (termo do glossário para consensus). Erro leve, mas a frase fica em contradição com \"pela vontade de um deles\"."
+        },
+        {
+          "trecho": "s9",
+          "latim": "vt in solutione debiti",
+          "traducao": "como na solução da dívida",
+          "problema": "Fora do glossário: solutio é \"pagamento\"."
+        }
+      ],
+      "menores": 11,
+      "fidelidade": 3,
+      "registro": 3,
+      "glossario": 3,
+      "nota_geral": 5,
+      "comentario": "Acompanha o argumento no geral, mas acumula imprecisões que as outras duas evitam: o consentimento do dono em s7, equidade/igualdade em s2, a remissão de s5 e \"solução\" contra o glossário. O registro também é o mais irregular: período de s1 mal construído (\"tamanha necessidade ... de modo que ... e nada se encontre\"), \"o dividido contrato\", \"Não porque sejam ... são menos pertinentes\", \"se completa com outro\" em s10, \"com direito\" por iure. Há ainda pequenas omissões (exercere em s1, per illos em s6, tantisper em s10) e \"diuisum\" vertido de formas diferentes (divisão, gênero indiviso, dividido)."
+    }
+  },
+  "melhor": "Y",
+  "pior": "Z",
+  "observacao": "Nenhuma das três tem erro grave. O que as separa é s5 e a precisão nos pontos técnicos: Y traduz a prosa das remissões, acerta a sintaxe de s1, s7, s8 e s10 e anota a leitura \"in diuiso\"; X é igualmente correta no argumento, porém copia as remissões em latim com as orações do autor dentro delas e tem alguns deslizes pequenos; Z erra o consentimento do dono (s7), confunde equidade com igualdade (s2), altera a remissão de s5, sai do glossário em \"solutio\" e tem o português menos firme. As notas marginais (@m) não foram traduzidas por nenhuma e não entraram na conta."
+}

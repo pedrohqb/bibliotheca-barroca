@@ -1,0 +1,417 @@
+[
+  {
+    "lema": "contractus",
+    "formas": [
+      "contractus",
+      "contractum",
+      "contractu",
+      "contractui",
+      "contractuum",
+      "contractibus",
+      "contractib."
+    ],
+    "pt": [
+      "contrato"
+    ],
+    "nota": "Sempre \"contrato\". *Contractus large dictus* (que abrange o quase contrato e o distrato) é tratado na disp. 1, sec. 1."
+  },
+  {
+    "lema": "pactum",
+    "formas": [
+      "pactum",
+      "pacti",
+      "pacto",
+      "pacta",
+      "pactis",
+      "pactorum"
+    ],
+    "pt": [
+      "pacto"
+    ],
+    "nota": "Sempre \"pacto\" (*pactum nudum*, \"pacto nu\"; *vestitum*, \"pacto vestido\"). Não confundir com *conventio*."
+  },
+  {
+    "lema": "stipulatio",
+    "formas": [
+      "stipulatio",
+      "stipulationem",
+      "stipulatione",
+      "stipulationibus"
+    ],
+    "pt": [
+      "estipulação",
+      "estipulações"
+    ],
+    "nota": "\"Estipulação\": a promessa solene do direito romano, não a cláusula em sentido moderno."
+  },
+  {
+    "lema": "obligatio",
+    "formas": [
+      "obligatio",
+      "obligationem",
+      "obligatione",
+      "obligationes",
+      "obligationum"
+    ],
+    "pt": [
+      "obrigação",
+      "obrigações"
+    ],
+    "nota": "\"Obrigação\", o vínculo jurídico (e moral). *Obligatio naturalis / civilis*: \"obrigação natural / civil\"."
+  },
+  {
+    "lema": "dominium",
+    "formas": [
+      "dominium",
+      "dominii",
+      "dominio",
+      "dominia",
+      "dominiorum"
+    ],
+    "pt": [
+      "domínio"
+    ],
+    "nota": "\"Domínio\" (propriedade em sentido técnico); *translatio dominii*, \"transferência do domínio\". Não traduzir por \"propriedade\", para manter o termo técnico."
+  },
+  {
+    "lema": "possessio",
+    "formas": [
+      "possessio",
+      "possessionem",
+      "possessione",
+      "possessiones"
+    ],
+    "pt": [
+      "posse",
+      "posses"
+    ],
+    "nota": "\"Posse\", distinta do domínio."
+  },
+  {
+    "lema": "traditio",
+    "formas": [
+      "traditio",
+      "traditionem",
+      "traditione",
+      "traditiones"
+    ],
+    "pt": [
+      "tradição",
+      "tradições"
+    ],
+    "nota": "\"Tradição\", a entrega da coisa que transfere a posse ou o domínio."
+  },
+  {
+    "lema": "evictio",
+    "formas": [
+      "evictio",
+      "euictio",
+      "euictiones",
+      "euictionem"
+    ],
+    "pt": [
+      "evicção",
+      "evicções"
+    ],
+    "nota": "\"Evicção\"."
+  },
+  {
+    "lema": "vindicatio",
+    "formas": [
+      "vindicatio",
+      "vindicationes",
+      "vindicationem"
+    ],
+    "pt": [
+      "reivindicação",
+      "reivindicações"
+    ],
+    "nota": "\"Reivindicação\", a ação do dono para reaver a coisa."
+  },
+  {
+    "lema": "usucapio",
+    "formas": [
+      "usucapio",
+      "vsucapio",
+      "vsucapionum",
+      "vsucapionem",
+      "vsucapione"
+    ],
+    "pt": [
+      "usucapião",
+      "usucapiões"
+    ],
+    "nota": "\"Usucapião\"."
+  },
+  {
+    "lema": "actio",
+    "formas": [
+      "actio",
+      "actionem",
+      "actione",
+      "actiones",
+      "actionum"
+    ],
+    "pt": [
+      "ação",
+      "ações"
+    ],
+    "nota": "\"Ação\" em sentido processual (o meio de pedir em juízo)."
+  },
+  {
+    "lema": "exceptio",
+    "formas": [
+      "exceptio",
+      "exceptionem",
+      "exceptione",
+      "exceptiones"
+    ],
+    "pt": [
+      "exceção",
+      "exceções"
+    ],
+    "nota": "\"Exceção\", a defesa do réu."
+  },
+  {
+    "lema": "iustitia",
+    "formas": [
+      "iustitia",
+      "iustitiae",
+      "iustitiam"
+    ],
+    "pt": [
+      "justiça"
+    ],
+    "nota": "\"Justiça\"; *iustitia commutativa*, \"justiça comutativa\"."
+  },
+  {
+    "lema": "lucrativus",
+    "formas": [
+      "lucratiuis",
+      "lucratiuus",
+      "lucratiuum",
+      "lucratiuorum"
+    ],
+    "pt": [
+      "gratuito",
+      "gratuitos"
+    ],
+    "nota": "\"Gratuito\": o contrato em que uma parte só recebe, sem contraprestação (doação, comodato, mandato). O índice do tomo II diz *contractibus gratuitis*. \"Lucrativo\" sugeriria em português o fim de lucro, o contrário do sentido."
+  },
+  {
+    "lema": "onerosus",
+    "formas": [
+      "onerosis",
+      "onerosus",
+      "onerosum",
+      "onerosorum"
+    ],
+    "pt": [
+      "oneroso",
+      "onerosos"
+    ],
+    "nota": "\"Oneroso\": contrato com prestações de ambas as partes (compra e venda, locação, sociedade)."
+  },
+  {
+    "lema": "disputatio",
+    "formas": [
+      "disputatio",
+      "disputationes",
+      "disputationem"
+    ],
+    "pt": [
+      "disputa",
+      "disputas"
+    ],
+    "nota": "\"Disputa\", a divisão da obra (*Disputatio I*); \"disputar\" para o verbo."
+  },
+  {
+    "lema": "sectio",
+    "formas": [
+      "sectio",
+      "sectiones",
+      "sectionem"
+    ],
+    "pt": [
+      "seção",
+      "seções"
+    ],
+    "nota": "\"Seção\", a divisão da disputa."
+  },
+  {
+    "lema": "Doctores",
+    "formas": [
+      "DD.",
+      "Doctorum",
+      "Doctores",
+      "Doctoribus"
+    ],
+    "pt": [
+      "doutores"
+    ],
+    "nota": "*DD.* e *Doctores*: os autores de autoridade (teólogos e juristas), \"doutores\"."
+  },
+  {
+    "lema": "consensus",
+    "formas": [
+      "consensus",
+      "consensum",
+      "consensu"
+    ],
+    "pt": [
+      "consentimento"
+    ],
+    "nota": "\"Consentimento\", o acordo das vontades que faz o contrato."
+  },
+  {
+    "lema": "conuentio",
+    "formas": [
+      "conuentio",
+      "conuentionem",
+      "conuentione",
+      "conuentionibus",
+      "conuentiones"
+    ],
+    "pt": [
+      "convenção",
+      "convenções"
+    ],
+    "nota": "\"Convenção\". Gênero mais largo que o contrato; não confundir com *pactum* (\"pacto\")."
+  },
+  {
+    "lema": "quasi contractus",
+    "formas": [
+      "quasi contractus",
+      "quasi contractum",
+      "quasi contractu"
+    ],
+    "pt": [
+      "quase contrato"
+    ],
+    "nota": "\"Quase contrato\": obrigação que nasce como de contrato, sem a vontade de uma das partes (tutela, curatela, gestão de negócios)."
+  },
+  {
+    "lema": "distractus",
+    "formas": [
+      "distractus",
+      "distractum",
+      "distractu",
+      "distractibus"
+    ],
+    "pt": [
+      "distrato",
+      "distratos"
+    ],
+    "nota": "\"Distrato\": convenção que extingue a obrigação (pagamento, aceptilação, compensação). Em Oñate, termo mais largo que o distrato do direito brasileiro."
+  },
+  {
+    "lema": "restitutio",
+    "formas": [
+      "restitutio",
+      "restitutionem",
+      "restitutione"
+    ],
+    "pt": [
+      "restituição"
+    ],
+    "nota": "\"Restituição\", a reparação do dano causado contra a justiça."
+  },
+  {
+    "lema": "ius gentium",
+    "formas": [
+      "iure gentium",
+      "ius gentium"
+    ],
+    "pt": [
+      "direito das gentes"
+    ],
+    "nota": "\"Direito das gentes\"."
+  },
+  {
+    "lema": "ius naturale",
+    "formas": [
+      "iure naturali",
+      "naturale ius",
+      "ius naturale",
+      "iure naturae"
+    ],
+    "pt": [
+      "direito natural"
+    ],
+    "nota": "\"Direito natural\"; *ius naturae* no mesmo sentido."
+  },
+  {
+    "lema": "solutio",
+    "formas": [
+      "solutio",
+      "solutione",
+      "solutionem"
+    ],
+    "pt": [
+      "pagamento"
+    ],
+    "nota": "*Solutio debiti*: \"pagamento\" da dívida, o modo próprio de extinguir a obrigação."
+  },
+  {
+    "lema": "acceptilatio",
+    "formas": [
+      "acceptilatio",
+      "acceptilatione",
+      "acceptilationem"
+    ],
+    "pt": [
+      "aceptilação"
+    ],
+    "nota": "\"Aceptilação\": a quitação solene do direito romano, sem pagamento."
+  },
+  {
+    "lema": "compensatio",
+    "formas": [
+      "compensatio",
+      "compensatione",
+      "compensationem"
+    ],
+    "pt": [
+      "compensação"
+    ],
+    "nota": "\"Compensação\" de dívidas recíprocas."
+  },
+  {
+    "lema": "mutuum / mutuus",
+    "formas": [
+      "mutuum",
+      "mutuo",
+      "mutui",
+      "mutuus",
+      "mutuos",
+      "mutuis",
+      "mutuam",
+      "mutua"
+    ],
+    "pt": [
+      "mútuo",
+      "mútuos",
+      "recíproco",
+      "recíprocos",
+      "recíproca",
+      "recíprocas"
+    ],
+    "nota": "Duas acepções (decisão do Pedro, 2026-11-26): *mutuum*, o contrato de empréstimo de coisa fungível, \"mútuo\"; *mutuus* no sentido de obrigações de ambas as partes (*contractus mutuus*, *obligatio mutua*), \"recíproco\". *Reciprocus*, quando aparece ao lado, também \"recíproco\", com o latim entre parênteses."
+  },
+  {
+    "lema": "conductio",
+    "formas": [
+      "conductio",
+      "conductione",
+      "conductionibus",
+      "conductiones",
+      "conducto",
+      "conducti"
+    ],
+    "pt": [
+      "condução",
+      "conduções"
+    ],
+    "nota": "\"Condução\" (decisão do Pedro, 2026-11-26): o lado de quem toma em locação (*conductor*), por oposição a *locatio*, o lado de quem dá. Sentido jurídico antigo da palavra em português; vai sempre com nota que o explica. *Locatio et conductio*, o contrato inteiro: \"locação e condução\"."
+  }
+]

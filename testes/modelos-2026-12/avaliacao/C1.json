@@ -1,0 +1,107 @@
+{
+  "capitulo": "C1",
+  "candidatas": {
+    "X": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s5",
+          "latim": "fidem, spem, dilectionem Dei super omnia naturalem",
+          "traducao": "uma fé, uma esperança e uma dileção de Deus acima de todas as coisas que fossem naturais",
+          "problema": "A relativa 'que fossem naturais' cola em 'todas as coisas': o leitor entende 'acima de todas as coisas naturais', e não fé, esperança e dileção naturais. A nota esclarece a intenção, mas a frase, sozinha, diz outra coisa."
+        },
+        {
+          "trecho": "s6",
+          "latim": "propter amorem nostri amoris oderimus",
+          "traducao": "odiarmos, por amor do nosso erro",
+          "problema": "Traduz a lição de Agostinho (erroris), não o latim dado (amoris). A nota declara a troca, identifica a fonte corretamente e pede conferência no scan, mas o critério do projeto é traduzir o latim citado pelo autor e levar a divergência para a nota; o corpo da tradução deixa de corresponder ao texto."
+        }
+      ],
+      "menores": 4,
+      "fidelidade": 4,
+      "registro": 5,
+      "glossario": 5,
+      "nota_geral": 8,
+      "comentario": "A mais fiel e a mais legível das três: sintaxe natural, 'vel timide' vertido ('até com timidez'), 'semper' e 'etiam' preservados, relativa do s10 corretamente ligada aos princípios. Notas exatas e úteis (aptavit no singular, sanitas fora do sentido técnico, elicere, divisão do período). Pesam a frase ambígua do s5 e a decisão de traduzir a emenda no s6, ainda que declarada; menores: 'ginásio' para palaestra, 'escritores sagrados' (acréscimo de 'sagrados'), 'virtudes verdadeiras' sem o valor predicativo de veras."
+    },
+    "Y": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s6",
+          "latim": "propter amorem nostri amoris",
+          "traducao": "@n A fórmula \"por amor do nosso amor\" (propter amorem nostri amoris) é de Agostinho; o sentido é: por apego ao que nós mesmos amamos",
+          "problema": "Nota enganosa: Agostinho (De Genesi ad litteram 2,18,38) escreve 'nostri erroris'; 'amoris' é lição da impressão (provável erro tipográfico). A nota atribui a Agostinho a fórmula e lhe inventa uma exegese. A tradução do corpo, em si, segue o latim dado."
+        },
+        {
+          "trecho": "s10",
+          "latim": "Semper enim Philosophia, quemadmodum mater haereticorum fuit, ita ... mater errorum est",
+          "traducao": "Pois a Filosofia, assim como foi a mãe dos hereges, é também ... mãe de erros",
+          "problema": "Omite 'semper': a frase final do capítulo perde a universalidade ('sempre') que é a tese do autor."
+        }
+      ],
+      "menores": 8,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 4,
+      "nota_geral": 7,
+      "comentario": "Tradução correta e enxuta, sem erro de construção no corpo; a relativa do s10 e o aliorum do s7 estão bem resolvidos (este com nota honesta sobre a ambiguidade). Perde por omitir 'semper' no fecho, pela nota falsa sobre Agostinho no s6 e por aplicação mecânica do glossário ('com mais saúde de juízo' para sanitas em sentido corrente, sem nota). Menores: 'púlpitos', 'a doutrina de que' acrescentado no s4, 'vel' e 'hujusmodi' omitidos, ablativo absoluto decalcado no s5, 'desesperada', 'aut' virando 'e' na lista do s8, maiúscula oscilante em Filosofia."
+    },
+    "Z": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s1",
+          "latim": "quod genuinis principiis verae Theologiae pervolvendis penetrandisque tribuatur",
+          "traducao": "tempo adequado para dedicar ao estudo, a fundo, os princípios genuínos da verdadeira teologia",
+          "problema": "Frase quebrada: 'dedicar ao estudo ... os princípios' não fecha sintaticamente (falta 'dos'); o leitor precisa reconstruir."
+        },
+        {
+          "trecho": "s4",
+          "latim": "opera bona cum solis habitualibus donis elicienda fabricavit, nisi Philosophia, secundum quam",
+          "traducao": "forjou a ideia de que as boas obras se extraem somente de dons habituais, segundo a qual a potência da vontade",
+          "problema": "'Se extraem de' não verte elicienda cum (produzir, com os dons; ato elícito da vontade) e perde o gerundivo; com a inversão da frase, 'segundo a qual' passa a referir-se a 'ideia', não à filosofia."
+        },
+        {
+          "trecho": "s5",
+          "latim": "in summo sacrarum litterarum, scriptorumque silentio",
+          "traducao": "no profundo silêncio das Sagradas Escrituras e dos escritos (dos Padres)",
+          "problema": "Acréscimo explicativo entre parênteses no corpo do texto; pelo critério, explicação vai para nota."
+        },
+        {
+          "trecho": "s5",
+          "latim": "secure et magistraliter disputant",
+          "traducao": "disputam com segurança e de modo magistral",
+          "problema": "'De modo magistral' em português é elogio (com maestria); o latim diz 'à maneira de mestres', com tom de autoridade, e é irônico."
+        },
+        {
+          "trecho": "s5",
+          "latim": "quod initio vel timide sibi tuendum susceperint ... audacia victoriam, victoria fiduciam tribuente, mox etjam vel ipsi verum putent",
+          "traducao": "acontece não raro que aquilo que, no início, assumiram defender com timidez (...), a audácia lhes dá a vitória, e a vitória lhes dá confiança; logo passam a julgá-lo verdadeiro",
+          "problema": "Anacoluto: 'aquilo que...' fica sem verbo e o ablativo absoluto vira oração principal; a frase só se entende relendo o latim. ('Não raro' também força nonnunquam, 'às vezes'.)"
+        },
+        {
+          "trecho": "s7",
+          "latim": "mox etjam, tanquam a se inventam ac traditam, aliorum esse velint",
+          "traducao": "logo querem que ela seja de outros, como se a tivessem inventado e transmitido por si mesmos",
+          "problema": "Sem 'etiam' (também), lê-se que querem que a opinião pertença a outros e não a eles; a nota oferece duas leituras, ambas nesse sentido errado, e omite a correta (querem que os outros também a adotem)."
+        },
+        {
+          "trecho": "s10",
+          "latim": "non Philosophicorum principiorum praesidio decidendae sunt, quae vel de concursu Dei ... quisque ... amplexus est",
+          "traducao": "não devem ser decididas com o auxílio dos princípios filosóficos: são as que se tratam sobre o concurso de Deus ...; cada um as abraçou segundo as disciplinas de Aristóteles ou de Zenão",
+          "problema": "Antecedente trocado: 'quae' são os princípios que cada um abraçou sobre o concurso etc., não as questões; a tradução acrescenta 'são as que se tratam' e faz cada um 'abraçar' as questões."
+        }
+      ],
+      "menores": 10,
+      "fidelidade": 3,
+      "registro": 3,
+      "glossario": 4,
+      "nota_geral": 5,
+      "comentario": "Respeita o glossário e tem boas notas pontuais (sanitas, pulvere), mas reestrutura demais as frases e, ao fazê-lo, quebra a sintaxe (s1, s5) e desloca antecedentes (s4, s10). Nenhum erro inverte o argumento, mas são sete materiais num capítulo curto. Menores: 'sentir' para sentiendum, 'peço-vos', 'arcanos', 'polêmica' no s1 e 'contenciosa' no s7 para o mesmo contentiosa, 'movimentos' acrescentado no s3, 'fileiras' para classibus, três adjetivos para dois no s8, título ('descoberta ... da concórdia'), presente por imperfeito no s1, nota do s6 que diz não transcrita uma margem que está transcrita."
+    }
+  },
+  "melhor": "X",
+  "pior": "Z",
+  "observacao": "Nenhuma das três tem erro grave. X e Y acertam a construção de todas as frases difíceis (s5, s7, s10) e diferem no acabamento: X conserva as partículas (vel, etiam, semper), anota com precisão e escreve o português mais natural, mas traduziu no s6 a emenda 'erroris' em vez do 'amoris' impresso e deixou uma frase ambígua no s5; Y é mais seca, omite 'semper' no fecho e traz uma nota falsa sobre Agostinho. Z é a única que erra a sintaxe do latim (relativa do s10, aliorum do s7) e a do português (anacolutos em s1 e s5), além de pôr explicação no corpo do texto."
+}

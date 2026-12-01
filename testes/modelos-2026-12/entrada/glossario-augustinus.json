@@ -1,0 +1,1280 @@
+[
+  {
+    "lema": "gratia",
+    "formas": ["gratia", "gratiae", "gratiam"],
+    "pt": ["graça"],
+    "nota": "Sempre \"graça\". Não confundir com *gratis* (\"em vão\"), embora Jansênio jogue com as duas palavras."
+  },
+  {
+    "lema": "salus",
+    "formas": ["salus", "salute", "salutis", "salutem"],
+    "pt": ["salvação"],
+    "nota": "\"Salvação\". Nos animais (cap. 1, § 1) o sentido é de incolumidade, mas a palavra se mantém para conservar o paralelo com o homem."
+  },
+  {
+    "lema": "Salvator",
+    "formas": ["Salvator", "Salvatorem", "Salvatoris", "salvatorem"],
+    "pt": ["Salvador", "salvador"],
+    "nota": "\"Salvador\", com maiúscula quando é título de Cristo. Glosa do nome *Iesus*."
+  },
+  {
+    "lema": "liberum arbitrium",
+    "formas": ["liberum arbitrium", "liberi arbitrii"],
+    "pt": ["livre-arbítrio"],
+    "nota": "Sempre \"livre-arbítrio\"; *libertas* fica \"liberdade\"."
+  },
+  {
+    "lema": "adjutorium",
+    "formas": ["adjutorii", "adjutorium", "auxilium"],
+    "pt": ["auxílio"],
+    "nota": "*Adjutorium* e *auxilium* vertidos ambos por \"auxílio\"; se o texto os distinguir tecnicamente, rever."
+  },
+  {
+    "lema": "vires naturae",
+    "formas": ["vires", "viribus", "virium"],
+    "pt": ["forças", "força"],
+    "nota": "\"Forças\" (da natureza, do livre-arbítrio). Evitar \"poderes\" ou \"capacidades\"."
+  },
+  {
+    "lema": "redemptio",
+    "formas": ["redemptio", "redemptione"],
+    "pt": ["redenção"],
+    "nota": "\"Redenção\"; *Redemptor*, \"Redentor\"."
+  },
+  {
+    "lema": "damnatio",
+    "formas": ["damnatione", "damnatoque"],
+    "pt": ["condenação", "condenado"],
+    "nota": "\"Condenação\", no sentido teológico (a *massa damnata* agostiniana)."
+  },
+  {
+    "lema": "gratia medicinalis",
+    "formas": ["gratia medicinali", "gratia medicinalis", "gratiae medicinalis", "gratiam medicinalem"],
+    "pt": ["graça medicinal"],
+    "nota": "\"Graça medicinal\": a graça que cura a natureza decaída, por oposição à graça do estado de inocência. Termo agostiniano que estrutura a obra."
+  },
+  {
+    "lema": "charitas",
+    "formas": ["charitas", "charitatis", "charitatem", "charitate"],
+    "pt": ["caridade"],
+    "nota": "Sempre \"caridade\" (grafia da impressão: *charitas*); *amor* fica \"amor\" e *dilectio*, a fixar quando aparecer."
+  },
+  {
+    "lema": "mysterium",
+    "formas": ["mysterium", "mysteria", "mysteriis", "mysterii", "mysteriorum"],
+    "pt": ["mistério", "mistérios"],
+    "nota": "\"Mistério\", tanto no sentido de verdade revelada quanto no de sacramento (cap. 2: *mysteriis initiatus*)."
+  },
+  {
+    "lema": "recentiores",
+    "formas": ["recentiores", "recentiorum", "recentioribus"],
+    "pt": ["modernos"],
+    "nota": "\"Os modernos\": os escolásticos posteriores, em oposição aos antigos (Agostinho e seus discípulos). Termo polêmico de Jansênio; não é \"recentes\" no sentido cronológico neutro."
+  },
+  {
+    "lema": "status purae naturae",
+    "formas": ["status purae naturae", "statum purae naturae", "statu purae naturae", "status naturae purae"],
+    "pt": ["estado de natureza pura"],
+    "nota": "\"Estado de natureza pura\": a hipótese escolástica de um homem criado sem graça nem pecado, que Jansênio combate. Paralelos: *status naturae innocentis* (\"estado de natureza inocente\"), *status naturae lapsae* (\"estado de natureza decaída\")."
+  },
+  {
+    "lema": "praedestinatio",
+    "formas": ["praedestinatio", "praedestinationis", "praedestinationem", "praedestinatione", "praedestinationes"],
+    "pt": ["predestinação", "predestinações"],
+    "nota": "\"Predestinação\". *Praedefinitio* fica \"predefinição\"."
+  },
+  {
+    "lema": "Scholastici",
+    "formas": ["Scholastici", "Scholasticorum", "Scholasticis", "Scholasticos"],
+    "pt": ["escolásticos"],
+    "nota": "\"Escolásticos\", com minúscula; *Scholastica Theologia*, \"teologia escolástica\"."
+  },
+  {
+    "lema": "dilectio",
+    "formas": ["dilectio", "dilectionem", "dilectionis", "dilectione"],
+    "pt": ["dileção"],
+    "nota": "\"Dileção\", para distinguir de *amor* (\"amor\") e de *charitas* (\"caridade\"); termo técnico da teologia (*dilectio Dei super omnia*)."
+  },
+  {
+    "lema": "concursus Dei",
+    "formas": ["concursu Dei", "concursus Dei", "concursum Dei"],
+    "pt": ["concurso de Deus"],
+    "nota": "\"Concurso de Deus\": a cooperação geral de Deus com toda ação da criatura, na escolástica."
+  },
+  {
+    "lema": "habitus",
+    "formas": ["habitu", "habituum", "habitus", "habitibus", "habitualibus"],
+    "pt": ["hábito", "hábitos", "habituais"],
+    "nota": "\"Hábito\" no sentido escolástico (disposição estável da potência); *habitualis*, \"habitual\"."
+  },
+  {
+    "lema": "traditio",
+    "formas": ["traditio", "traditionis", "traditionem", "traditione"],
+    "pt": ["tradição"],
+    "nota": "\"Tradição\" (*traditio non scripta*, \"tradição não escrita\"). O verbo *tradere* fica \"transmitir\"."
+  },
+  {
+    "lema": "intellectus",
+    "formas": ["intellectus", "intellectu", "intellectum"],
+    "pt": ["intelecto"],
+    "nota": "\"Intelecto\" quando é a faculdade, oposta à *memoria* (\"memória\"): cap. 4. O verbo *intelligere* fica \"entender\" ou \"compreender\"."
+  },
+  {
+    "lema": "lex nova",
+    "formas": ["lex nova", "legem novam", "novamque legem", "lex gratiae"],
+    "pt": ["lei nova", "lei da graça"],
+    "nota": "\"Lei nova\" e \"lei antiga\" (*lex vetus*); *lex gratiae*, \"lei da graça\"."
+  },
+  {
+    "lema": "concupiscentia",
+    "formas": ["concupiscentia", "concupiscentiae", "concupiscentiam", "concupiscentialis"],
+    "pt": ["concupiscência"],
+    "nota": "\"Concupiscência\": o apetite desordenado que vem do pecado original. O adjetivo *concupiscentialis* vai como \"da concupiscência\" (cap. 10: *concupiscentialis rixae*, \"luta da concupiscência\")."
+  },
+  {
+    "lema": "reatus",
+    "formas": ["reatus", "reatum", "reatu", "reatui"],
+    "pt": ["reato"],
+    "nota": "\"Reato\", termo técnico da teologia: o estado de quem é réu de um pecado, que persiste depois de passado o ato. *Reatus culpae*, \"reato da culpa\"; *reatus poenae*, \"reato da pena\" (a sujeição ao castigo). O adjetivo *reus* vai como \"réu\"."
+  },
+  {
+    "lema": "ignorantia invincibilis",
+    "formas": ["ignorantia invincibilis", "ignorantiam invincibilem", "invincibili ignorantia", "ignorantia invincibili", "ignorantiae invincibilis"],
+    "pt": ["ignorância invencível"],
+    "nota": "\"Ignorância invencível\", a que nenhuma diligência humana pode superar; *ignorantia vincibilis*, \"ignorância vencível\". Na fórmula pelagiana, *ignorantia necessitatis, non voluntatis*: \"ignorância de necessidade, não de vontade\" (livro II do *De statu naturae lapsae*, cap. 2)."
+  },
+  {
+    "lema": "cupiditas",
+    "formas": ["cupiditas", "cupiditate", "cupiditatem", "cupiditatis", "cupiditates", "cupiditatibus", "cupiditatum"],
+    "pt": ["cupidez", "cupidezes"],
+    "nota": "\"Cupidez\": em Agostinho e Jansênio, o amor desordenado da criatura, oposto à caridade (*charitas*); termo técnico, distinto de *concupiscentia* (\"concupiscência\") e de *desiderium* (\"desejo\"). Já usado assim no cap. 7 do Livro proemial."
+  },
+  {
+    "lema": "sacramentum",
+    "formas": ["Sacramentum", "Sacramenti", "sacramentum", "sacramenti", "sacramento", "sacramenta", "sacramentorum", "sacramentis"],
+    "pt": ["sacramento", "sacramentos"],
+    "nota": "\"Sacramento\" (Livro proemial, cap. 12: *Sacramentum incorporationis*, \"sacramento da incorporação\", o batismo). Distinto de *mysterium* (\"mistério\"), mesmo quando este designa um rito."
+  },
+  {
+    "lema": "libertas arbitrii",
+    "formas": ["libertas arbitrii", "libertatis arbitrii", "libertatem arbitrii", "arbitrii libertate", "arbitrii libertas", "arbitrii libertatem"],
+    "pt": ["liberdade do arbítrio"],
+    "nota": "\"Liberdade do arbítrio\", distinto de *liberum arbitrium* (\"livre-arbítrio\"). *Libertas ad bonum / ad malum*: \"liberdade para o bem / para o mal\" (livro III do *De statu naturae lapsae*, cap. 1)."
+  },
+  {
+    "lema": "Pelagiani",
+    "formas": ["Pelagiani", "Pelagianos", "Pelagianis", "Pelagianorum", "Pelagianus"],
+    "pt": ["pelagianos", "pelagiano"],
+    "nota": "\"Pelagianos\", com minúscula, como os demais nomes de seita em português (\"celestianos\", \"maniqueus\", \"semipelagianos\")."
+  },
+  {
+    "lema": "poena",
+    "formas": ["poena", "poenae", "poenam", "poenas", "poenis", "poenarum", "poenalis", "poenali", "poenalia"],
+    "pt": ["pena", "penas", "penal", "penais"],
+    "nota": "\"Pena\": o castigo do pecado, em especial as penas do pecado original (ignorância, concupiscência, morte), tema do livro II do *De statu naturae lapsae*. O adjetivo *poenalis*, \"penal\". *Supplicium* fica \"suplício\"."
+  },
+  {
+    "lema": "ratio voluntarii",
+    "formas": ["ratio voluntarii", "rationem voluntarii", "ratione voluntarii", "voluntarii rationem", "voluntarii, ac proinde peccati rationem"],
+    "pt": ["razão de voluntário"],
+    "nota": "\"Razão de voluntário\": o caráter formal pelo qual um ato ou estado é voluntário, condição do pecado em Agostinho (*De vera religione* 14). Do mesmo modo, *ratio peccati*, \"razão de pecado\" (livro I do *De statu naturae lapsae*, cap. 4)."
+  },
+  {
+    "lema": "nescientia",
+    "formas": ["nescientia", "nescientiam", "nescientiae"],
+    "pt": ["nesciência"],
+    "nota": "\"Nesciência\": o simples não saber, sem vontade de ignorar (*simplex nescientia*, \"simples nesciência\"), que Agostinho distingue da ignorância querida (*De gratia et libero arbitrio* 3,5). Distinto de *ignorantia* (\"ignorância\"). Livro II do *De statu naturae lapsae*, cap. 3."
+  },
+  {
+    "lema": "gratia sufficiens",
+    "formas": ["gratia sufficiente", "gratia sufficiens", "gratiae sufficientis", "gratiam sufficientem"],
+    "pt": ["graça suficiente"],
+    "nota": "\"Graça suficiente\": na escolástica pós-tridentina, o auxílio que dá o poder de agir sem dar o agir, oposto à graça eficaz (*gratia efficax*, \"graça eficaz\"). Jansênio a discute como tese a que Agostinho se opõe (Livro proemial, cap. 16)."
+  },
+  {
+    "lema": "peccatum originale",
+    "formas": ["peccato originali", "peccatum originale", "peccati originalis"],
+    "pt": ["pecado original"],
+    "nota": "\"Pecado original\"."
+  },
+  {
+    "lema": "indifferentia",
+    "formas": ["indifferentia", "indifferentiae", "indifferentiam"],
+    "pt": ["indiferença"],
+    "nota": "\"Indiferença\" (ao bem e ao mal, *ad bonum et malum*): a capacidade do arbítrio de inclinar-se a um ou a outro lado, que Adão tinha e que, para Jansênio, se perdeu na queda. *Indifferentia proxima*, \"indiferença próxima\" (livro III do *De statu naturae lapsae*, cap. 2)."
+  },
+  {
+    "lema": "infidelis",
+    "formas": ["infidelis", "infideles", "infidelium", "infidelibus", "infidelem", "infideliter"],
+    "pt": ["infiel", "infiéis", "infielmente"],
+    "nota": "\"Infiel\": quem não tem a fé cristã, sem o sentido de deslealdade. O advérbio *infideliter*, \"infielmente\", isto é, sem fé. *Opera infidelium*, \"obras dos infiéis\", tema do livro IV do *De statu naturae lapsae*."
+  },
+  {
+    "lema": "honestas moralis",
+    "formas": ["honestas moralis", "morali honestate", "moralis honestatis", "moralem honestatem", "honestate", "honestatis"],
+    "pt": ["honestidade moral", "honestidade"],
+    "nota": "\"Honestidade moral\": o *honestum* da ética antiga, o bem digno por si mesmo, critério da moral dos filósofos que Jansênio opõe à referência a Deus como fim (livro IV do *De statu naturae lapsae*). *Bonum honestum*, \"bem honesto\"."
+  },
+  {
+    "lema": "lumen gloriae",
+    "formas": ["lumen gloriae", "luminis gloriae", "lumine gloriae"],
+    "pt": ["luz da glória"],
+    "nota": "\"Luz da glória\", a luz pela qual os bem-aventurados veem a Deus (Livro proemial, cap. 17, § 7). *Lumen* sozinho fica \"luz\" (*naturalis et gratuiti luminis*, \"luz natural e luz gratuita\")."
+  },
+  {
+    "lema": "peccatum late sumptum",
+    "formas": ["peccatum late sumptum", "peccato late sumpto", "peccatis late sumptis", "peccata late sumpta"],
+    "pt": ["pecado tomado em sentido lato", "pecados tomados em sentido lato"],
+    "nota": "\"Pecado tomado em sentido lato\": na resposta dos modernos que Jansênio combate (livro IV do *De statu naturae lapsae*, cap. 2), o ato moralmente bom mas inútil para a vida eterna, que Agostinho chamaria \"pecado\" impropriamente. Opõe-se a *peccatum proprie* (ou *proprijssime*) *dictum*, \"pecado propriamente (propriíssimamente) dito\"."
+  },
+  {
+    "lema": "officium",
+    "formas": ["officium", "officii", "officio", "officia"],
+    "pt": ["ofício", "ofícios"],
+    "nota": "\"Ofício\": na distinção agostiniana entre *officium* e *finis*, a ação devida considerada em si (o que se faz), por oposição ao fim pelo qual se faz (*non actibus sed finibus pensantur officia*, *Contra Iulianum* 4,3). Livro IV do *De statu naturae lapsae*, cap. 3."
+  },
+  {
+    "lema": "frui",
+    "formas": ["frui", "fruendi", "fruatur", "fruetur", "fruitio", "fruitionem"],
+    "pt": ["fruir", "fruição", "fruindo", "fruam", "fruirem"],
+    "nota": "\"Fruir\" (amar uma coisa por si mesma, como fim), por oposição a *uti*, \"usar\" (referi-la a outra coisa): a distinção de *De doctrina christiana*, livro 1. Com criatura como complemento, \"fruir de\" e \"usar de\". Livro IV do *De statu naturae lapsae*, cap. 3."
+  },
+  {
+    "lema": "traductio",
+    "formas": ["traductio", "traductionis", "traductionem", "traductione", "traducente"],
+    "pt": ["transmissão", "transmite", "transmitir"],
+    "nota": "\"Transmissão\" (do pecado original, de Adão aos descendentes): *traductio peccati*, *tradux peccati*; o verbo *traducere*, \"transmitir\". Distinto de *transfusio*, \"transfusão\", e de *propagatio*, \"propagação\". Livro I do *De statu naturae lapsae*, caps. 5 e seguintes."
+  },
+  {
+    "lema": "transfusio",
+    "formas": ["transfusio", "transfusionis", "transfusionem", "transfusione", "transfundenda"],
+    "pt": ["transfusão", "transfundir"],
+    "nota": "\"Transfusão\" (do pecado ou da natureza, de Adão aos descendentes); o verbo *transfundere*, \"transfundir\". Mantido distinto de *traductio*, \"transmissão\". Livro I do *De statu naturae lapsae*, caps. 5 e seguintes."
+  },
+  {
+    "lema": "dominatus",
+    "formas": ["dominatus", "dominatu", "dominatum"],
+    "pt": ["domínio"],
+    "nota": "\"Domínio\": o senhorio da concupiscência (ou da iniquidade, do pecado) e do diabo sobre o arbítrio antes da graça (livro III do *De statu naturae lapsae*, cap. 4). O verbo *dominari*, \"dominar\"; *dominus*, \"senhor\"."
+  },
+  {
+    "lema": "electio",
+    "formas": ["electio", "electionis", "electionem", "electione"],
+    "pt": ["eleição"],
+    "nota": "\"Eleição\" (divina, para a salvação); *vas electionis*, \"vaso de eleição\" (At 9,15). Distinta de *praedestinatio*, \"predestinação\". Livro proemial, caps. 13 e 20."
+  },
+  {
+    "lema": "praevaricatio",
+    "formas": ["praevaricatio", "praevaricationem", "praevaricatione", "praevaricator", "praevaricatores", "praevaricatur"],
+    "pt": ["prevaricação", "prevaricador", "prevaricadores", "prevarica"],
+    "nota": "\"Prevaricação\": a transgressão de uma lei conhecida, que Agostinho, depois de Rm 4,15 (*ubi non est lex, nec praevaricatio*), distingue do simples pecado; *praevaricator*, \"prevaricador\", oposto a *peccator*, \"pecador\" (livro II do *De statu naturae lapsae*, cap. 5). O verbo *praevaricari* com objeto (*legem praevaricatur*): \"prevarica contra a lei\". Em Adão, *praevaricatio* é a transgressão do preceito (livro II, cap. 1)."
+  },
+  {
+    "lema": "jus naturale",
+    "formas": ["juris naturalis", "jus naturae", "juris naturae", "jure naturae", "naturali jure", "naturalis juris"],
+    "pt": ["direito natural"],
+    "nota": "\"Direito natural\", também para *jus naturae*; distinto de *jus divinum positivum*, \"direito divino positivo\" (o que o Evangelho contém). *Lex naturae*, \"lei da natureza\"; *lex naturalis*, \"lei natural\". *Ignorantia juris… facti*, \"ignorância de direito… de fato\" (livro II do *De statu naturae lapsae*, cap. 5)."
+  },
+  {
+    "lema": "propagatio",
+    "formas": ["propagatio", "propagationis", "propagationem", "propagatione", "propagari", "propagandum", "propagante"],
+    "pt": ["propagação", "propagar", "propaga", "propague", "propagando"],
+    "nota": "\"Propagação\" (do pecado original, ou da natureza, pela geração); o verbo *propagare*, \"propagar\". Distinto de *traductio*, \"transmissão\", e de *transfusio*, \"transfusão\". Livro I do *De statu naturae lapsae*, caps. 5 e seguintes."
+  },
+  {
+    "lema": "libido",
+    "formas": ["libido", "libidinis", "libidinem", "libidine"],
+    "pt": ["libido"],
+    "nota": "\"Libido\": em Agostinho e em Jansênio, o desejo carnal desordenado, sobretudo o sexual, que acompanha a geração depois do pecado (*pudenda libido*, \"libido vergonhosa\"); quase sinônimo de *concupiscentia carnis*, \"concupiscência da carne\". Livro I do *De statu naturae lapsae*, caps. 5 e seguintes."
+  },
+  {
+    "lema": "consuetudo",
+    "formas": ["consuetudo", "consuetudinis", "consuetudini", "consuetudinem", "consuetudine", "consuetudinum"],
+    "pt": ["costume", "costumes"],
+    "nota": "\"Costume\": em Agostinho, a inclinação adquirida pela repetição dos atos (*consuetudo carnalis*, \"costume carnal\"; *consuetudo naturalis*, \"costume natural\"), a que Jansênio assimila a concupiscência inata (livro II do *De statu naturae lapsae*, cap. 7). Distinto de *habitus*, \"hábito\", termo escolástico."
+  },
+  {
+    "lema": "voluptas",
+    "formas": ["voluptas", "voluptatis", "voluptatem", "voluptate", "voluptates", "voluptatibus"],
+    "pt": ["prazer", "prazeres"],
+    "nota": "\"Prazer\": nome que os gregos, sobretudo os platônicos, e Juliano davam à concupiscência (livro II do *De statu naturae lapsae*, cap. 7). Distinto de *delectatio*, \"deleite\", e de *libido*, \"libido\"."
+  },
+  {
+    "lema": "delectatio",
+    "formas": ["delectatio", "delectationis", "delectationem", "delectatione", "delectationes"],
+    "pt": ["deleite", "deleites"],
+    "nota": "\"Deleite\": termo central na doutrina agostiniana da graça e da concupiscência; o verbo *delectare*, \"deleitar\". Distinto de *voluptas*, \"prazer\" (livro II do *De statu naturae lapsae*, cap. 7)."
+  },
+  {
+    "lema": "vitiatio",
+    "formas": ["vitiatio", "vitiationis", "vitiationem", "vitiatione"],
+    "pt": ["viciação"],
+    "nota": "\"Viciação\": o ato e o efeito de viciar a natureza pelo pecado de Adão; o verbo *vitiare*, \"viciar\" (*natura vitiata*, \"natureza viciada\"). Distinto de *vitium*, \"vício\", e de *corruptio*, \"corrupção\". Livro I do *De statu naturae lapsae*, caps. 5 e seguintes."
+  },
+  {
+    "lema": "caecitas",
+    "formas": ["caecitas", "caecitatis", "caecitatem", "caecitate", "caecitates", "caecitatibus"],
+    "pt": ["cegueira", "cegueiras"],
+    "nota": "\"Cegueira\" (da mente, do coração): a ignorância como pena do pecado; *caecus*, \"cego\". Distinta de *excaecatio*, \"obcecação\", a cegueira infligida por juízo de Deus em razão de pecados pessoais (livro II do *De statu naturae lapsae*, cap. 6)."
+  },
+  {
+    "lema": "excaecatio",
+    "formas": ["excaecatio", "excaecationis", "excaecationem", "excaecatione"],
+    "pt": ["obcecação"],
+    "nota": "\"Obcecação\": a cegueira infligida por Deus, por justo juízo, em pena de pecados anteriores; o verbo *excaecare*, \"cegar\" (*excaecati*, \"cegados\"), para conservar o parentesco com *caecitas*, \"cegueira\" (livro II do *De statu naturae lapsae*, cap. 6)."
+  },
+  {
+    "lema": "gratia liberans",
+    "formas": ["gratia liberante", "gratiam liberantem", "gratia liberantis", "liberantis gratia", "gratiae liberatricis", "gratia liberatrice", "gratiam liberatricem"],
+    "pt": ["graça libertadora", "graça que liberta"],
+    "nota": "\"Graça libertadora\" (ou \"graça que liberta\", quando o particípio pede verbo): a graça de Cristo que torna livre o arbítrio cativo da concupiscência, *liberans, id est, liberum faciens* (livro III do *De statu naturae lapsae*, cap. 6). *Liberator*, \"libertador\"; *liberare*, \"libertar\"; *liberatio*, \"libertação\"."
+  },
+  {
+    "lema": "vetustas",
+    "formas": ["vetustas", "vetustatis", "vetustate", "vetustatem"],
+    "pt": ["vetustez"],
+    "nota": "\"Vetustez\": a velhice do homem velho herdado de Adão (*vetustas carnis*, \"vetustez da carne\"), em oposição à *novitas*, \"novidade\", da regeneração (cf. Rm 6,4-6); *vetustus*, \"velho\". Livro I do *De statu naturae lapsae*, caps. 5 e 8."
+  },
+  {
+    "lema": "flagitium",
+    "formas": ["flagitium", "flagitia", "flagitiis", "flagitiorum"],
+    "pt": ["torpeza", "torpezas"],
+    "nota": "\"Torpeza\": o pecado que a cupidez comete para corromper o próprio sujeito, alma e corpo, em par com *facinus*, \"crime\", o que lesa o outro (Agostinho, *De doctrina christiana* 3,10,16; livro II do *De statu naturae lapsae*, cap. 8)."
+  },
+  {
+    "lema": "facinus",
+    "formas": ["facinus", "facinora", "facinoribus", "facinorum"],
+    "pt": ["crime", "crimes"],
+    "nota": "\"Crime\": o pecado com que se lesa o outro, em par com *flagitium*, \"torpeza\" (Agostinho, *De doctrina christiana* 3,10,16; livro II do *De statu naturae lapsae*, cap. 8). *Scelus* também foi vertido \"crime\" em capítulos anteriores; se aparecer em par com *facinus*, rever."
+  },
+  {
+    "lema": "consensio",
+    "formas": ["consensio", "consensionis", "consensionem", "consensione"],
+    "pt": ["consentimento"],
+    "nota": "\"Consentimento\": o ato da vontade que adere ao desejo (*consensio peccandi*, \"consentimento de pecar\"), sede da servidão ou da libertação do arbítrio (livro III do *De statu naturae lapsae*, cap. 7). *Consensus* também fica \"consentimento\"."
+  },
+  {
+    "lema": "status naturae innocentis",
+    "formas": ["status naturae innocentis", "statum naturae innocentis", "statu naturae innocentis"],
+    "pt": ["estado de natureza inocente"],
+    "nota": "\"Estado de natureza inocente\": o do primeiro homem e dos anjos antes da queda (livro único *De statu naturae innocentis*). Paralelos: *status purae naturae*, *status naturae lapsae* (\"estado de natureza decaída\"), *status naturae reparatae* (\"estado de natureza reparada\")."
+  },
+  {
+    "lema": "gratia actualis",
+    "formas": ["gratia actualis", "gratiae actualis", "gratiam actualem"],
+    "pt": ["graça atual"],
+    "nota": "\"Graça atual\": termo escolástico, a graça como auxílio que move a cada ato, em oposição à *gratia habitualis* (\"graça habitual\")."
+  },
+  {
+    "lema": "Massilienses",
+    "formas": ["Massilienses", "Massiliensium", "Massiliensibus"],
+    "pt": ["massilienses"],
+    "nota": "\"Massilienses\", com minúscula: os monges de Marselha e do sul da Gália que criticaram a doutrina de Agostinho, depois chamados semipelagianos."
+  },
+  {
+    "lema": "necessitas peccandi",
+    "formas": ["necessitas peccandi", "peccandi necessitas", "necessitatem peccandi", "peccandi necessitatem", "necessitate peccandi", "peccandi necessitate", "necessitati peccandi", "peccandi necessitati"],
+    "pt": ["necessidade de pecar"],
+    "nota": "\"Necessidade de pecar\": no homem decaído antes da graça, a impossibilidade de se abster do pecado, que Jansênio, com Agostinho, apresenta como pena do primeiro pecado (livro III do *De statu naturae lapsae*, caps. 9 a 11). *Peccati necessitas*, \"necessidade do pecado\"; *necessitas mali*, \"necessidade do mal\"."
+  },
+  {
+    "lema": "affectus",
+    "formas": ["affectus", "affectum", "affectu", "affectibus", "affectuum"],
+    "pt": ["afeto", "afetos"],
+    "nota": "\"Afeto\": o movimento ou disposição da vontade para um bem ou contra um mal (amor, desejo, alegria, temor, tristeza); *affectus amoris*, \"afeto do amor\" (livro II do *De statu naturae lapsae*, cap. 12). Não confundir com o particípio *affectus*, \"afetado\"."
+  },
+  {
+    "lema": "affectionalis qualitas",
+    "formas": ["affectionalis qualitas", "affectionalem qualitatem", "affectionales qualitates", "qualitas affectionalis", "qualitatem affectionalem", "affectionalibus qualitatibus"],
+    "pt": ["qualidade afetiva", "qualidades afetivas"],
+    "nota": "\"Qualidade afetiva\": termo que Agostinho toma de Juliano (*Contra Iulianum* 6,18) para as qualidades estáveis da terceira espécie de qualidade, distintas das *affectiones* passageiras; Jansênio o aplica à concupiscência (livro I do *De statu naturae lapsae*, caps. 17 a 20). \"Afetiva\" sem o sentido moderno de sentimental; *affectio*, \"afecção\"."
+  },
+  {
+    "lema": "effrenitas",
+    "formas": ["effrenitas", "effrenitatem", "effrenitate", "effrenitatis"],
+    "pt": ["desenfreio"],
+    "nota": "\"Desenfreio\": a falta de freio do apetite sensitivo, sem a graça e a vontade que o regiam (livro I do *De statu naturae lapsae*, caps. 17 e 18); *effrenis*, \"desenfreado\"."
+  },
+  {
+    "lema": "inquinatio",
+    "formas": ["inquinatio", "inquinationis", "inquinationem", "inquinatione"],
+    "pt": ["contaminação", "contaminações"],
+    "nota": "\"Contaminação\" (da alma pela carne do pecado, na transmissão do pecado original); o verbo *inquinare*, \"contaminar\". Distinto de *pollutio*, \"poluição\", e de *macula*, \"mancha\". Livro I do *De statu naturae lapsae*, caps. 15 e 23."
+  },
+  {
+    "lema": "concursus generalis",
+    "formas": ["concursus generalis", "concursu generali", "concursum generalem", "generalem concursum", "generali concursu", "concursum illum generalem"],
+    "pt": ["concurso geral"],
+    "nota": "\"Concurso geral\": a cooperação comum de Deus com todas as naturezas e operações das criaturas, distinta da graça (livro V do De haeresi Pelagiana, caps. 19 e 20). Cf. concursus Dei."
+  },
+  {
+    "lema": "Sedes Apostolica",
+    "formas": ["Sedes Apostolica", "Apostolicae Sedis", "Sedem Apostolicam", "Apostolica Sede", "Apostolica Sedes"],
+    "pt": ["Sé Apostólica"],
+    "nota": "\"Sé Apostólica\", com maiúsculas, como nos capítulos anteriores; *Pontificia Sedes*, \"Sé pontifícia\"; *Romana Ecclesia*, \"Igreja romana\"."
+  },
+  {
+    "lema": "volitio",
+    "formas": ["volitio", "volitiones", "volitionis", "volitionem", "volitione"],
+    "pt": ["volição", "volições"],
+    "nota": "\"Volição\": o ato da vontade, distinto de voluntas, a potência (\"vontade\"); às vezes Jansênio diz voluntas seu volitio."
+  },
+  {
+    "lema": "dominium",
+    "formas": ["dominium", "dominio", "dominii"],
+    "pt": ["domínio"],
+    "nota": "\"Domínio\": o senhorio de Deus como criador sobre a criatura (o *absolutum Dei dominium* dos escolásticos, livro III do *De statu purae naturae*, cap. 21). Mesma tradução de *dominatus*, que no glossário é o domínio da concupiscência; *Dominus*, \"Senhor\"."
+  },
+  {
+    "lema": "gratia habitualis",
+    "formas": ["gratia habitualis", "gratiae habitualis", "gratiam habitualem", "habitualis gratiae", "habitualem gratiam", "habituali gratia"],
+    "pt": ["graça habitual"],
+    "nota": "\"Graça habitual\": a graça infundida que permanece na alma como hábito (justiça infusa, santificante), oposta à *gratia actualis*, \"graça atual\" (livro V da *Heresia pelagiana*, caps. 19 e 22)."
+  },
+  {
+    "lema": "inhabitatio",
+    "formas": ["inhabitatio", "inhabitationem", "inhabitatione", "inhabitationis"],
+    "pt": ["inabitação"],
+    "nota": "\"Inabitação\": a presença peculiar de Deus que habita na alma do justo, como num templo (2Cor 6,16), distinta da presença geral pela imensidade."
+  },
+  {
+    "lema": "justificatio",
+    "formas": ["justificatio", "justificationem", "justificationis", "justificatione", "iustificatio", "iustificationem", "iustificationis", "iustificatione"],
+    "pt": ["justificação"],
+    "nota": "Sempre \"justificação\" (o ato de tornar justo, que Jansênio entende como dom inerente, contra a imputação extrínseca). *Justitia* fica \"justiça\"."
+  },
+  {
+    "lema": "possibilitas naturalis",
+    "formas": ["naturalis possibilitas", "possibilitas naturalis", "naturalem possibilitatem", "naturali possibilitate"],
+    "pt": ["possibilidade natural"],
+    "nota": "\"Possibilidade natural\": a capacidade que, segundo os massilienses, restou ao livre-arbítrio depois do pecado de Adão para iniciar a salvação (crer, orar, desejar); em Cassiano, *possibilitas boni*, \"possibilidade do bem\". Usada assim desde o cap. 11 do livro VIII da Heresia pelagiana."
+  },
+  {
+    "lema": "velleitas",
+    "formas": ["velleitas", "velleitate", "velleitatem"],
+    "pt": ["veleidade"],
+    "nota": "\"Veleidade\": o querer imperfeito e ineficaz, que não chega ao ato, oposto à *voluntas plena* ou *efficax* (livro VIII da Heresia pelagiana, cap. 13)."
+  },
+  {
+    "lema": "semina virtutum",
+    "formas": ["semina virtutum", "virtutum semina", "virtutum semina"],
+    "pt": ["sementes das virtudes"],
+    "nota": "\"Sementes das virtudes\": expressão de Cassiano (*Collationes* 13, 12) para os princípios naturais do bem que permaneceriam na alma depois do pecado; Jansênio as identifica com a possibilidade natural dos massilienses (livro VIII da Heresia pelagiana, cap. 13)."
+  },
+  {
+    "lema": "obduratio",
+    "formas": ["obduratio", "obdurationis", "obdurationem", "obduratione"],
+    "pt": ["endurecimento"],
+    "nota": "\"Endurecimento\": a recusa da misericórdia com que Deus deixa o pecador no mal (*obdurare*, \"endurecer\"; *obdurati*, \"endurecidos\"), segundo Agostinho, *Ad Simplicianum* 1,2,15: *obduratio Dei sit nolle misereri*. Par de *excaecatio*, \"obcecação\"."
+  },
+  {
+    "lema": "desertio",
+    "formas": ["desertio", "desertionis", "desertionem", "desertione"],
+    "pt": ["abandono"],
+    "nota": "\"Abandono\": o ato de Deus que deixa o pecador sem o auxílio da graça (*deserere*, \"abandonar\"; *deserti*, \"abandonados\"); um dos suplícios ao lado da obcecação e do endurecimento."
+  },
+  {
+    "lema": "subministratio",
+    "formas": ["subministratio", "subministrationem", "subministratione", "subministrationis"],
+    "pt": ["suprimento"],
+    "nota": "\"Suprimento\" (do Espírito Santo, da graça, da força): o socorro dado de fora à vontade, termo da carta do Concílio de Milevi (Agostinho, ep. 176, antiga 95) e do *De gratia Christi*; ecoa *subministratio Spiritus* (Fl 1,19). Livro V da *Heresia pelagiana*, cap. 27. O verbo *subministrare* vai por \"suprir\"; *administratio*, quando usado no mesmo sentido, também \"suprimento\", com nota."
+  },
+  {
+    "lema": "possibilitas",
+    "formas": ["possibilitas", "possibilitatem", "possibilitate", "possibilitatis"],
+    "pt": ["possibilidade"],
+    "nota": "Termo de Pelágio e Juliano para a capacidade natural, dada na criação, de fazer o bem ou o mal (posse), distinta do querer e do agir; sempre \"possibilidade\"."
+  },
+  {
+    "lema": "meritum de congruo",
+    "formas": ["meritum de congruo", "meritum de congruo an de condigno", "de congruo"],
+    "pt": ["mérito de côngruo"],
+    "nota": "Termo escolástico: mérito por conveniência (congruência), sem proporção de justiça, oposto ao meritum de condigno, \"mérito de condigno\". Mantém-se a fórmula técnica, já usada em t2-np1-20."
+  },
+  {
+    "lema": "concubitus",
+    "formas": ["concubitus", "concubitum", "concubitu", "concubituum", "concubitibus"],
+    "pt": ["união carnal", "uniões carnais"],
+    "nota": "\"União carnal\": o ato conjugal ou sexual (livro II do *De statu naturae lapsae*, cap. 10). O verbo *concumbere*, \"unir-se\"; *misceri*, \"unir-se\", \"ter relação\"; *commixtio*, \"união\"."
+  },
+  {
+    "lema": "venia",
+    "formas": ["venia", "veniam", "veniae"],
+    "pt": ["perdão"],
+    "nota": "\"Perdão\": o perdão de uma culpa; *secundum veniam* (1Cor 7,6, na leitura de Agostinho), \"por perdão\", que supõe culpa (livro II do *De statu naturae lapsae*, cap. 10). Daí *venialis*, \"venial\", isto é, digno de perdão. *Indulgentia* (Vulgata), \"indulgência\"; *ignoscere*, \"perdoar\"."
+  },
+  {
+    "lema": "gratia discretiva",
+    "formas": ["gratia discretiva", "gratiam discretivam", "gratiae discretivae", "discretivam gratiam"],
+    "pt": ["graça que discerne"],
+    "nota": "\"Graça que discerne\": a graça que distingue quem crê de quem não crê (1Cor 4,7, *quis enim te discernit?*), que Agostinho exige dos massilienses (livro VIII, cap. 10). Não confundir com *discretio* no sentido de discernimento moral."
+  },
+  {
+    "lema": "impotentia",
+    "formas": ["impotentia", "impotentiam", "impotentiae"],
+    "pt": ["impotência"],
+    "nota": "Incapacidade de cumprir o preceito; Jansênio distingue a que vem da falta de algo exterior à vontade (escusa) da que vem da falta da própria vontade (não escusa), t3-gc3-15. Sempre \"impotência\", não \"incapacidade\"."
+  },
+  {
+    "lema": "infirmitas peccandi",
+    "formas": ["infirmitas peccandi", "peccandi infirmitas", "peccandi infirmitatem", "infirmitatem peccandi", "peccandi infirmitate", "infirmitate peccandi"],
+    "pt": ["fraqueza de pecar"],
+    "nota": "\"Fraqueza de pecar\": a fraqueza que deixa o homem decaído à mercê do pecado, grau abaixo da *necessitas peccandi*, \"necessidade de pecar\", com a qual Jansênio a emparelha (*peccandi infirmitatem imo necessitatem*); os pelagianos a negam (livro IV da *Heresia pelagiana*, caps. 3 e 4). *Infirmitas* sozinha, \"fraqueza\"."
+  },
+  {
+    "lema": "infirmitas",
+    "formas": ["infirmitas", "infirmitatis", "infirmitatem", "infirmitate"],
+    "pt": ["fraqueza", "fraquezas"],
+    "nota": "\"Fraqueza\": em Jansênio (livro IV da *Heresia pelagiana*, cap. 2), a facilidade e a propensão para pecar (*peccandi facilitas atque pronitas*) que os pelagianos negam; *peccandi infirmitas*, \"fraqueza para pecar\". Distinta de *imbecillitas*, \"debilidade\". No plural concreto (*infirmitatum genera*), \"enfermidades\", com nota."
+  },
+  {
+    "lema": "pronitas",
+    "formas": ["pronitas", "pronitatem", "pronitate", "pronitatis"],
+    "pt": ["propensão", "propensões"],
+    "nota": "\"Propensão\" (*peccandi pronitas*, \"propensão para pecar\"), forma já usada nos capítulos anteriores; associada a *facilitas* e definida como *infirmitas* (livro IV da *Heresia pelagiana*, cap. 2)."
+  },
+  {
+    "lema": "Semi-Christianismus",
+    "formas": ["Semi-Christianismus"],
+    "pt": ["semicristianismo"],
+    "nota": "Nome que Jansênio dá ao quarto estado do pelagianismo, depois da condenação de 418 (livro VI da Heresia pelagiana, cap. 1): graça só para levar à perfeição o começo que seria do homem. Paralelo a etnicismo e semietnicismo do livro V."
+  },
+  {
+    "lema": "corruptela",
+    "formas": ["corruptela", "corruptelam", "corruptelae"],
+    "pt": ["deturpação"],
+    "nota": "\"Deturpação\": nos títulos do livro VI da Heresia pelagiana (cap. 3 e seguintes), cada uma das maneiras pelas quais os semipelagianos falseiam a graça verdadeira que já confessam (*prima gratiae corruptela*, a graça só para a facilidade; *secunda*, o mérito humano). Não \"corruptela\", que em português designa a forma viciada de uma palavra."
+  },
+  {
+    "lema": "meritum",
+    "formas": ["meritum", "merita", "meritis", "meriti"],
+    "pt": ["mérito", "méritos"],
+    "nota": "Sempre \"mérito\" (*secundum merita* = \"segundo os méritos\"). O advérbio *merito* (\"com razão\") não é este termo."
+  },
+  {
+    "lema": "praescientia",
+    "formas": ["praescientia", "praescientiam", "praescientiae"],
+    "pt": ["presciência"],
+    "nota": "\"Presciência\" (o conhecimento antecipado de Deus); *praescire*, \"saber de antemão\" ou \"prever\"; *praevisio*, \"previsão\". A predestinação *secundum praescientiam* é a dos massilienses (livro VIII, cap. 21)."
+  },
+  {
+    "lema": "coactio",
+    "formas": ["coactio", "coactionis", "coactionem", "coactione"],
+    "pt": ["coação"],
+    "nota": "Sempre \"coação\": a necessidade que força a vontade contra o seu querer (*vis*, *violentia*, *compulsio*); *necessitas coactionis*, \"necessidade de coação\", a única que, para Jansênio, os Padres e os escolásticos antigos excluem da liberdade."
+  },
+  {
+    "lema": "determinatio ad unum",
+    "formas": ["determinatio ad unum", "determinationem ad unum", "determinatione ad unum"],
+    "pt": ["determinação a uma só coisa"],
+    "nota": "A vontade fixada num só objeto ou num só lado, sem poder o oposto; os escolásticos recentes a julgam incompatível com a liberdade, Jansênio não (cf. cap. 13 deste livro)."
+  },
+  {
+    "lema": "Semi-Pelagiani",
+    "formas": ["Semi-Pelagiani", "Semi-Pelagianorum", "Semi-Pelagianos", "Semi Pelagianos", "Semi-Pelagianis"],
+    "pt": ["semipelagianos"],
+    "nota": "\"Semipelagianos\", com minúscula e sem hífen: os massilienses (Cassiano, Fausto de Riez) que, segundo Jansênio, punham na natureza decaída restos da integridade primitiva (as sementes das virtudes) e só pediam a graça para levá-los à perfeição (livro IV da Heresia pelagiana, cap. 7). Cf. *Massilienses*."
+  },
+  {
+    "lema": "necessitas inevitabilitatis",
+    "formas": ["necessitas inevitabilitatis", "necessitatem inevitabilitatis", "necessitate inevitabilitatis"],
+    "pt": ["necessidade de inevitabilidade"],
+    "nota": "\"Necessidade de inevitabilidade\" (Alexandre de Hales e escolásticos depois dele): não poder evitar, que convive com a vontade e o livre-arbítrio, por oposição à *necessitas coactionis*, \"necessidade de coação\" (livro VI do *De gratia Christi*, cap. 21)."
+  },
+  {
+    "lema": "vocatio",
+    "formas": ["vocatio", "vocationis", "vocationi", "vocationem", "vocatione"],
+    "pt": ["vocação"],
+    "nota": "\"Vocação\": o chamado de Deus à fé e à salvação (Rm 8,30: *quos praedestinavit, hos et vocavit*); *vocatio secundum propositum*, \"vocação segundo o propósito\" (Rm 8,28). O verbo *vocare* fica \"chamar\". Heresia pelagiana, livro VI, cap. 8."
+  },
+  {
+    "lema": "propositum",
+    "formas": ["propositum", "propositi", "proposito"],
+    "pt": ["propósito"],
+    "nota": "\"Propósito\": o desígnio de Deus de salvar (Rm 8,28, *secundum propositum vocati*; 2Tm 1,9; Ef 1,11), que os pelagianos reduzem ao propósito de salvar quem crê, ou entendem como propósito do homem. Mantém-se \"propósito\" nos dois sentidos, porque o argumento depende da palavra. Heresia pelagiana, livro VI, cap. 8."
+  },
+  {
+    "lema": "gratia congrua",
+    "formas": ["gratia congrua", "gratiae congruae", "gratiam congruam", "gratia congrua"],
+    "pt": ["graça côngrua"],
+    "nota": "\"Graça côngrua\": a graça dos congruístas (Suárez, Belarmino), dada nas circunstâncias em que Deus prevê que a vontade consentirá; termo da polêmica de Jansênio com os modernos (prefácio do livro I do De gratia Christi Salvatoris). Já usado nos livros III e VI."
+  },
+  {
+    "lema": "virtus cardinalis",
+    "formas": ["virtutes cardinales", "virtutum cardinalium", "virtute cardinali", "virtus cardinalis"],
+    "pt": ["virtude cardeal", "virtudes cardeais"],
+    "nota": "Prudência, justiça, temperança e fortaleza. \"Cardeal\", forma corrente em português para as quatro virtudes; Jansênio também diz *virtus capitalis*, \"virtude capital\", no mesmo sentido."
+  },
+  {
+    "lema": "suavitas",
+    "formas": ["suavitas", "suavitatis", "suavitatem", "suavitate", "suavitati"],
+    "pt": ["suavidade"],
+    "nota": "\"Suavidade\": no livro IV do *De gratia Christi Salvatoris*, nome que Jansênio, com Agostinho, dá à graça medicinal enquanto deleite celeste (*suavitas seu delectatio*); vem do Sl 84,13 (*Dominus dabit suavitatem*). O adjetivo *suavis*, \"suave\". Distinto de *dulcedo*, \"doçura\"."
+  },
+  {
+    "lema": "condelectatio",
+    "formas": ["condelectatio", "condelectationem", "condelectatione", "condelector", "condelectari", "condelecteris", "condelectamur"],
+    "pt": ["comprazimento", "comprazo", "comprazer", "comprazas", "comprazemos"],
+    "nota": "De Rm 7,22 (*condelector legi Dei secundum interiorem hominem*): \"comprazo-me na lei de Deus segundo o homem interior\"; o substantivo, \"comprazimento\". Mantém-se distinto de *delectatio*, \"deleite\", porque Agostinho e Jansênio usam o par de propósito; o prefixo *con-* (deleitar-se junto com a lei) se perde, o que se diz em nota quando o argumento depende dele."
+  },
+  {
+    "lema": "gratia intellectus",
+    "formas": ["gratia intellectus", "gratiam intellectus", "gratiae intellectus"],
+    "pt": ["graça do intelecto"],
+    "nota": "\"Graça do intelecto\": a que ilumina o intelecto (lei, doutrina, revelação), oposta à *gratia voluntatis* ou *affectus* (Da graça de Cristo, livro I, cap. 6)."
+  },
+  {
+    "lema": "gratia voluntatis",
+    "formas": ["gratia affectus", "gratiam affectus"],
+    "pt": ["graça da vontade", "graça do afeto"],
+    "nota": "\"Graça da vontade\"; *gratia affectus seu voluntatis*, \"graça do afeto ou da vontade\" (Da graça de Cristo, livro I, cap. 6): a que move a vontade, oposta à graça do intelecto."
+  },
+  {
+    "lema": "gratia naturae",
+    "formas": ["gratia naturae", "gratiam naturae"],
+    "pt": ["graça da natureza"],
+    "nota": "\"Graça da natureza\": a \"graça\" que os pelagianos identificavam com os dons naturais (De haeresi Pelagiana V, cap. 2; Da graça de Cristo, livro I, cap. 6)."
+  },
+  {
+    "lema": "voluntas antecedens",
+    "formas": ["voluntas antecedens", "antecedens voluntas", "antecedentem voluntatem", "voluntatem antecedentem", "antecedente voluntate"],
+    "pt": ["vontade antecedente"],
+    "nota": "\"Vontade antecedente\" (também *primaria*, \"primária\", em Damasceno): a vontade com que Deus, por bondade, quer a salvação de todos, considerada antes das circunstâncias (o pecado); oposta à *voluntas consequens*. Jansênio a reduz, depois do pecado, a mera veleidade (livro III da Graça de Cristo, cap. 20)."
+  },
+  {
+    "lema": "voluntas consequens",
+    "formas": ["voluntas consequens", "voluntatem consequentem", "consequente voluntate", "voluntate consequente"],
+    "pt": ["vontade consequente"],
+    "nota": "\"Vontade consequente\" (também *secundaria*): a vontade de justiça com que Deus, consideradas as circunstâncias (o pecado), quer o castigo; oposta à *voluntas antecedens* (livro III da Graça de Cristo, cap. 20)."
+  },
+  {
+    "lema": "voluntas signi",
+    "formas": ["voluntas signi", "voluntate signi"],
+    "pt": ["vontade de sinal"],
+    "nota": "\"Vontade de sinal\": na escolástica, a vontade que Deus manifesta por sinais (preceito, proibição, conselho, permissão, operação), distinta da vontade de beneplácito (*voluntas beneplaciti*), que é o próprio querer divino."
+  },
+  {
+    "lema": "reprobatio",
+    "formas": ["reprobatio", "reprobationis", "reprobationem", "reprobatione", "reprobus", "reprobi", "reproborum", "reprobos"],
+    "pt": ["reprovação", "réprobo", "réprobos"],
+    "nota": "\"Reprovação\": o decreto com que Deus não elege e deixa na massa condenada; *reprobus*, \"réprobo\". Os pelagianos a entendem, como a predestinação, por presciência das obras (Heresia pelagiana, livro VI, cap. 10). O verbo *reprobare*, \"reprovar\"."
+  },
+  {
+    "lema": "vasa irae",
+    "formas": ["vasa irae", "vasis irae", "vasorum irae"],
+    "pt": ["vasos de ira"],
+    "nota": "\"Vasos de ira\" (Rm 9,22), par de *vasa misericordiae*, \"vasos de misericórdia\" (Rm 9,23); *vas in honorem / in contumeliam*, \"vaso para honra / para desonra\" (Rm 9,21; 2Tm 2,20-21). Heresia pelagiana, livro VI, cap. 10."
+  },
+  {
+    "lema": "facere quod in se est",
+    "formas": ["facienti quod in se est", "faciente quod in se est", "faciendo quod in se est", "facientium quod in se est", "facientibus quod in se est"],
+    "pt": ["o que está em si"],
+    "nota": "\"Fazer o que está em si\": a fórmula escolástica do axioma *facienti quod in se est Deus non denegat gratiam* (\"a quem faz o que está em si, Deus não nega a graça\"). Graça de Cristo, livro I, cap. 5."
+  },
+  {
+    "lema": "impeccantia",
+    "formas": ["impeccantia", "impeccantiam", "impeccantiae"],
+    "pt": ["impecabilidade"],
+    "nota": "Termo de Jerônimo (carta 133, a Ctesifonte; *Dialogus adversus Pelagianos*) para a tese pelagiana de que o homem pode viver sem pecado; equivale ao grego ἀναμαρτησία. \"Impecabilidade\", como em t1-hp1-01 e t1-hp5-04; não é a impecabilidade dos bem-aventurados (não poder pecar), mas a vida sem pecado sustentada pelas forças da natureza."
+  },
+  {
+    "lema": "impassibilitas",
+    "formas": ["impassibilitas", "impassibilitatem", "impassibilitatis", "impassibilitate"],
+    "pt": ["impassibilidade"],
+    "nota": "A ἀπάθεια dos estoicos e de Evágrio, ausência de paixões ou perturbações da alma, que Jerônimo aproxima da impecabilidade pelagiana (carta 133, a Ctesifonte). \"Impassibilidade\"; a palavra grega, quando Jansênio a usa, fica em grego com a mesma tradução."
+  },
+  {
+    "lema": "delectatio victrix",
+    "formas": ["delectatio victrix", "delectationem victricem", "victricem delectationem", "victrix delectatio", "victricis delectationis"],
+    "pt": ["deleite vitorioso"],
+    "nota": "\"Deleite vitorioso\": nome que Jansênio, com Agostinho (*De peccatorum meritis* II, *victricem delectationem*), dá à graça medicinal de Cristo, o deleite celeste maior que o terreno e que por isso o vence (livro IV do *De gratia Christi Salvatoris*, cap. 6). *Victrix* sozinho, \"vitorioso(a)\"; o particípio *vincens*, \"que vence\"."
+  },
+  {
+    "lema": "transgressio",
+    "formas": ["transgressio", "transgressionis", "transgressionem", "transgressione", "transgressiones"],
+    "pt": ["transgressão", "transgressões"],
+    "nota": "\"Transgressão\": a violação de um preceito conhecido; em Agostinho e Jansênio, quase sinônimo de *praevaricatio* (\"prevaricação\"), da qual se distingue só pela palavra (Gl 3,19, *lex propter transgressiones posita est*). O particípio *transgressa lex*, \"lei transgredida\". Livro I do *De gratia Christi Salvatoris*, cap. 9."
+  },
+  {
+    "lema": "suasio",
+    "formas": ["suasio", "suasionis", "suasiones", "suasionibus", "suasionem"],
+    "pt": ["persuasão", "persuasões"],
+    "nota": "\"Persuasão\": termo com que os pelagianos (e, segundo Jansênio, Orígenes antes deles) descrevem a graça como ação exterior que aconselha e estimula o arbítrio, sem mover a vontade por dentro; vem junto de *provocatio* (\"provocação\") e *hortatio* (\"exortação\"). *Persuasio*, a convicção de alguém, fica \"convicção\" quando houver risco de confusão."
+  },
+  {
+    "lema": "gratia efficax",
+    "formas": ["gratia efficax", "gratiae efficacis", "gratiam efficacem", "gratia efficaci", "efficax"],
+    "pt": ["graça eficaz", "eficaz"],
+    "nota": "\"Graça eficaz\": na escolástica pós-tridentina, a graça que obtém de fato o seu efeito, oposta à graça suficiente (*gratia sufficiens*). Para Jansênio, depois da queda toda graça de Cristo ou é eficaz ou é tão ineficaz que dela não pode seguir a obra (livro IV do *De gratia Christi Salvatoris*, cap. 10). *Inefficax*, \"ineficaz\"."
+  },
+  {
+    "lema": "paedagogus",
+    "formas": ["paedagogus", "paedagogum", "paedagogo", "paedagogi", "Paedagogi"],
+    "pt": ["pedagogo"],
+    "nota": "\"Pedagogo\": o escravo que guardava a criança e a conduzia à escola, não o mestre; a lei como pedagogo para Cristo (Gl 3,24), em Agostinho e Jansênio, que a guarda pelo temor e conduz à graça pelo terror do suplício (livro I do De gratia Christi Salvatoris, cap. 12). Adjetivo paedagogicus, \"pedagógico\"."
+  },
+  {
+    "lema": "impeccabilitas",
+    "formas": ["impeccabilitas", "impeccabilitatis", "impeccabilitatem"],
+    "pt": ["impecabilidade"],
+    "nota": "\"Impecabilidade\": o não poder pecar dos anjos e dos bem-aventurados no céu, que Jansênio faz nascer da caridade e do deleite celeste, não da visão nua de Deus (livro IV do *De gratia Christi Salvatoris*, cap. 8). Mesma palavra portuguesa que *impeccantia*, que é outra coisa (a vida sem pecado da tese pelagiana): quando os dois termos se cruzarem, nota. O advérbio *impeccabiliter*, \"impecavelmente\" (no sentido de \"sem poder pecar\"), com nota."
+  },
+  {
+    "lema": "perseverantia",
+    "formas": ["perseverantia", "perseverantiae", "perseverantiam"],
+    "pt": ["perseverança"],
+    "nota": "\"Perseverança\": o dom de permanecer no bem até o fim (Agostinho, *De dono perseverantiae*; *De correptione et gratia*). O advérbio *perseveranter*, \"com perseverança\"; *perseverare*, \"perseverar\"."
+  },
+  {
+    "lema": "praedeterminatio physica",
+    "formas": ["praedeterminatio physica", "praedeterminationem physicam", "praedeterminationis physicae", "praedeterminatione physica"],
+    "pt": ["predeterminação física"],
+    "nota": "\"Predeterminação física\": a moção de Deus que, segundo os tomistas (Báñez), determina de antemão e por si mesma a vontade ao consentimento; oposta à graça côngrua dos molinistas e congruístas (livro VIII da Graça de Cristo, cap. 1 e seguintes). *Praedeterminare*, \"predeterminar\"."
+  },
+  {
+    "lema": "scientia conditionata",
+    "formas": ["scientia conditionata", "scientiam conditionatam", "scientia conditionali"],
+    "pt": ["ciência condicionada"],
+    "nota": "\"Ciência condicionada\": o conhecimento com que Deus, segundo Molina, Suárez e Lessio, sabe o que a vontade livre faria se lhe fosse dada tal graça em tais circunstâncias (a \"ciência média\" dos molinistas); forma já usada nos capítulos anteriores."
+  },
+  {
+    "lema": "interpolator",
+    "formas": ["interpolator", "interpolatores", "interpolatorum", "interpolatrix"],
+    "pt": ["falsificador", "falsificadores", "falsificadora"],
+    "nota": "\"Falsificador\" (da graça, da verdade): quem retoca e altera uma doutrina com acréscimos próprios (t1-hp6-18, título e s24, s27). O verbo *interpolare* fica \"retocar\" ou \"falsificar\" conforme o contexto (t1-hp3-24: \"retocaram\"); *integratrix*, oposto no jogo de palavras, \"restauradora\"."
+  },
+  {
+    "lema": "oeconomia",
+    "formas": ["oeconomia", "oeconomiae", "oeconomiam"],
+    "pt": ["economia"],
+    "nota": "\"Economia\": no sentido teológico, a disposição ordenada com que Deus governa e educa o seu povo ao longo dos tempos (lei e graça, Antigo e Novo Testamento); não o sentido moderno. Livro I do *De gratia Christi Salvatoris*, caps. 14 e 15."
+  },
+  {
+    "lema": "gratia praeveniens",
+    "formas": ["gratia praeveniens", "gratiam praevenientem", "praevenientem gratiam", "praeveniente gratia", "gratiae praevenientis"],
+    "pt": ["graça preveniente"],
+    "nota": "\"Graça preveniente\": a que antecede todo mérito e todo primeiro movimento bom da vontade, e faz querer quem não queria (*nolentem praevenit ut velit*, Agostinho, *Enchiridion* 32). Oposta à *gratia consequens* (\"graça consequente\"). Livro IV da *Graça de Cristo*, caps. 12 e 13."
+  },
+  {
+    "lema": "gratia consequens",
+    "formas": ["gratia consequens", "gratiam consequentem", "consequente gratia", "gratia consequente", "gratia subsequens"],
+    "pt": ["graça consequente", "graça subsequente"],
+    "nota": "\"Graça consequente\": a que segue a vontade já boa, começada pela graça preveniente, e a ajuda e fortalece até a perfeição (*volentem subsequitur ne frustra velit*, Agostinho, *Enchiridion* 32). *Subsequens*, sinônimo, \"subsequente\". Livro IV da *Graça de Cristo*, cap. 13."
+  },
+  {
+    "lema": "status ante legem, sub lege, sub gratia, in pace",
+    "formas": ["status ante legem", "statu ante legem", "quatuor status", "quatuor statibus", "quatuor distinctos status", "quatuor similes status"],
+    "pt": ["estados", "estado"],
+    "nota": "Os quatro estados de Agostinho (*Enchiridion* 118; *De diversis quaestionibus LXXXIII*, q. 66): \"antes da lei\", \"sob a lei\", \"sob a graça\", \"na paz\" (*ante legem, sub lege, sub gratia, in pace*), percorridos por cada homem e por todo o povo de Deus. *Status*, \"estado\", como em *status naturae lapsae*. Livro I do *De gratia Christi Salvatoris*, cap. 14."
+  },
+  {
+    "lema": "superbia",
+    "formas": ["superbia", "superbiae", "superbiam"],
+    "pt": ["soberba"],
+    "nota": "\"Soberba\": o vício capital de que, para Jansênio, nasce a heresia pelagiana (livro VI da *Heresia pelagiana*, caps. 20-22); distinta de *elatio*, \"altivez\", e de *fastus*, \"fausto\" ou \"arrogância\"."
+  },
+  {
+    "lema": "exhortatio",
+    "formas": ["exhortatio", "exhortationi", "exhortationem", "exhortatione", "exhortationes", "exhortationibus", "exhortationis", "exhortationum", "hortatio", "hortationem", "hortatione", "hortationibus", "hortationis", "hortatu"],
+    "pt": ["exortação", "exortações"],
+    "nota": "\"Exortação\": com *suasio* (\"persuasão\") e *consilium* (\"conselho\"), uma das formas da graça exterior pelagiana, que só instrui o intelecto (livro I do *De gratia Christi*, cap. 16). *Hortatio* e *hortatus* vão também por \"exortação\"; o verbo *(ex)hortari*, \"exortar\"."
+  },
+  {
+    "lema": "praeveniens",
+    "formas": ["praeveniens", "praevenientis", "praeveniente", "praevenientem"],
+    "pt": ["preveniente", "previne", "prevenir"],
+    "nota": "\"Preveniente\" (*gratia praeveniens*, \"graça preveniente\"; *misericordia praeveniens*, \"misericórdia preveniente\"): a graça que vem antes de todo movimento bom da vontade e faz querer quem não queria, oposta à graça consequente ou subsequente. O verbo *praevenire* fica \"prevenir\", no sentido teológico de \"ir adiante\", \"antecipar-se a\" (não \"avisar\") (Da graça de Cristo, livro IV, caps. 12 a 14)."
+  },
+  {
+    "lema": "subsequens",
+    "formas": ["subsequens", "subsequentis", "subsequente", "subsequentem"],
+    "pt": ["subsequente"],
+    "nota": "\"Subsequente\" (*gratia subsequens*, \"graça subsequente\"): a graça que segue a vontade já boa para que possa o que quer, a guarde e a fortaleça; sinônimo de *gratia consequens*, \"graça consequente\". O verbo *subsequi* fica \"seguir\" (Da graça de Cristo, livro IV, caps. 13 e 14)."
+  },
+  {
+    "lema": "gratia operans",
+    "formas": ["gratia operans", "gratiam operantem", "gratia operante", "gratiae operantis"],
+    "pt": ["graça operante"],
+    "nota": "\"Graça operante\": em Agostinho, a que opera em nós sem nós, fazendo que queiramos; a escolástica a entende como o movimento indeliberado que Deus produz na vontade antes do consentimento livre. Oposta à *gratia cooperans* (\"graça cooperante\"). Livro IV da *Graça de Cristo*, caps. 12 e 15."
+  },
+  {
+    "lema": "gratia cooperans",
+    "formas": ["gratia cooperans", "gratiam cooperantem", "gratia cooperante", "gratiae cooperantis"],
+    "pt": ["graça cooperante"],
+    "nota": "\"Graça cooperante\": a que opera junto com a vontade já querente (*cooperatur volentibus*); oposta à *gratia operans* (\"graça operante\"). Livro IV da *Graça de Cristo*, caps. 12 e 15."
+  },
+  {
+    "lema": "gratia excitans",
+    "formas": ["gratia excitans", "gratiam excitantem", "gratia excitante", "gratiae excitantis"],
+    "pt": ["graça excitante"],
+    "nota": "\"Graça excitante\": a que desperta a vontade para querer ou agir; termo escolástico, par da *gratia adjuvans* (\"graça adjuvante\"). Livro IV da *Graça de Cristo*, caps. 12 e 16."
+  },
+  {
+    "lema": "gratia adjuvans",
+    "formas": ["gratia adjuvans", "gratia adiuvans", "gratiam adjuvantem", "gratiam adiuvantem", "gratia adjuvante", "gratia adiuvante"],
+    "pt": ["graça adjuvante"],
+    "nota": "\"Graça adjuvante\": a que ajuda a vontade já despertada a consentir e a operar; par da *gratia excitans* (\"graça excitante\"). Livro IV da *Graça de Cristo*, caps. 12 e 16."
+  },
+  {
+    "lema": "complacentia",
+    "formas": ["complacentia", "complacentiae", "complacentiam"],
+    "pt": ["complacência"],
+    "nota": "\"Complacência\": o agrado que a vontade toma no seu objeto, que no livro VII do *De gratia Christi Salvatoris* Jansênio junta ao deleite (*delectabilis objecti complacentia*) como causa do querer e da liberdade; o contrário é *displicentia*, \"desagrado\". Distinto de *condelectatio*, \"comprazimento\", e de *delectatio*, \"deleite\"."
+  },
+  {
+    "lema": "restrictio mentalis",
+    "formas": ["restrictionum mentalium", "mentalium restrictionum", "restrictio mentalis", "restrictionem mentalem", "restrictiones mentales"],
+    "pt": ["restrição mental", "restrições mentais"],
+    "nota": "\"Restrição mental\": termo da casuística do século XVII (a reserva calada que muda o sentido de uma frase verdadeira na aparência), que Jansênio aplica polemicamente às respostas de Pelágio no Sínodo de Dióspolis (t1-hp6-24, título e s16), com alusão aos casuístas do seu tempo. O verbo *restringere*, nesse contexto, \"restringir\"; *restrictionum versutiae*, \"astúcias das restrições\"."
+  },
+  {
+    "lema": "potentia voluntatis",
+    "formas": ["potentia voluntatis", "potentiae voluntatis", "potentiam voluntatis"],
+    "pt": ["potência da vontade"],
+    "nota": "\"Potência da vontade\": a faculdade de querer considerada antes do ato, que a graça excita e com a qual concorre no consentimento, na linguagem escolástica que Jansênio discute (livro IV da Graça de Cristo, cap. 17)."
+  },
+  {
+    "lema": "motus indeliberatus",
+    "formas": ["indeliberatos motus", "indeliberati motus", "motus indeliberati"],
+    "pt": ["movimentos indeliberados", "movimento indeliberado"],
+    "nota": "\"Movimento indeliberado\": na escolástica, o movimento que Deus produz na vontade antes do consentimento livre e que ela entende como graça operante ou excitante (livro IV da Graça de Cristo, cap. 17). Cf. gratia operans."
+  },
+  {
+    "lema": "cogitatio congrua",
+    "formas": ["cogitatio congrua", "cogitationem congruam", "cogitationes congruas", "congrua cogitatione", "congruae cogitationis"],
+    "pt": ["pensamento côngruo", "pensamentos côngruos"],
+    "nota": "\"Pensamento côngruo\": no congruísmo de Vázquez e Suárez, o pensamento ou moção indeliberada (até de ordem natural) que Deus, prevendo que a vontade consentirá nele, dá como graça eficaz; Jansênio o combate no livro I do De gratia Christi Salvatoris, cap. 17, e no livro III. Cf. *gratia congrua*. *Congruitas*: \"congruidade\"."
+  },
+  {
+    "lema": "gratia concomitans",
+    "formas": ["gratia concomitans", "gratias concomitantes", "gratiam concomitantem", "gratiae concomitantes"],
+    "pt": ["graça concomitante", "graças concomitantes"],
+    "nota": "\"Graça concomitante\": nome que alguns modernos davam ao concurso simultâneo de Deus com o ato da criatura, que o acompanha sem precedê-lo; Jansênio nega que seja a graça de que Agostinho trata (livro I do De gratia Christi Salvatoris; livro II, cap. 2). Cf. concursus generalis."
+  },
+  {
+    "lema": "initium fidei",
+    "formas": ["initium fidei", "initio fidei", "fidei initium", "fidei initio"],
+    "pt": ["início da fé"],
+    "nota": "\"Início da fé\": o primeiro movimento de crer (a vontade de crer), que os massilienses atribuíam ao livre-arbítrio e Agostinho à graça; ponto central do semipelagianismo (Heresia pelagiana, livro VII, cap. 1). Forma já usada nos capítulos anteriores; evitar \"começo da fé\"."
+  },
+  {
+    "lema": "gratia sanitatis",
+    "formas": ["gratia sanitatis", "gratiae sanitatis", "gratiam sanitatis", "adjutorium sanitatis", "adjutorii sanitatis", "adjutorio sanitatis"],
+    "pt": ["graça da saúde", "auxílio da saúde"],
+    "nota": "\"Graça da saúde\", \"auxílio da saúde\": o auxílio dado à vontade sã de Adão inocente e dos anjos, que ela usava ou não por seu aceno, oposto à *gratia medicinalis* (\"graça medicinal\") dada à vontade doente depois da queda (livro II do *De gratia Christi Salvatoris*, cap. 3 e seguintes). *Voluntas sana / aegrota*: \"vontade sã / doente\"."
+  },
+  {
+    "lema": "nutus",
+    "formas": ["nutus", "nutu", "nutum", "nutui"],
+    "pt": ["aceno"],
+    "nota": "\"Aceno\": o movimento soberano com que a vontade se inclina para um lado ou outro e dispõe dos auxílios (livro II do *De gratia Christi Salvatoris*, cap. 3: *nutus imperialis*, \"aceno imperial\"; *imperativus bene volendi nutus*, \"aceno imperativo do querer o bem\"). Ao lado dele, *flexus*, \"inflexão\"."
+  },
+  {
+    "lema": "adjutorium sanitatis",
+    "formas": ["sanitatis adjutorium", "sanitatis adjutoriis", "sanitatis adjutoria", "adjutorium sanitatis", "adjutorii sanitatis", "adjutorio sanitatis"],
+    "pt": ["auxílio da saúde", "auxílios da saúde"],
+    "nota": "\"Auxílio da saúde\": o auxílio que supõe a vontade sã e íntegra e só a ajuda a operar (o da natureza inocente), por oposição ao auxílio medicinal, que cura a vontade enferma. Da graça de Cristo, livro II, cap. 1 (*gratia sani hominis et aegroti*) e caps. 3 a 5 (*gratia sanitatis et medicinalis*)."
+  },
+  {
+    "lema": "sanitas",
+    "formas": ["sanitas", "sanitatis", "sanitatem", "sanitate"],
+    "pt": ["saúde"],
+    "nota": "\"Saúde\": em Jansênio (livro VII do *De gratia Christi Salvatoris*, cap. 8), a saúde da vontade ou do arbítrio, que é a caridade e que ele identifica com a verdadeira liberdade (*ipsa enim sanitas est vera libertas*); oposta a *aegritudo* (\"doença\"). O verbo *sanare*, \"curar\"; *sanatio*, \"cura\"."
+  },
+  {
+    "lema": "aegritudo",
+    "formas": ["aegritudo", "aegritudinis", "aegritudinem", "aegritudine"],
+    "pt": ["doença"],
+    "nota": "\"Doença\": a doença da vontade, que é a cupidez (livro VII do *De gratia Christi Salvatoris*, cap. 8), oposta a *sanitas* (\"saúde\"). Distinta de *morbus* (\"enfermidade\") e de *infirmitas* (\"fraqueza\"), que Jansênio enumera juntas (*morbus, aegritudo et infirmitas*)."
+  },
+  {
+    "lema": "fatum",
+    "formas": ["fatum", "fati", "fato", "fata"],
+    "pt": ["destino", "destinos"],
+    "nota": "\"Destino\": o *fatum* dos pagãos, que Jansênio divide em dois, o dos astrólogos (a força da posição dos astros no nascimento) e o dos estoicos (a conexão e série imutável das causas), e de que os pelagianos e os massilienses acusam a predestinação agostiniana (Heresia pelagiana, livro VII, caps. 8 e 9). O adjetivo *fatalis* fica \"fatal\" (*fatale decretum*, \"decreto fatal\"), no sentido de \"do destino\"."
+  },
+  {
+    "lema": "culpa",
+    "formas": ["culpa", "culpae", "culpam"],
+    "pt": ["culpa"],
+    "nota": "\"Culpa\": o pecado como falta imputável, oposto à pena. *Malum culpae* e *malum poenae*, \"mal de culpa\" e \"mal de pena\" (livro IX, cap. 3: a predestinação respeita a pena, não a culpa)."
+  },
+  {
+    "lema": "reprobus",
+    "formas": ["reprobi", "reprobos", "reprobis", "reproborum"],
+    "pt": ["réprobo", "réprobos"],
+    "nota": "\"Réprobo(s)\": os não predestinados à glória, destinados à condenação. *Reprobatio*, \"reprovação\"."
+  },
+  {
+    "lema": "demeritum",
+    "formas": ["demeritum", "demeriti", "demerito", "demerita", "demeritis"],
+    "pt": ["demérito", "deméritos"],
+    "nota": "\"Demérito\": a culpa que torna merecedor de pena, oposto de *meritum*. A predestinação à pena pressupõe a presciência de algum demérito (livro IX, cap. 4)."
+  },
+  {
+    "lema": "discretio",
+    "formas": ["discretio", "discretionem", "discretionis", "discretione"],
+    "pt": ["discernimento"],
+    "nota": "\"Discernimento\", no sentido de separação de uns e de outros pela graça (1Cor 4,7, *quis enim te discernit?*); o verbo *discernere* fica \"discernir\" e *discretus*, \"discernido\". Mantém o vínculo com a *gratia discretiva* (\"graça que discerne\"). Um dos nomes da predestinação em Agostinho (livro IX, cap. 5)."
+  },
+  {
+    "lema": "praeparatio",
+    "formas": ["praeparatio", "praeparationem", "praeparationis", "praeparatione"],
+    "pt": ["preparação"],
+    "nota": "\"Preparação\": na definição agostiniana da predestinação (*praescientia et praeparatio beneficiorum Dei*, De dono perseverantiae 14,35), a disposição eterna dos benefícios de Deus; Jansênio distingue a preparação eterna (a predestinação) da temporal (vocação, justificação, glorificação). Livro IX, cap. 5."
+  },
+  {
+    "lema": "beneplacitum",
+    "formas": ["beneplacitum", "beneplaciti", "beneplacito"],
+    "pt": ["beneplácito"],
+    "nota": "\"Beneplácito\" (Ef 1,9, *secundum beneplacitum eius*): o livre agrado da vontade de Deus na predestinação; *voluntas beneplaciti*, \"vontade de beneplácito\". *Placitum* (Ef 1,5 na citação de Agostinho, *secundum placitum voluntatis suae*) fica \"agrado\". Livro IX, cap. 5."
+  },
+  {
+    "lema": "Genethliaci",
+    "formas": ["Genethliaci", "Genethliacos", "Genethliacas"],
+    "pt": ["genetlíacos", "genetlíacas"],
+    "nota": "\"Genetlíacos\": os astrólogos que tiram o horóscopo do nascimento (*genethlia*), autores do primeiro dos dois destinos pagãos (livro VII da Heresia pelagiana, caps. 8 e 9); *constellationes Genethliacae*, \"constelações genetlíacas\". Cf. *fatum*."
+  },
+  {
+    "lema": "desperatio",
+    "formas": ["desperatio", "desperationis", "desperationem", "desperatione"],
+    "pt": ["desespero"],
+    "nota": "\"Desespero\": na queixa dos massilienses, o efeito que a pregação da predestinação teria sobre os pecadores (Próspero e Hilário, cartas a Agostinho). Heresia pelagiana, livro VII, cap. 11."
+  },
+  {
+    "lema": "ignavia",
+    "formas": ["ignavia", "ignaviae", "ignaviam"],
+    "pt": ["indolência"],
+    "nota": "\"Indolência\": na queixa dos massilienses e de Fausto, o efeito que a pregação da predestinação teria sobre os eleitos. *Otium* fica \"ócio\"; *desidia*, \"preguiça\"; *segnities*, \"inércia\". Heresia pelagiana, livro VII, cap. 11."
+  },
+  {
+    "lema": "massa",
+    "formas": ["massa", "massae", "massam", "massas"],
+    "pt": ["massa", "massas"],
+    "nota": "\"Massa\": o gênero humano como uma só matéria, condenada em Adão (*massa perditionis*, \"massa da perdição\"; *massa damnata*), da qual Deus discerne uns para a misericórdia; a imagem é a do oleiro de Rm 9,21 (*ex eadem massa*). Os massilienses acusam Agostinho de introduzir \"duas massas\" com os maniqueus (Heresia pelagiana, livro VII, cap. 14)."
+  },
+  {
+    "lema": "correptio",
+    "formas": ["correptio", "correptionis", "correptionem", "correptione", "correptiones"],
+    "pt": ["correção", "correções"],
+    "nota": "\"Correção\": a repreensão fraterna que emenda (o *De correptione et gratia* de Agostinho, \"Da correção e da graça\"), ao lado de *praeceptum* e *exhortatio*. O verbo *corripere* fica \"corrigir\" ou, quando o contexto pede a censura, \"repreender\"; *increpatio*, \"repreensão\"."
+  },
+  {
+    "lema": "merces",
+    "formas": ["merces", "mercedis", "mercedem", "mercede"],
+    "pt": ["recompensa", "recompensas"],
+    "nota": "\"Recompensa\": o que a caridade espera de Deus, que é o próprio Deus. *Praemium* fica \"prêmio\"; *retributio*, \"retribuição\". Graça de Cristo, livro V, cap. 10."
+  },
+  {
+    "lema": "retributio",
+    "formas": ["retributio", "retributionis", "retributionem", "retributione"],
+    "pt": ["retribuição"],
+    "nota": "\"Retribuição\": *operari propter retributionem*, \"agir por causa da retribuição\" (Sl 118,112 na Vulgata). *Merces* fica \"recompensa\"; *praemium*, \"prêmio\". Graça de Cristo, livro V, cap. 10."
+  },
+  {
+    "lema": "sicut oportet",
+    "formas": ["sicut oportet", "SICVT OPORTET", "quemadmodum oportet", "QVEMADMODVM FIERI OPORTET"],
+    "pt": ["como convém"],
+    "nota": "\"Como convém\": a restrição do Concílio de Orange (cân. 6 e 25) e de Trento (sess. 6, cân. 3), tirada de Agostinho, que os escolásticos liam como \"de modo sobrenatural\" ou \"meritório\" e Jansênio entende como \"por caridade, pela dileção da justiça\" (Da graça de Cristo, livro V, caps. 11 e 12). *Quemadmodum oportet* e *sicut oportuit* recebem a mesma versão."
+  },
+  {
+    "lema": "scientia simplicis intelligentiae",
+    "formas": ["scientia simplicis intelligentiae", "scientiam simplicis intelligentiae"],
+    "pt": ["ciência de simples inteligência", "simples inteligência"],
+    "nota": "Termo escolástico: o conhecimento com que Deus conhece todos os possíveis, anterior a todo decreto livre da vontade (por isso dito necessário). Jansênio nega que seja a presciência da definição agostiniana da predestinação (livro IX, cap. 7)."
+  },
+  {
+    "lema": "scientia visionis",
+    "formas": ["scientia visionis", "scientiam visionis", "praescientia visionis", "praescientiam visionis"],
+    "pt": ["ciência de visão", "presciência de visão"],
+    "nota": "Termo escolástico: o conhecimento com que Deus vê as coisas que de fato hão de ser (passadas, presentes e futuras), posterior, na ordem lógica, ao decreto da vontade. Para Jansênio é a presciência de que fala Agostinho na definição da predestinação (livro IX, cap. 7)."
+  },
+  {
+    "lema": "scientia media",
+    "formas": ["scientia media", "scientiam mediam", "scientiam illam mediam"],
+    "pt": ["ciência média"],
+    "nota": "A ciência média dos molinistas (Molina, Suárez, Lessio), entre a de simples inteligência e a de visão; Jansênio a identifica com a ciência condicionada (ver *scientia conditionata*). Forma já usada nos capítulos anteriores."
+  },
+  {
+    "lema": "conspersio",
+    "formas": ["conspersio", "conspersionis", "conspersionem", "conspersione"],
+    "pt": ["amassadura"],
+    "nota": "\"Amassadura\": a farinha amassada com fermento (1Cor 5,7, *ut sitis nova conspersio*; grego φύραμα), imagem que Jansênio e Agostinho aplicam à *massa* do gênero humano. Fica \"amassadura\", e não \"massa\", para não confundir com *massa* quando os dois aparecem juntos (*conspersio, seu massa*). Livro IX, cap. 9."
+  },
+  {
+    "lema": "fomes",
+    "formas": ["fomes", "fomitis", "fomite", "fomitem"],
+    "pt": ["fômite"],
+    "nota": "\"Fômite\" (à letra, a acendalha): na teologia escolástica, a concupiscência que fica depois do batismo, como incentivo ao pecado (*fomes peccati*, \"fômite do pecado\")."
+  },
+  {
+    "lema": "amor concupiscentiae",
+    "formas": ["amor concupiscentiae", "amoris concupiscentiae", "amorem concupiscentiae", "amore concupiscentiae", "concupiscentiae amorem", "concupiscentiae amore"],
+    "pt": ["amor de concupiscência"],
+    "nota": "\"Amor de concupiscência\": no sentido escolástico, o amor que quer um bem para si (o bem como fim *qui*, referido ao amante como fim *cui*); oposto ao *amor amicitiae* ou *benevolentiae*. Não é a concupiscência do pecado original (*concupiscentia*), mas mantém a palavra pela fórmula consagrada. Livro V do *De gratia Christi Salvatoris*, caps. 7 e 9."
+  },
+  {
+    "lema": "amor amicitiae",
+    "formas": ["amor amicitiae", "amoris amicitiae", "amorem amicitiae", "amore amicitiae", "dilectio amicitiae", "dilectioni amicitiae"],
+    "pt": ["amor de amizade", "dileção de amizade"],
+    "nota": "\"Amor de amizade\" (*dilectio amicitiae*, \"dileção de amizade\"): o amor que quer o bem do amado por ele mesmo, sinônimo de *amor benevolentiae*, \"amor de benevolência\"; oposto ao *amor concupiscentiae*. Livro V do *De gratia Christi Salvatoris*, caps. 7 e 9."
+  },
+  {
+    "lema": "gehenna",
+    "formas": ["gehenna", "gehennae", "gehennam"],
+    "pt": ["geena"],
+    "nota": "\"Geena\": o inferno como lugar e pena eterna (Mt 10,28). Livro V da Graça de Cristo, cap. 13: *timor gehennae*, \"temor da geena\"."
+  },
+  {
+    "lema": "attritio",
+    "formas": ["attritio", "attritionem", "attritionis", "attritione"],
+    "pt": ["atrição"],
+    "nota": "\"Atrição\": a dor dos pecados nascida do temor da pena, distinta da contrição. Livro V da Graça de Cristo, cap. 13."
+  },
+  {
+    "lema": "inspiratio",
+    "formas": ["inspiratio", "inspirationis", "inspirationem", "inspiratione", "inspirationibus"],
+    "pt": ["inspiração", "inspirações"],
+    "nota": "\"Inspiração\": o ato atual com que Deus move interiormente a vontade (inspirar a dileção, a boa vontade, o desejo); no livro II do *De gratia Christi Salvatoris*, cap. 16, prova de que a graça de Cristo é atual. O verbo *inspirare*, \"inspirar\"."
+  },
+  {
+    "lema": "instinctus",
+    "formas": ["instinctus", "instinctu", "instinctum"],
+    "pt": ["impulso", "impulsos", "instinto", "instintos"],
+    "nota": "\"Impulso\" quando é movimento interior dado por Deus (*instinctu Dei*, de Zósimo; livro II do *De gratia Christi Salvatoris*, cap. 16), ao lado de *inspiratio* e *tactus* (\"toque\"); \"instinto\" daria em português o sentido de impulso natural. No sentido natural (animal), \"instinto\"."
+  },
+  {
+    "lema": "libertas Philosophica",
+    "formas": ["Philosophica libertate", "Philosophicae libertatis", "Philosophicae libertati"],
+    "pt": ["liberdade filosófica"],
+    "nota": "\"Liberdade filosófica\": a liberdade dos escolásticos e dos teólogos modernos, definida pela indiferença de exercício (poder agir e não agir), que Jansênio opõe à liberdade agostiniana (livro IV do *De statu naturae lapsae*, cap. 22; *De gratia Christi Salvatoris* VII, caps. 14 e 15)."
+  },
+  {
+    "lema": "motio",
+    "formas": ["motio", "motionis", "motionem", "motione"],
+    "pt": ["moção", "moções"],
+    "nota": "\"Moção\": termo escolástico, o movimento atual com que Deus move a vontade ao ato (*motio actualis*, \"moção atual\"); distinto de *motus*, \"movimento\" (da alma, da vontade)."
+  },
+  {
+    "lema": "praefinitio",
+    "formas": ["praefinitio", "praefinitionem", "praefinitione", "praefinitiones"],
+    "pt": ["prefinição", "prefinições"],
+    "nota": "\"Prefinição\": a determinação antecipada de Deus (Fausto, *praefinitio violenta*; os modernos, *praefinitio operum*); distinta de *praedefinitio*, \"predefinição\" (ver *praedestinatio*). O verbo *praefinire*, \"prefinir\". Paralelo, cap. 1."
+  },
+  {
+    "lema": "Praedestinatiani",
+    "formas": ["Praedestinatiani", "Praedestinatianorum", "Praedestinatianos", "Praedestinatianis"],
+    "pt": ["predestinacianos"],
+    "nota": "\"Predestinacianos\", com minúscula: a seita que teria negado o valor das boas obras para os predestinados; para Jansênio, nome caluniador que os massilienses (Genádio, Fausto) davam a Agostinho e seus discípulos (Heresia pelagiana, livro VIII). *Praedestinati*, no mesmo sentido, \"predestinados\". Paralelo, cap. 1."
+  },
+  {
+    "lema": "dispositio",
+    "formas": ["dispositio", "dispositionem", "dispositionis", "dispositione", "dispositiones"],
+    "pt": ["disposição", "disposições"],
+    "nota": "\"Disposição\": em especial a disposição para a justificação (*dispositio ad justificationem*), o que prepara o pecador para receber a graça no sacramento; o verbo *disponere*, \"dispor\". Livro V da Graça de Cristo, cap. 25 (a atrição como disposição suficiente)."
+  },
+  {
+    "lema": "contritio",
+    "formas": ["contritio", "contritionem", "contritionis", "contritione"],
+    "pt": ["contrição"],
+    "nota": "\"Contrição\": a dor dos pecados com o propósito de vida melhor; o Concílio de Trento (sess. 14, cap. 4) chama *contritio imperfecta* a que nasce do temor da pena, que os escolásticos dizem *attritio*, \"atrição\". Livro V da Graça de Cristo, cap. 27."
+  },
+  {
+    "lema": "reprobatio negativa",
+    "formas": ["negativa reprobatio", "reprobationis negativae", "reprobatione negativa", "negativam reprobationem"],
+    "pt": ["reprovação negativa"],
+    "nota": "\"Reprovação negativa\": a simples não predestinação, a privação da predestinação (livro X, cap. 1); oposta à reprovação positiva. O advérbio *negative* (*negative reprobatus*), \"negativamente\"."
+  },
+  {
+    "lema": "reprobatio positiva",
+    "formas": ["reprobatione positiva", "reprobationis positivae", "positiva reprobatio", "positivam reprobationem"],
+    "pt": ["reprovação positiva"],
+    "nota": "\"Reprovação positiva\": o decreto de condenar à pena, que supõe o pecado previsto (livro X, cap. 1); oposta à reprovação negativa. *Positive reprobatus*, \"reprovado positivamente\"."
+  },
+  {
+    "lema": "incrementum",
+    "formas": ["incrementum", "Incrementum", "Incrementi", "incrementi"],
+    "pt": ["crescimento"],
+    "nota": "\"Crescimento\": de 1Cor 3,6-7 (*Deus incrementum dedit*); em Agostinho, nome da graça interior de Cristo, oposta à ação externa dos que plantam e regam (livro II do *De gratia Christi Salvatoris*, cap. 25). Não \"incremento\"."
+  },
+  {
+    "lema": "futuritio",
+    "formas": ["futuritio", "futuritionis", "futuritionem", "futuritione"],
+    "pt": ["futurição"],
+    "nota": "\"Futurição\": termo escolástico, o ser futuro de uma coisa; para Jansênio, a futurição absoluta dos efeitos livres procede do decreto eficaz de Deus, que é a sua \"primeira raiz\" (livro IX do *De gratia Christi Salvatoris*, caps. 7 e 22)."
+  },
+  {
+    "lema": "gratia potentialis",
+    "formas": ["gratia potentialis", "gratiae potentiales", "gratiam potentialem", "gratias potentiales", "gratiae potentialis"],
+    "pt": ["graça potencial", "graças potenciais"],
+    "nota": "\"Graça potencial\": a graça que dá só o poder (*posse*) de agir se se quiser, não o próprio querer; para Jansênio, a do estado de inocência (auxílio *sem o qual não*), oposta à graça medicinal, que dá o querer. Usada assim em capítulos anteriores do livro II da Graça de Cristo (cap. 29)."
+  },
+  {
+    "lema": "protectio",
+    "formas": ["protectio", "protectionis", "protectionem", "protectione", "protectiones", "protectionibus"],
+    "pt": ["proteção", "proteções"],
+    "nota": "\"Proteção\": a guarda exterior de Deus contra as tentações e o diabo, que os modernos (Lessius, Belarmino) apontam como graça própria dos decaídos ou do primeiro homem; vem com *excitatio* (\"excitação\") e *suasio* (\"persuasão\"). Livro II da Graça de Cristo, cap. 29."
+  },
+  {
+    "lema": "excitatio",
+    "formas": ["excitatio", "excitationis", "excitationem", "excitatione", "excitationes", "excitationibus"],
+    "pt": ["excitação", "excitações"],
+    "nota": "\"Excitação\": o despertar da vontade por Deus (cf. *gratia excitans*, \"graça excitante\"); em Jansênio, frequentemente junto de *suasio* e *protectio*. Livro II da Graça de Cristo, cap. 29."
+  },
+  {
+    "lema": "sensus compositus",
+    "formas": ["sensus compositi", "sensu composito", "sensus compositus"],
+    "pt": ["sentido composto"],
+    "nota": "\"Sentido composto\": termo da lógica escolástica; uma proposição modal sobre o sujeito tomado junto com a condição que se supõe (a vontade movida pela graça, enquanto movida, não pode dissentir). Oposto a *sensus divisus*. Livro VIII da Graça de Cristo, cap. 4 e seguintes."
+  },
+  {
+    "lema": "sensus divisus",
+    "formas": ["sensu diviso", "sensus divisi", "sensus divisus", "ac divisi"],
+    "pt": ["sentido dividido"],
+    "nota": "\"Sentido dividido\": a proposição modal sobre o sujeito tomado à parte da condição suposta (a vontade movida pela graça conserva o poder de dissentir, mas não o de dissentir enquanto movida). Oposto a *sensus compositus*. Livro VIII da Graça de Cristo, cap. 4 e seguintes."
+  },
+  {
+    "lema": "perditio",
+    "formas": ["perditio", "perditionis", "perditionem", "perditione"],
+    "pt": ["perdição"],
+    "nota": "\"Perdição\": o estado do gênero humano condenado em Adão, de que Deus liberta os eleitos (*massa perditionis*, \"massa da perdição\"); junto de *damnatio* (\"condenação\") em *perditione seu damnatione* (livro X, cap. 2)."
+  },
+  {
+    "lema": "liberatio",
+    "formas": ["liberatio", "liberationis", "liberationem", "liberatione"],
+    "pt": ["libertação"],
+    "nota": "\"Libertação\": a libertação da massa condenada pela graça; *beneficia liberationis*, \"benefícios da libertação\" (livro X, cap. 2, eco da definição de predestinação do *De dono perseverantiae*). O verbo *liberare*, \"libertar\"."
+  },
+  {
+    "lema": "indifferentia contradictionis",
+    "formas": ["indifferentia contradictionis", "indifferentiae contradictionis", "indifferentiam contradictionis"],
+    "pt": ["indiferença de contradição"],
+    "nota": "\"Indiferença de contradição\": no vocabulário escolástico, a de agir ou não agir (querer ou não querer), distinta da indiferença de contrariedade, entre opostos (*ad bonum et malum*). Livro VIII da *Gratia Christi*, cap. 9."
+  },
+  {
+    "lema": "concordia",
+    "formas": ["concordia", "concordiae", "concordiam"],
+    "pt": ["concórdia"],
+    "nota": "\"Concórdia\": o acordo entre a graça e o livre-arbítrio (*concordia gratiae et liberi arbitrii*), tema do livro VIII do *De gratia Christi Salvatoris*; o verbo *conciliare* fica \"conciliar\" e *conciliatio*, \"conciliação\"."
+  },
+  {
+    "lema": "zelus",
+    "formas": ["zelus", "zeli", "zelum", "zelo"],
+    "pt": ["zelo"],
+    "nota": "\"Zelo\"; *zelus animarum*, \"zelo pelas almas\" (o empenho pela salvação do próximo). *Zelus non secundum scientiam* (Rm 10,2), \"zelo não segundo a ciência\". Graça de Cristo, livro X, cap. 9."
+  },
+  {
+    "lema": "adjutorium possibilitatis",
+    "formas": ["adjutorium possibilitatis", "adjutorii possibilitatis", "adjutorio possibilitatis", "possibilitatis adjutorium", "possibilitatis adjutorio", "possibilitatis adjutorii"],
+    "pt": ["auxílio da possibilidade"],
+    "nota": "\"Auxílio da possibilidade\": o auxílio que, para Pelágio, só ajuda o poder (posse) e deixa o querer e o agir ao arbítrio; Jansênio o identifica ao auxílio sine quo non e o opõe ao auxílio da vontade e da ação (adjutorium voluntatis et actionis, \"auxílio da vontade e da ação\"). Livro II da Graça de Cristo Salvador, cap. 9."
+  },
+  {
+    "lema": "dulcedo",
+    "formas": ["dulcedo", "dulcedinis", "dulcedinem", "dulcedine"],
+    "pt": ["doçura"],
+    "nota": "\"Doçura\": em Agostinho e Jansênio, sinônimo próximo de *suavitas* para o deleite celeste da graça (*benedictio dulcedinis*, Sl 20,4; *dulcedine tua contemnatur iniquitas*), mas mantido distinto de *suavitas*, \"suavidade\" (livro IV do *De gratia Christi Salvatoris*, cap. 1). O verbo *dulcescere*, \"tornar-se doce\"; *dulcis*, \"doce\"."
+  },
+  {
+    "lema": "praemotio",
+    "formas": ["praemotio", "praemotionem", "praemotionis", "praemotione"],
+    "pt": ["premoção", "premoções"],
+    "nota": "\"Premoção\": na escola tomista (Báñez, Álvarez), a moção atual com que Deus move de antemão a vontade ao ato, descrita como qualidade transeunte (*per modum qualitatis transeuntis*); próxima de *praedeterminatio physica*, \"predeterminação física\" (livro IV do *De gratia Christi Salvatoris*, cap. 1, onde a impressão traz *praenotio*, provável erro por *praemotio*)."
+  },
+  {
+    "lema": "servitus",
+    "formas": ["servitus", "servitutis", "servitutem", "servitute"],
+    "pt": ["servidão"],
+    "nota": "\"Servidão\": a servidão do pecado e da concupiscência, à qual se opõe a *libertas* e da qual a graça liberta (Jo 8,34; Rm 8,21, *a servitute corruptionis*). Livro IX, cap. 8, onde Jansênio funda nela o sentido de *liberatio*."
+  },
+  {
+    "lema": "indifferentia contrarietatis",
+    "formas": ["indifferentia contrarietatis", "indifferentiae contrarietatis", "indifferentiam contrarietatis"],
+    "pt": ["indiferença de contrariedade"],
+    "nota": "\"Indiferença de contrariedade\": no vocabulário escolástico, a de querer ou fazer um de dois contrários (*ad bonum et malum*), distinta da indiferença de contradição (agir ou não agir). Livro VIII da Graça de Cristo, cap. 20."
+  },
+  {
+    "lema": "derelictio",
+    "formas": ["derelictio", "derelictionis", "derelictionem", "derelictione"],
+    "pt": ["desamparo"],
+    "nota": "\"Desamparo\": quase sinônimo de *desertio* (\"abandono\"), com que vem em par (*desertio ac derelictio*, livro X, cap. 11); o verbo *derelinquere*, \"desamparar\", *derelicti*, \"desamparados\". Usado assim nos capítulos anteriores do livro X."
+  },
+  {
+    "lema": "religio",
+    "formas": ["religio", "religionis", "religionem", "religione"],
+    "pt": ["religião"],
+    "nota": "\"Religião\": a virtude moral pela qual se presta a Deus o culto devido, que Agostinho põe sob a justiça; Jansênio a reduz ao amor de Deus (livro V, cap. 5). *Cultus Dei*, \"culto de Deus\"."
+  },
+  {
+    "lema": "pietas",
+    "formas": ["pietas", "pietatis", "pietatem", "pietate"],
+    "pt": ["piedade"],
+    "nota": "\"Piedade\": em Agostinho, o culto de Deus (*pietas cultus Dei est*, Ep. 140, com Jó 28,28 na Vetus Latina: *ecce pietas est sapientia*); livro V, cap. 5."
+  },
+  {
+    "lema": "documentum",
+    "formas": ["documentum", "documenta"],
+    "pt": ["lição", "lições"],
+    "nota": "\"Lição\": o ensinamento que os eleitos tiram da sorte dos réprobos (*documenta gratitudinis, humilitatis*), não o \"documento\" escrito; Agostinho, *Ad Simplicianum* I, q. 2 (*non solum adjutorium, sed etiam documentum*). Graça de Cristo, livro X, caps. 13 e 14."
+  },
+  {
+    "lema": "meritum de condigno",
+    "formas": ["meritum de condigno", "merita de condigno", "de condigno"],
+    "pt": ["mérito de condigno", "méritos de condigno"],
+    "nota": "Termo escolástico: mérito por justiça, em proporção com a recompensa, oposto ao *meritum de congruo*, \"mérito de côngruo\". Mantém-se a fórmula técnica. Graça de Cristo, livro IX, cap. 25."
+  },
+  {
+    "lema": "propitiatio",
+    "formas": ["propitiatio", "propitiationis", "propitiationem", "propitiatione"],
+    "pt": ["propiciação"],
+    "nota": "\"Propiciação\": Cristo como vítima que aplaca o Pai pelos pecados (1Jo 2,2, *ipse est propitiatio pro peccatis nostris*); *propitiator*, \"propiciador\"; *hostia propitiatoria*, \"vítima propiciatória\". Ao lado de *redemptio* (\"redenção\") e *pretium* (\"preço\"), na discussão de por quem Cristo morreu (livro III do *De gratia Christi Salvatoris*, cap. 21)."
+  },
+  {
+    "lema": "exercitatio",
+    "formas": ["exercitatio", "exercitationis", "exercitationem", "exercitatione", "exercitationes", "exercitationum", "exercitium"],
+    "pt": ["exercício", "exercícios"],
+    "nota": "\"Exercício\": o treino da virtude dos eleitos pela oposição dos maus (Graça de Cristo, livro X, cap. 15); *exerceri*, \"exercitar-se\", \"ser exercitado\". Vem junto de *profectus*, \"progresso\"."
+  },
+  {
+    "lema": "profectus",
+    "formas": ["profectus", "profectum", "profectu", "profectuum"],
+    "pt": ["progresso", "progressos"],
+    "nota": "\"Progresso\" (na virtude, na vida espiritual); o verbo *proficere*, \"progredir\", e, com *de*, \"tirar proveito\". Par de *exercitatio*, \"exercício\" (Graça de Cristo, livro X, caps. 12 e 15)."
+  },
+  {
+    "lema": "comminatio",
+    "formas": ["comminatio", "comminationis", "comminationem", "comminatione"],
+    "pt": ["ameaça"],
+    "nota": "\"Ameaça\": a ameaça das penas com que a lei e a pregação produzem o temor (livro V do *De gratia Christi Salvatoris*, cap. 15); o verbo *comminari*, \"ameaçar\". *Minae*, \"ameaças\", fica igual."
+  },
+  {
+    "lema": "sterilis",
+    "formas": ["sterilis", "sterile", "sterilia", "steriliter"],
+    "pt": ["estéril", "estéreis", "esterilmente"],
+    "nota": "\"Estéril\": a obra boa que, segundo Juliano e os escolásticos, não frutifica para a vida eterna (*steriliter boni*, \"esterilmente bons\", *Contra Iulianum* IV,3); Jansênio, com Agostinho, nega que haja obra boa estéril. Graça de Cristo, livro V, cap. 12."
+  },
+  {
+    "lema": "supernaturalitas",
+    "formas": ["supernaturalitas", "supernaturalitatem", "supernaturalitate", "supernaturalitatis"],
+    "pt": ["sobrenaturalidade"],
+    "nota": "\"Sobrenaturalidade\": o caráter sobrenatural da obra boa, em que os escolásticos fundam a necessidade da graça; Jansênio recusa esse fundamento e põe a causa na fraqueza da vontade ferida pela concupiscência (livro I do *De gratia Christi*, cap. 7). O adjetivo *supernaturalis*, \"sobrenatural\"."
+  },
+  {
+    "lema": "difficultas",
+    "formas": ["difficultas", "difficultatem", "difficultate", "difficultatis"],
+    "pt": ["dificuldade"],
+    "nota": "\"Dificuldade\": no par agostiniano *ignorantia et difficultas* (*De libero arbitrio* III, 18), as duas penas do pecado que tiram a liberdade para o bem; Jansênio identifica a *difficultas* com a concupiscência, que Agostinho também chama *necessitas* (livro I do *De gratia Christi*, cap. 7). No sentido corrente de dificuldade de uma questão (*ad multas difficultates penetrandas*), a mesma palavra."
+  },
+  {
+    "lema": "congruitas",
+    "formas": ["congruitas", "congruitatis", "congruitatem", "congruitate"],
+    "pt": ["congruidade"],
+    "nota": "\"Congruidade\": a conveniência de uma coisa (vocação, palavra, sinal, graça) com as disposições de quem a recebe; termo dos congruístas (Suárez, Belarmino), que Jansênio restringe, em Agostinho, à vocação externa (livro II do *De gratia Christi Salvatoris*, cap. 32). O adjetivo *congruus* fica \"côngruo\"; o verbo *congruere*, \"convir\"; *incongruentia*, \"incongruência\". Forma já usada em t3-gc1-17, t3-gc3-03 e t3-gc10-07; distinta de *congruentia*, \"congruência\"."
+  },
+  {
+    "lema": "vocatio congrua",
+    "formas": ["vocatio congrua", "vocationis congruae", "vocationem congruam", "vocatione congrua", "congrua vocatio", "congruae vocationis", "congruam vocationem", "congrua vocatione"],
+    "pt": ["vocação côngrua"],
+    "nota": "\"Vocação côngrua\": a vocação ajustada aos afetos de quem é chamado (*Ad Simplicianum* I,2,13: *congruenter vocati*); para Jansênio, congruência da vocação externa, não da graça interna (livro II do *De gratia Christi Salvatoris*, cap. 32)."
+  }
+]

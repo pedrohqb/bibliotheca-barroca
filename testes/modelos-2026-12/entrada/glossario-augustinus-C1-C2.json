@@ -1,0 +1,218 @@
+[
+  {
+    "lema": "gratia",
+    "formas": [
+      "gratia",
+      "gratiae",
+      "gratiam"
+    ],
+    "pt": [
+      "graça"
+    ],
+    "nota": "Sempre \"graça\". Não confundir com *gratis* (\"em vão\"), embora Jansênio jogue com as duas palavras."
+  },
+  {
+    "lema": "mysterium",
+    "formas": [
+      "mysterium",
+      "mysteria",
+      "mysteriis",
+      "mysterii",
+      "mysteriorum"
+    ],
+    "pt": [
+      "mistério",
+      "mistérios"
+    ],
+    "nota": "\"Mistério\", tanto no sentido de verdade revelada quanto no de sacramento (cap. 2: *mysteriis initiatus*)."
+  },
+  {
+    "lema": "status purae naturae",
+    "formas": [
+      "status purae naturae",
+      "statum purae naturae",
+      "statu purae naturae",
+      "status naturae purae"
+    ],
+    "pt": [
+      "estado de natureza pura"
+    ],
+    "nota": "\"Estado de natureza pura\": a hipótese escolástica de um homem criado sem graça nem pecado, que Jansênio combate. Paralelos: *status naturae innocentis* (\"estado de natureza inocente\"), *status naturae lapsae* (\"estado de natureza decaída\")."
+  },
+  {
+    "lema": "praedestinatio",
+    "formas": [
+      "praedestinatio",
+      "praedestinationis",
+      "praedestinationem",
+      "praedestinatione",
+      "praedestinationes"
+    ],
+    "pt": [
+      "predestinação",
+      "predestinações"
+    ],
+    "nota": "\"Predestinação\". *Praedefinitio* fica \"predefinição\"."
+  },
+  {
+    "lema": "Scholastici",
+    "formas": [
+      "Scholastici",
+      "Scholasticorum",
+      "Scholasticis",
+      "Scholasticos"
+    ],
+    "pt": [
+      "escolásticos"
+    ],
+    "nota": "\"Escolásticos\", com minúscula; *Scholastica Theologia*, \"teologia escolástica\"."
+  },
+  {
+    "lema": "dilectio",
+    "formas": [
+      "dilectio",
+      "dilectionem",
+      "dilectionis",
+      "dilectione"
+    ],
+    "pt": [
+      "dileção"
+    ],
+    "nota": "\"Dileção\", para distinguir de *amor* (\"amor\") e de *charitas* (\"caridade\"); termo técnico da teologia (*dilectio Dei super omnia*)."
+  },
+  {
+    "lema": "concursus Dei",
+    "formas": [
+      "concursu Dei",
+      "concursus Dei",
+      "concursum Dei"
+    ],
+    "pt": [
+      "concurso de Deus"
+    ],
+    "nota": "\"Concurso de Deus\": a cooperação geral de Deus com toda ação da criatura, na escolástica."
+  },
+  {
+    "lema": "habitus",
+    "formas": [
+      "habitu",
+      "habituum",
+      "habitus",
+      "habitibus",
+      "habitualibus"
+    ],
+    "pt": [
+      "hábito",
+      "hábitos",
+      "habituais"
+    ],
+    "nota": "\"Hábito\" no sentido escolástico (disposição estável da potência); *habitualis*, \"habitual\"."
+  },
+  {
+    "lema": "cupiditas",
+    "formas": [
+      "cupiditas",
+      "cupiditate",
+      "cupiditatem",
+      "cupiditatis",
+      "cupiditates",
+      "cupiditatibus",
+      "cupiditatum"
+    ],
+    "pt": [
+      "cupidez",
+      "cupidezes"
+    ],
+    "nota": "\"Cupidez\": em Agostinho e Jansênio, o amor desordenado da criatura, oposto à caridade (*charitas*); termo técnico, distinto de *concupiscentia* (\"concupiscência\") e de *desiderium* (\"desejo\"). Já usado assim no cap. 7 do Livro proemial."
+  },
+  {
+    "lema": "indifferentia",
+    "formas": [
+      "indifferentia",
+      "indifferentiae",
+      "indifferentiam"
+    ],
+    "pt": [
+      "indiferença"
+    ],
+    "nota": "\"Indiferença\" (ao bem e ao mal, *ad bonum et malum*): a capacidade do arbítrio de inclinar-se a um ou a outro lado, que Adão tinha e que, para Jansênio, se perdeu na queda. *Indifferentia proxima*, \"indiferença próxima\" (livro III do *De statu naturae lapsae*, cap. 2)."
+  },
+  {
+    "lema": "potentia voluntatis",
+    "formas": [
+      "potentia voluntatis",
+      "potentiae voluntatis",
+      "potentiam voluntatis"
+    ],
+    "pt": [
+      "potência da vontade"
+    ],
+    "nota": "\"Potência da vontade\": a faculdade de querer considerada antes do ato, que a graça excita e com a qual concorre no consentimento, na linguagem escolástica que Jansênio discute (livro IV da Graça de Cristo, cap. 17)."
+  },
+  {
+    "lema": "nutus",
+    "formas": [
+      "nutus",
+      "nutu",
+      "nutum",
+      "nutui"
+    ],
+    "pt": [
+      "aceno"
+    ],
+    "nota": "\"Aceno\": o movimento soberano com que a vontade se inclina para um lado ou outro e dispõe dos auxílios (livro II do *De gratia Christi Salvatoris*, cap. 3: *nutus imperialis*, \"aceno imperial\"; *imperativus bene volendi nutus*, \"aceno imperativo do querer o bem\"). Ao lado dele, *flexus*, \"inflexão\"."
+  },
+  {
+    "lema": "sanitas",
+    "formas": [
+      "sanitas",
+      "sanitatis",
+      "sanitatem",
+      "sanitate"
+    ],
+    "pt": [
+      "saúde"
+    ],
+    "nota": "\"Saúde\": em Jansênio (livro VII do *De gratia Christi Salvatoris*, cap. 8), a saúde da vontade ou do arbítrio, que é a caridade e que ele identifica com a verdadeira liberdade (*ipsa enim sanitas est vera libertas*); oposta a *aegritudo* (\"doença\"). O verbo *sanare*, \"curar\"; *sanatio*, \"cura\"."
+  },
+  {
+    "lema": "instinctus",
+    "formas": [
+      "instinctus",
+      "instinctu",
+      "instinctum"
+    ],
+    "pt": [
+      "impulso",
+      "impulsos",
+      "instinto",
+      "instintos"
+    ],
+    "nota": "\"Impulso\" quando é movimento interior dado por Deus (*instinctu Dei*, de Zósimo; livro II do *De gratia Christi Salvatoris*, cap. 16), ao lado de *inspiratio* e *tactus* (\"toque\"); \"instinto\" daria em português o sentido de impulso natural. No sentido natural (animal), \"instinto\"."
+  },
+  {
+    "lema": "concordia",
+    "formas": [
+      "concordia",
+      "concordiae",
+      "concordiam"
+    ],
+    "pt": [
+      "concórdia"
+    ],
+    "nota": "\"Concórdia\": o acordo entre a graça e o livre-arbítrio (*concordia gratiae et liberi arbitrii*), tema do livro VIII do *De gratia Christi Salvatoris*; o verbo *conciliare* fica \"conciliar\" e *conciliatio*, \"conciliação\"."
+  },
+  {
+    "lema": "difficultas",
+    "formas": [
+      "difficultas",
+      "difficultatem",
+      "difficultate",
+      "difficultatis"
+    ],
+    "pt": [
+      "dificuldade"
+    ],
+    "nota": "\"Dificuldade\": no par agostiniano *ignorantia et difficultas* (*De libero arbitrio* III, 18), as duas penas do pecado que tiram a liberdade para o bem; Jansênio identifica a *difficultas* com a concupiscência, que Agostinho também chama *necessitas* (livro I do *De gratia Christi*, cap. 7). No sentido corrente de dificuldade de uma questão (*ad multas difficultates penetrandas*), a mesma palavra."
+  }
+]

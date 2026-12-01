@@ -1,0 +1,64 @@
+{
+  "capitulo": "C2",
+  "candidatas": {
+    "X": {
+      "graves": [],
+      "materiais": [],
+      "menores": 3,
+      "fidelidade": 5,
+      "registro": 5,
+      "glossario": 5,
+      "nota_geral": 9,
+      "comentario": "Não encontrei erro de sentido: acerta os pontos em que as outras tropeçam (abstrusae referido às coisas divinas em s3, eos = cardines em s6, capiendis omnibus em s9) e segue o glossário (cupidez, impulso, escolásticos). Português natural, com notas curtas e úteis para as imagens (cancelli, transenna, cardines, terere). Só ressalvas de estilo: 'lâmina' por ferrum, 'trapaceiros' por tenebriones (perda anotada) e uberiorem vertido como advérbio em s5."
+    },
+    "Y": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s3",
+          "latim": "rerum divinarum, quae ante in abditissimos recessus ab hominum cognitione abstrusae erant",
+          "traducao": "os princípios da ciência das coisas divinas, que antes estavam ocultos em recessos profundíssimos",
+          "problema": "Antecedente trocado: abstrusae (feminino plural) concorda com rerum divinarum, não com principia; a tradução diz que os princípios é que estavam ocultos."
+        },
+        {
+          "trecho": "s6",
+          "latim": "sed potius ut eos novis istis definitionibus, ex quibus dilucidiores ac diffusiores fiunt, magis magisque muniat, ac defendat",
+          "traducao": "mas antes a munir e defender cada vez mais os fiéis com essas novas definições, pelas quais eles se tornam mais claros e mais desenvolvidos",
+          "problema": "Referente trocado: eos são os cardines da fé, não os fiéis. O texto passa a dizer que a Igreja defende os fiéis e que os fiéis 'se tornam mais claros', o que deforma o contraste do autor (definir para defender os artigos, não para estendê-los)."
+        }
+      ],
+      "menores": 13,
+      "fidelidade": 3,
+      "registro": 3,
+      "glossario": 4,
+      "nota_geral": 6,
+      "comentario": "Dois erros de referência pronominal, o de s6 com efeito sobre o argumento. Cupiditate vira 'desejo' em s5, fora do glossário e sem nota (contei como menor porque o sentido não técnico é defensável aqui, mas o critério do projeto pede nota). O registro é o mais decalcado das três: 'preconceitos das perturbações', 'como que por uma treliça' sem nota, 'mal o faz senão forçado', 'com só a memória se esforçando' (com perda de poene), 'gastar a vida inteira em desgastá-la', 'ao vício da petulância' (vitio vertere mal analisado), além do erro de grafia 'divinísimos'."
+    },
+    "Z": {
+      "graves": [],
+      "materiais": [
+        {
+          "trecho": "s3",
+          "latim": "rerum divinarum, quae ante in abditissimos recessus ab hominum cognitione abstrusae erant",
+          "traducao": "os princípios da ciência das coisas divinas, que antes estavam escondidos nos recessos mais profundos",
+          "problema": "Antecedente trocado: abstrusae concorda com rerum divinarum, não com principia; a tradução atribui o ocultamento aos princípios."
+        },
+        {
+          "trecho": "s9",
+          "latim": "totius vitae cursus capiendis omnibus vix sufficiat",
+          "traducao": "mal bastaria ao curso de toda a vida para que todos as apreendessem",
+          "problema": "Omnibus é o objeto (todas as verdades: 'para apreendê-las todas'), não o sujeito 'todos'; a tradução introduz pessoas que o latim não tem e desmonta a sintaxe (cursus é o sujeito de sufficiat, não seu complemento)."
+        }
+      ],
+      "menores": 16,
+      "fidelidade": 4,
+      "registro": 4,
+      "glossario": 5,
+      "nota_geral": 7,
+      "comentario": "Dois erros materiais localizados, nenhum que atinja o argumento, e glossário respeitado (cupidez, impulso). Perde ao verter cancelli por 'limites', a mesma palavra de limes, de modo que o título e s8 ('limites certos... outros limites') apagam a imagem e a distinção do autor, ainda que a escolha esteja anotada. Outros deslizes sem consequência: 'obscurantistas', 'pontos cardeais' por cardines, 'fiel a Cristo', intelligentia vertida de três formas (inteligência, intelecto, entendimento), 'instituições divinas' e a construção 'para que se capte... e se as venere' em s11; a nota de s3 diz que a remissão marginal não é transcrita, quando está no @m."
+    }
+  },
+  "melhor": "X",
+  "pior": "Y",
+  "observacao": "X é a única sem erro de sentido e a de português mais natural, com notas que conservam as imagens do latim. Y e Z erram o mesmo antecedente em s3 e têm, cada uma, mais um erro material: o de Y (s6, eos tomado por 'os fiéis') pesa mais no argumento que o de Z (s9, omnibus tomado por 'todos'). Y é também a mais decalcada e a única que sai do glossário (cupiditate = 'desejo', sem nota); Z lê melhor, mas funde cancelli e limes em 'limites' e acumula mais pequenos deslizes."
+}

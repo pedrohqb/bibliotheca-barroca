@@ -1,0 +1,22 @@
+{
+  "C1": {
+    "X": "opus",
+    "Y": "sonnet",
+    "Z": "haiku"
+  },
+  "C2": {
+    "X": "opus",
+    "Y": "sonnet",
+    "Z": "haiku"
+  },
+  "C3": {
+    "X": "sonnet",
+    "Y": "opus",
+    "Z": "haiku"
+  },
+  "C4": {
+    "X": "sonnet",
+    "Y": "opus",
+    "Z": "haiku"
+  }
+}
