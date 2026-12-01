@@ -80,3 +80,15 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Pendências: reler os trechos difíceis do livro XX contra o latim; revisão independente a partir do livro VIII; ponto de controle do livro XX aguarda o Pedro.
 
 **Próximo passo:** D. 21.1 (`python3 tools/digesto.py situacao`), depois do OK do Pedro ao livro XX.
+
+## 2026-12-01 — livro XXI (Sonnet, em blocos)
+
+- Publicados D. 21.1 (229 trechos), D. 21.2 (139) e D. 21.3 (9): livro XXI completo, `validar` sem erro, `build` ok. Total: 142 de 432 títulos.
+- Método: D. 21.1 em três blocos de leis (1-18, 19-33, 34-65) e D. 21.2 em dois (1-44, 45-76), um agente Sonnet por bloco, com arquivos de parte fora da obra e montagem pelo coordenador (numeração `@s` do latim gerado mantida, sem fusões). Colunas: D. 21.1 270-278; D. 21.2 278-284.
+- Formas: redibição, redibir/ser redibido; ação redibitória; ação de menor valor (*quanti minoris*; "estimatória" só na equivalência); ação edilícia; "daremos juízo" para *iudicium dabimus*; *vectigal* "tributo"; *familia* "família" (inclui livres) e "escravaria" (conjunto de escravos); *evictio* evicção, ser evicto/evencer; *auctor* "autor" (vendedor anterior, com nota); *committitur stipulatio* "a estipulação se torna exigível"; estatulíbero; Alfeno, Digestos epitomados por Paulo.
+- **Ferramenta:** `it-indice.json` aponta mal o Vignali de D. 21.1, 21.2, 22.1 (e vizinhos): `digesto.py apoio <id> it` devolve o título errado. No volume P8YLAAAAYAAJ, D. 21.1 está nas linhas ~35545-42270, D. 21.2 em ~45070-51094, D. 21.3 em 51094-51200 e D. 22.1 em ~51365-56964. A corrigir.
+- Cotejo parcial: Vignali (OCR sujo) só nos pontos difíceis em D. 21.1 (leis 1-18 e 34-65) e em partes de D. 21.2 (21.3, 22.1, 24, 27, 29).
+- Para decidir: D. 21.1.17.9 (`@s64`, dupla negação *nec eum … non esse fugitivum*): a tradução diz "também não deixa de ser fugitivo"; Hulot, García del Corral, Vignali e Scott leem "não é fugitivo". D. 21.2.7 e 21.2.41.pr são elípticos.
+- Sete avisos de *aequum* em D. 21.1 sem "equitativo" (explicar ou ajustar).
+
+**Próximo passo:** ponto de controle do livro XXI; depois publicar o livro XXII (D. 22.1 a 22.6, já produzido em parte) e seguir em D. 23.1.
