@@ -9,6 +9,7 @@ Obra no repositório: `obras/iustinianus-digesta/`. Pedido do Pedro (2026-11-26)
 | Latim | transcrito das imagens do scan | gerado da transcrição digital de Lassard e Koptev (Mommsen-Krueger) por `tools/digesto.py latim`, depois **conferido contra o scan de 1889** |
 | Debate | Codex e Gemini, perfil `traducao` | **nenhum** (decisão do Pedro); o passo 6 da skill não se aplica |
 | Estado final da sessão | `debatida` | `cotejada` (o site mostra "tradução com comparações") |
+| Modelo | Opus em todas as etapas | **Sonnet na tradução** (passos 4 e 5 do roteiro, apoio e tradução); Opus na conferência do latim (passos 1 a 3) e na revisão do coordenador. Decisão do Pedro, 2026-12-01, depois do teste `testes/digesto-sonnet-2026-12/` (empate com o Opus: nota 22 a 22, 3 erros materiais cada) |
 | Referência do trecho | coluna ou página | a citação usual (`referencia: lei` em `obra.json`): `@s5 1.1.1.4`, que o site mostra como "D. 1.1.1.4" |
 
 ## Fontes
@@ -78,7 +79,7 @@ Produção da Bibliotheca Barroca: Digesto de Justiniano, obra inteira, sem deba
 Leia antes: CLAUDE.md, CRITERIOS.md, docs/plano-digesto.md e docs/progresso-digesto.md. Eles mandam; a skill traduzir-capitulo vale só nos passos de glossário e tradução (o debate não se aplica a esta obra). A obra é iustinianus-digesta; não mexa nas outras.
 
 1. Situação: git pull --ff-only, node tools/validar.mjs, python3 tools/digesto.py situacao. Diga em três linhas a etapa atual, o último título feito e se há ponto de controle esperando resposta minha; se houver e eu não tiver respondido aqui, pare.
-2. Produza o lote desta sessão, título a título, na ordem do catálogo, pelo fluxo do plano: latim gerado, conferência contra o scan de 1889 (com o grego redigitado da impressão), glossário, tradução do latim com o apoio, validação, build, commit só dos arquivos da obra e push.
+2. Produza o lote desta sessão, título a título, na ordem do catálogo, pelo fluxo do plano e pelo docs/brief-digesto-titulo.md: latim gerado e conferido contra o scan de 1889 (com o grego redigitado da impressão) por agente Opus; apoio e tradução por agente Sonnet (ferramenta Agent com model: "sonnet"), com o latim já conferido; revisão sua de cada entrega (formas fixadas do roteiro: inscrições, nomes de obras e termos; e leitura contra o latim dos passos difíceis, onde o Sonnet erra sentido e registro); validação, build, commit só dos arquivos da obra e push.
 3. Fim de livro: ponto de controle do plano, e pare.
 4. Ao terminar, atualize docs/progresso-digesto.md (títulos feitos, palavras, pontos em aberto, propostas de glossário, nomes de obras das inscrições, próximo passo), commit e push, e me dê o resumo em poucas linhas.
 

@@ -1,6 +1,8 @@
 # Roteiro: produzir um título do Digesto
 
-Para cada sessão ou agente que produz títulos de `obras/iustinianus-digesta/`. Leia antes `CRITERIOS.md` e `docs/plano-digesto.md`, e veja como modelo `la/d01-03.md`, `pt/d01-03.md` e `pt/d01-05.md`. **Sem debate com IA** (decisão do Pedro). Fidelidade e cuidado acima da velocidade: "não é trabalho porco".
+Para cada sessão ou agente que produz títulos de `obras/iustinianus-digesta/`. Leia antes `CRITERIOS.md` e `docs/plano-digesto.md`, e veja como modelo `la/d01-03.md`, `pt/d01-03.md` e `pt/d01-05.md`. **Sem debate com IA** (decisão do Pedro).
+
+**Modelos** (decisão do Pedro, 2026-12-01, pelo teste `testes/digesto-sonnet-2026-12/`): os passos 1 a 3 (latim e conferência no scan) são de agente Opus; os passos 4 e 5 (apoio e tradução) são de agente Sonnet (`model: "sonnet"`), que recebe o latim já conferido. O coordenador confere cada entrega do Sonnet: as formas fixadas deste roteiro (inscrições, nomes das obras, termos) e, contra o latim, os passos difíceis, porque os erros do Sonnet no teste foram de sentido e de registro (passo obscuro, frase agramatical, calque latinizante). Fidelidade e cuidado acima da velocidade: "não é trabalho porco".
 
 ## Regras de convivência (vários agentes ao mesmo tempo)
 
