@@ -129,7 +129,7 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 
 ## 2026-12-01 — livros XXVIII e XXIX, parte (parado a pedido do Pedro aos 40% da cota semanal)
 
-- Publicados, completos: D. 28.1, D. 29.1, D. 29.2, D. 29.4, D. 29.5, D. 29.6 e D. 29.7 (7 títulos, 601 trechos); `validar` sem erro, `build` ok. Total: 190 de 432 títulos.
+- Publicados, completos: D. 28.1, D. 29.1, D. 29.2, D. 29.4, D. 29.5, D. 29.6 e D. 29.7 (7 títulos, 601 trechos); `validar` sem erro, `build` ok. Total publicado: 190 de 432 títulos (o comando `situacao` mostra 194 porque conta os 4 rascunhos de pt sem cotejo que ficaram na pasta; não estão no repositório).
 - O Pedro pediu para parar quando a cota semanal (plano Ultra) chegasse a 40%; chegou durante o lote dos livros XXVIII e XXIX (18 blocos). Os agentes em andamento foram interrompidos (B, C, D, E, F, G, I); o bloco N (D. 29.3) falhou de saída por negativa do classificador de permissões ao chamar o gateway do RBSA, sem produzir nada.
 - **Pendentes do livro XXVIII e XXIX (a refazer):** D. 28.2, 28.3, 28.4, 28.5, 28.6 (parte 1; a parte 2, leis 31-48, está pronta em `trabalho/sb28H/`), 28.7, 28.8 e D. 29.3. Os arquivos `la/d28-02..08.md` e `la/d29-03.md` estão gerados e não conferidos; `pt/d28-03.md`, `pt/d28-04.md`, `pt/d28-07.md` e `pt/d28-08.md` existem na pasta mas vêm de agentes interrompidos, sem cotejo nem validação: tratá-los como rascunho (não estão no commit).
 - Plano de blocos: `trabalho/blocos-b28.md` (letras B, C, D, E, F, G, I, N a refazer; H já feito, só montar com a parte 1 de 28.6).
