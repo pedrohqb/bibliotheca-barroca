@@ -69,3 +69,14 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
   - Índice alemão (`de-indice.json`) começa alguns parágrafos depois do início em vários títulos (D. 17.1, 17.2, 18.1, 19.1); índice do Hulot sem D. 16.3.
 
 **Próximo passo:** D. 20.1 em diante (`python3 tools/digesto.py situacao`), e revisão independente a partir do livro VIII.
+
+## 2026-12-01 — livro XX (Sonnet)
+
+- Retomada só com Sonnet (subagentes `model: sonnet`, pelo roteiro `docs/brief-digesto-titulo.md`, com as lições do teste `testes/digesto-sonnet-2026-12`). Publicados D. 20.1 a 20.6 (livro XX completo): 212 trechos, `validar` sem erro, `build` ok. Total: 139 de 432 títulos.
+- Pontos de uniformidade: *res publica* "cidade" (D. 20.1.11, 20.4.8) e "o Estado" como credor (D. 20.6); *merces* "mercadorias" em D. 20.1.34 (nota); *actio Serviana* "ação Serviana", *actio hypothecaria* "ação hipotecária", *actio Publiciana* "ação Publiciana"; *statuliber* "estatulíbero"; *anticrese* para ἀντίχρησις.
+- D. 20.6.11: pr. e § 1 reunidos num só trecho (`@s45`), porque a impressão de 1889 não abre § 1; a referência tradicional 20.6.11.1 muda.
+- Marcas `@p` de início de lei agora presentes nos títulos novos (os anteriores não as têm).
+- Cotejo do Vignali parcial em D. 20.3, D. 20.4 (fora das leis 9, 16, 20, 21) e nas leis 10-11 de D. 20.6; OCR muito sujo.
+- Pendências: reler os trechos difíceis do livro XX contra o latim; revisão independente a partir do livro VIII; ponto de controle do livro XX aguarda o Pedro.
+
+**Próximo passo:** D. 21.1 (`python3 tools/digesto.py situacao`), depois do OK do Pedro ao livro XX.
