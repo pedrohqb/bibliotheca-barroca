@@ -1,0 +1,27 @@
+{
+  "id": "noris-historia-pelagiana",
+  "autor": "Henricus Norisius",
+  "autor_pt": "Henrique Noris",
+  "titulo": "Historia Pelagiana",
+  "titulo_pt": "História pelagiana",
+  "descricao": "A história da heresia pelagiana e semipelagiana e a defesa de Agostinho contra os seus críticos modernos, pelo agostiniano de Verona que seria cardeal. Acusada de jansenismo, foi aprovada em Roma e nunca condenada: Bento XIV, em 1748, mandou a Inquisição espanhola tirá-la do seu Índice. O volume traz ainda as Vindiciae Augustinianae e a dissertação sobre o V Concílio Ecumênico.",
+  "referencia": "pagina",
+  "edicao_base": {
+    "titulo": "Historia Pelagiana et dissertatio de Synodo V. oecumenica, in qua Origenis ac Theodori Mopsuesteni Pelagiani erroris auctorum iusta damnatio exponitur, et Aquileiense schisma describitur",
+    "local": "Patavii",
+    "local_pt": "Pádua",
+    "impressor": "",
+    "ano": 1708,
+    "exemplar": "Erzbischöfliche Akademische Bibliothek Paderborn, digitalizado pela Universitätsbibliothek Paderborn",
+    "urn": "urn:nbn:de:hbz:466:1-72486",
+    "nota": "Conferência com a primeira edição (Pádua, Frambotti, 1673), revista por comissão romana: Bayerische Staatsbibliothek, urn:nbn:de:bvb:12-bsb11684832-9"
+  },
+  "idiomas": {
+    "la": "Latim (transcrição normalizada)",
+    "pt": "Português"
+  },
+  "licenca": {
+    "transcricao": "CC BY-NC-ND 4.0",
+    "traducao": "CC BY-NC-ND 4.0"
+  }
+}
