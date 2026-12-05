@@ -159,3 +159,14 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana: 62% antes do lote, 63% depois (renova 2026-12-06 02:00 UTC).
 
 **Próximo passo:** livros XXXV e XXXVI (blocos AA a AF de `trabalho/blocos-b33.md` e os do livro XXXV, já planejados), depois XXXVII em diante.
+
+## 2026-12-05 — livros XXXV e XXXVI (Sonnet, 16 blocos em paralelo)
+
+- Publicados D. 35.1 a 35.3 e D. 36.1 a 36.4 (livros XXXV e XXXVI completos): 7 títulos; `validar` sem erro, `build` ok. Total publicado: 227 de 432 títulos.
+- Método: igual ao dos lotes anteriores; blocos em `trabalho/blocos-b35.md` (A a P feitas). D. 35.1 em 3 partes, D. 35.2 em 4, D. 36.1 em 5.
+- Uniformizado: "Vignali (1857" em todos os `processo` (alguns agentes escreveram 1858; corrigidos em D. 34.4 e 36.3); "Hulot (1805)" do tomo V em diante.
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" em quase todos os títulos; García del Corral "em parte" em D. 36.1; D. 36.1.84-85 e D. 36.4.16-17 (leis sem texto nas traduções de apoio, que terminam antes) sem cotejo nenhum.
+- Itens a conferir numa eventual revisão: nota de D. 35.2.96 (cálculo de "oitenta" feito pelo agente), nota sobre "divinos irmãos" em D. 35.3, identificação de Cláudio com Trifonino, e a idade da puberdade em D. 34.1 (conhecimento geral, não das fontes).
+- Cota da semana (plano Ultra): 63% antes do lote.
+
+**Próximo passo:** livros XXXVII em diante (D. 37.1 em diante; plano a gerar com `trabalho/planejar.py <tag> 37 38 ...`). Restam 205 títulos.
