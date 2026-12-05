@@ -137,3 +137,14 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana: 33% antes do livro XXIII, 36% depois dos livros XXIII-XXIV, 37% depois dos XXV-XXVII, 40% ao fim do lote XXVIII-XXIX (renova em 2026-12-06 02:00 UTC).
 
 **Próximo passo:** refazer D. 28.2 a 28.8 (menos a parte 2 de 28.6) e D. 29.3, depois D. 30 em diante (livros XXX a XXXII são três títulos únicos de 13 a 16 mil palavras cada, a repartir em blocos).
+
+## 2026-12-05 — livros XXVIII a XXXII completos (Sonnet, 22 blocos em paralelo)
+
+- Retomada a pedido do Pedro ("vamos terminar o Digesto"). Publicados D. 28.2 a 28.8, D. 29.3 e os títulos únicos D. 30, 31 e 32: com os da sessão anterior, livros XXVIII a XXXII completos. 11 títulos, 1.540 trechos novos; `validar` sem erro, `build` ok. Total: 205 de 432 títulos.
+- Método: igual ao dos lotes anteriores (blocos repartidos por leis, vocabulários em `trabalho/vocabulario-b25.md`, `-b28.md` e `-b30.md`, agentes Sonnet em paralelo, montagem pelo coordenador). D. 30 em 5 partes, D. 31 em 4, D. 32 em 5, D. 28.5 em 3, D. 28.6 em 2. Limite de 20 agentes simultâneos; dois blocos esperaram vaga.
+- Voltaram para completar cotejo: D. 31.4 (nenhum), D. 32.39-52 (espanhol, Scott, Otto).
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" em quase todos os títulos (OCR sujo; `it-indice.json` errado: achar o título pelo gateway no volume `vignali-OE_7eucfV0UC.txt` para livros 28-32); Scott "em parte" em D. 30 (arquivo de apoio sem as leis 109-112); D. 29.3 sem Scott (arquivo `scott-txt/livro-29.txt` começa no Título VI; o Scott dos livros 26-29 está em `livro-26.txt`).
+- Títulos uniformizados: D. 30, 31 e 32 "Dos legados e dos fideicomissos".
+- Cota da semana (plano Ultra): 55% no início do lote, 60% no fim (renova 2026-12-06 02:00 UTC).
+
+**Próximo passo:** livros XXXIII e XXXIV (16 blocos em produção; plano em `trabalho/blocos-b33.md`), depois XXXV e XXXVI (blocos AA..AF de `blocos-b33.md`).
