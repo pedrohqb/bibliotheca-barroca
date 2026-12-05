@@ -170,3 +170,15 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana (plano Ultra): 63% antes do lote.
 
 **Próximo passo:** livros XXXVII em diante (D. 37.1 em diante; plano a gerar com `trabalho/planejar.py <tag> 37 38 ...`). Restam 205 títulos.
+
+## 2026-12-05 — livros XXXVII e XXXVIII (Sonnet, 17 blocos em paralelo)
+
+- Publicados D. 37.1 a 37.15 e D. 38.1 a 38.17 (livros XXXVII e XXXVIII completos): 32 títulos; `validar` sem erro, `build` ok. Total publicado: 259 de 432 títulos.
+- Método: igual ao dos lotes anteriores; blocos em `trabalho/blocos-b37.md` (A a Q). D. 37.4 em 2 partes, D. 38.2 em 2. `planejar.py` corrigido (lei final longa gerava parte vazia em D. 38.10).
+- **García del Corral:** o tomo III (livros 37-38) tem folha de rosto de 1897; `processo` desses títulos usa "(1897)". Os títulos anteriores usam 1889 para todo o García del Corral: conferir o tomo e o ano de cada livro numa revisão (provavelmente 1889 só vale para o tomo I).
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" na maioria; García del Corral "em parte" em D. 38.15 e 38.16 (e leitura fraca nas leis 11-25 de D. 37.5). Em alguns títulos o `apoio de` (Otto) e o `apoio it` apontam o título errado: achar pelo gateway no volume.
+- **D. 38.10 (graus de parentesco):** os quadros (*stemmata*) impressos nas pp. 581-584 foram omitidos no latim e na tradução, com nota; o lugar de cada um é o "assim:" que o precede (@s46 a @s48). O § 18 fica dentro de @s48.
+- `colunas` dos títulos do catálogo estão deslocadas em vários casos (corrigidas no cabeçalho de cada título; `catalogo.json` não foi tocado).
+- Cota da semana: 66% antes do lote, 69% depois (renova 2026-12-06 02:00 UTC).
+
+**Próximo passo:** livros XXXIX em diante (D. 39.1 em diante; `trabalho/planejar.py <tag> 39 40 ...`). Restam 173 títulos.
