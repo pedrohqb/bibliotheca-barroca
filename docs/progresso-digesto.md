@@ -148,3 +148,14 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana (plano Ultra): 55% no início do lote, 60% no fim (renova 2026-12-06 02:00 UTC).
 
 **Próximo passo:** livros XXXIII e XXXIV (16 blocos em produção; plano em `trabalho/blocos-b33.md`), depois XXXV e XXXVI (blocos AA..AF de `blocos-b33.md`).
+
+## 2026-12-05 — livros XXXIII e XXXIV (Sonnet, 16 blocos em paralelo)
+
+- Publicados D. 33.1 a 33.10 e D. 34.1 a 34.9 (livros XXXIII e XXXIV completos): 19 títulos; `validar` sem erro, `build` ok. Total publicado: 220 de 432 títulos.
+- Método: igual ao dos lotes anteriores (`trabalho/planejar.py` e `trabalho/montar.py` para repartir e montar; vocabulários `vocabulario-b25.md`, `-b28.md`, `-b30.md`; blocos em `trabalho/blocos-b33.md`, letras A a P feitas; AA a AF e Q a Z ainda por fazer). D. 33.7 em 2 partes, D. 34.2 em 2, D. 34.3 em 2.
+- Hulot do tomo V (D. 34 em diante) é de 1805 (tomos I: 1803; II-IV: 1804; V-VII: 1805); no `processo` dos títulos dos livros XXXIV em diante use "Hulot (1805)".
+- **Cotejo parcial, declarado no `processo`:** Vignali "em parte" em quase todos os títulos (OCR sujo; `it-indice.json` errado: achar o título pelo gateway no volume `vignali-OE_7eucfV0UC.txt`, ordinais ~6400 a 7300 para D. 33 e ~8400 a 9000 para D. 34). Scott: o arquivo de apoio não cobre algumas leis (D. 34.1 lei 23; D. 33.7 parte); o texto está em `scott-txt/livro-26.txt` e semelhantes.
+- Formas: "provisões" (*penus*), "equipamento" (*instrumentum*), "revogação" (*ademptio*), "juros" (*usurae*), *possessio* "propriedade" quando for imóvel comprado (nota; glossário fixa "posse"), "padaria" (*pistrinum*), "mobília" (*supellex*).
+- Cota da semana: 62% antes do lote, 63% depois (renova 2026-12-06 02:00 UTC).
+
+**Próximo passo:** livros XXXV e XXXVI (blocos AA a AF de `trabalho/blocos-b33.md` e os do livro XXXV, já planejados), depois XXXVII em diante.
