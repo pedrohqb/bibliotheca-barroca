@@ -1,0 +1,1172 @@
+{
+ "nota": "Capítulos na ordem de produção (docs/plano-noris.md). Volume único (Pádua, 1708; tomo \"I\" só para as ferramentas). O capítulo é cada seção da estrutura de Paderborn (uma por PDF): nos capítulos divididos em §§ (Vindiciae, caps. 3 a 5; Dissertatio, cap. 9), cada § é um capítulo, e o texto do capítulo antes do § 1 entra no § 1. Ids da Vindiciae em sequência (va-01 = cap. 1 … va-38 = cap. ultimum; o campo capitulo dá cap. e §); Dissertatio, cap. 9: ds-09a a ds-09f (§§ 1-6); Appendix da Dissertatio: dsa-01 a 04. 00 é a Praefatio da parte; pre-* são os paratextos do volume (dedicatória ao cardeal Francisco Maria de Médici, vida do autor, epigrama de Próspero). Índices, folhas de rosto, errata e a gravura não entram. As três partes têm paginação própria: colunas = páginas impressas da parte (lidas nos marcadores Seite n; nos §§ sem marcador, interpoladas), f = folhas preliminares sem paginação. paginas = páginas do PDF do volume, do início da seção ao início da seguinte. Títulos da estrutura da biblioteca, normalizados (ae, oe, sem acentos); acertam-se na transcrição.",
+ "volumes": {
+  "I": {
+   "pdf": "~/bibliotheca-fontes/noris-historia-pelagiana/volume.pdf",
+   "urn": "urn:nbn:de:hbz:466:1-72486",
+   "scan": "https://nbn-resolving.org/urn:nbn:de:hbz:466:1-72486"
+  }
+ },
+ "capitulos": [
+  {
+   "id": "va-00",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Praefatio",
+   "titulo": "Praefatio",
+   "colunas": "f",
+   "paginas": "320-324",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7032318"
+  },
+  {
+   "id": "va-01",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 1",
+   "titulo": "Refelluntur argumenta, quibus nonnulli contendunt, doctrinam Sancti Augustini de praedestinatione, & gratia esse difficilem, & obscuram. Sanctissima Clementis X. Pont. Opt. Max. pro Sancto Doctore sententia.",
+   "colunas": "1-6",
+   "paginas": "324-329",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064649"
+  },
+  {
+   "id": "va-02",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 2",
+   "titulo": "Recentiores accusant eandem Sancti Augustini doctrinam antilogiae. Rejiciuntur.",
+   "colunas": "6-8",
+   "paginas": "329-331",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064650"
+  },
+  {
+   "id": "va-03",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 1",
+   "titulo": "Recentiores Sancti Augustini doctrinam conta Pelagianos excessus insimulant. — Quid nomine excessus Recentiores intelligant inquiritur. Sanctorum Thomae, ac Bonaventurae testimonia eidem non suffragari. Excessus perperam Augustino objici.",
+   "colunas": "8-12",
+   "paginas": "331-335",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064652"
+  },
+  {
+   "id": "va-04",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 2",
+   "titulo": "An Sanctus Augustinus excesserit scribens, concupiscentiam rationi contrariam esse malam, & defectum naturae humanae ex peccato originali ortum, neutiquam vero bonum naturale illius.",
+   "colunas": "12-18",
+   "paginas": "335-341",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064656"
+  },
+  {
+   "id": "va-05",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 3",
+   "titulo": "Utrum Sanctus Augustinus excesserit, deducens peccati originalis reatum ex innumeris humanae vitae miseriis. Insigne Divi Thomae pro Augustiniana sententia testimonium.",
+   "colunas": "18-20",
+   "paginas": "341-343",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064657"
+  },
+  {
+   "id": "va-06",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 4",
+   "titulo": "An Sanctus Augustinus disputans de virtutibus infidelium excesserit.",
+   "colunas": "20-24",
+   "paginas": "343-347",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064659"
+  },
+  {
+   "id": "va-07",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 5",
+   "titulo": "An Sanctus Augustinus asserens, parvulos puniri mitissima poena sensus in inferis per excessum locutus sit.",
+   "colunas": "24-41",
+   "paginas": "347-365",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064661"
+  },
+  {
+   "id": "va-08",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 6",
+   "titulo": "An Augustinus differens de lege veteri contra Pelagianos excesserit.",
+   "colunas": "41-45",
+   "paginas": "365-369",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064663"
+  },
+  {
+   "id": "va-09",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 7",
+   "titulo": "An sententia Sancti Augustini de praedestinatione ad gloriam ante omnem meritorum praevisionem sit per excessum prolata.",
+   "colunas": "45-46",
+   "paginas": "369-370",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064665"
+  },
+  {
+   "id": "va-10",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 3, § 8",
+   "titulo": "An Sanctus Augustinus excesserit, docens copulam conjugalem solius voluptatis gratia esse peccatum veniale.",
+   "colunas": "46-47",
+   "paginas": "370-371",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064667"
+  },
+  {
+   "id": "va-11",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 1",
+   "titulo": "Recentiores Sancto Augustino plures errores perperam objiciunt. — An Sanctus Augustinus erraverit, putans animas rationales,, & Angelos esse corporeos.",
+   "colunas": "47-48",
+   "paginas": "371-372",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064670"
+  },
+  {
+   "id": "va-12",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 2",
+   "titulo": "An Sanctus Doctor asseruerit Solem, & astra esse animata.",
+   "colunas": "48-50",
+   "paginas": "372-374",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064674"
+  },
+  {
+   "id": "va-13",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 3",
+   "titulo": "Augustinus de origine animae dubitans perperam erroris arguitur. Ostenditur, Sanctos Patres ea in dubitatione Augustino per plura saecula adbaesisse.",
+   "colunas": "50-54",
+   "paginas": "374-378",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064676"
+  },
+  {
+   "id": "va-14",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 4",
+   "titulo": "An fuerit sententia Sancti Augustini, pueros baptizatos sine reali Eucharistiae sumptione non posse salvari.",
+   "colunas": "54-56",
+   "paginas": "378-380",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064678"
+  },
+  {
+   "id": "va-15",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 5",
+   "titulo": "Non errasse Sanctum Doctorem exponentem illud Apostoli Rom. 14. Omne, quod non est ex fide, peccatum est. Ecclesia Catholica, Romani Pontifices, ac Patres Sancti Augustini interpretationem apporbant.",
+   "colunas": "56-58",
+   "paginas": "380-382",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064680"
+  },
+  {
+   "id": "va-16",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 6",
+   "titulo": "Sanctus Augustinus nunquam censuit, cogitationes morosas esse dumtaxat peccatum veniale, ut Recentiores eidem falso imponunt.",
+   "colunas": "58-59",
+   "paginas": "382-383",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064687"
+  },
+  {
+   "id": "va-17",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 7",
+   "titulo": "An Augustinus putaverit, baptismum datum sine intentione esse validum.",
+   "colunas": "59-61",
+   "paginas": "383-385",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064689"
+  },
+  {
+   "id": "va-18",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 8",
+   "titulo": "Utrum Augustinus dixerit, tellurem non esse rotundam, nullosque dari Antipodas.",
+   "colunas": "61-62",
+   "paginas": "385-386",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064691"
+  },
+  {
+   "id": "va-19",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 9",
+   "titulo": "An sententia Sancti Augustini de simultanea rerum creatione sit erronea.",
+   "colunas": "62-63",
+   "paginas": "386-387",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064693"
+  },
+  {
+   "id": "va-20",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 10",
+   "titulo": "Sanctus Augustinus non erravit asserendo, peccatum originale esse causam reprobationis.",
+   "colunas": "63-68",
+   "paginas": "387-392",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064695"
+  },
+  {
+   "id": "va-21",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 11",
+   "titulo": "An erraverit Augustinus docens, occisionem grassatoris mortem intentantis non esse licitam.",
+   "colunas": "68-72",
+   "paginas": "392-396",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064697"
+  },
+  {
+   "id": "va-22",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 4, § 12",
+   "titulo": "Sanctus Augustinus in libris Retractationum nihil abs se de divina gratia assertum in libris contra Pelagianos scriptis expunxit.",
+   "colunas": "72",
+   "paginas": "396",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064699"
+  },
+  {
+   "id": "va-23",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 1",
+   "titulo": "Recentiores XXXV. Doctorum testimonia, nempe Pontificum, Cardinalium, Episcoporum, aliorumque contra Sanctum Augustinum producunt, quorum fides expenditur. — Baronii, ac Sadoleti testimonia expena. Ludovici Donii pro Sadoleto contra Sanctum Augustinum dicta refelluntur.",
+   "colunas": "72-76",
+   "paginas": "396-400",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064701"
+  },
+  {
+   "id": "va-24",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 2",
+   "titulo": "Sancti Bonaventurae, & Cajetani dicta examinantur.",
+   "colunas": "76",
+   "paginas": "400",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064706"
+  },
+  {
+   "id": "va-25",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 3",
+   "titulo": "Cardinales Perronius, Valerius, ac Sanctus Carolus Borromaeus minus recte contra Sanctum Augustinum adducti.",
+   "colunas": "76-77",
+   "paginas": "400-401",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064704"
+  },
+  {
+   "id": "va-26",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 4",
+   "titulo": "Falli eos, qui Sanctum Augustinum interdum iniquiorem libero arbitrio fuisse calumniantur.",
+   "colunas": "77-78",
+   "paginas": "401-402",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064708"
+  },
+  {
+   "id": "va-27",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 5",
+   "titulo": "Falli item eos, qui dicunt, Sanctum Augustinum contra Arium disputantem ad Sabellium, & contra Sabellium ad Arium declinasse.",
+   "colunas": "78-79",
+   "paginas": "402-403",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064710"
+  },
+  {
+   "id": "va-28",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 6",
+   "titulo": "Expenduntur illorum testimonia, qui S. Augustinum novitatis accusant.",
+   "colunas": "79-80",
+   "paginas": "403-404",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064726"
+  },
+  {
+   "id": "va-29",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 7",
+   "titulo": "Testimonia Driedonis, Taperi, Medinae, & Vallosilli, contra Sanctum Augustinum producta falsata esse, nec fideliter recensita.",
+   "colunas": "80-81",
+   "paginas": "404-405",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064728"
+  },
+  {
+   "id": "va-30",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 8",
+   "titulo": "Viguerii, Soti, Fabri, Horantii testimonia discussa.",
+   "colunas": "81-82",
+   "paginas": "405-406",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064729"
+  },
+  {
+   "id": "va-31",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 9",
+   "titulo": "Joannis a Bononia, Arborei, Aragonii, Pennoti, Estii, Vegae, & Tostati testimonia examinata.",
+   "colunas": "82-84",
+   "paginas": "406-408",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064731"
+  },
+  {
+   "id": "va-32",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 10",
+   "titulo": "Dominici Bannez testimonium altius contra Augustinum exaggeratum discutitur.",
+   "colunas": "84-88",
+   "paginas": "408-412",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064733"
+  },
+  {
+   "id": "va-33",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 11",
+   "titulo": "Sanctus Bernardus perperam contra Augustinum ab Annato adductus.",
+   "colunas": "88-89",
+   "paginas": "412-413",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064740"
+  },
+  {
+   "id": "va-34",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 5, § 12",
+   "titulo": "Sanctum Augustinum contra Augustinum poducunt.",
+   "colunas": "89-91",
+   "paginas": "413-415",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064742"
+  },
+  {
+   "id": "va-35",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 6",
+   "titulo": "Elogia a Summis Pontificibus, Augustinianae doctrinae contra Pelagianos delata a sinistris Recentiorum interpretationibus vindicantur.",
+   "colunas": "91-98",
+   "paginas": "415-422",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064744"
+  },
+  {
+   "id": "va-36",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 7",
+   "titulo": "Augustinianae doctrinae contra Pelagianos per Sedem Apostolicam approbatio a Recentiorum pravis interpretamentis defenditur.",
+   "colunas": "98-103",
+   "paginas": "422-427",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064746"
+  },
+  {
+   "id": "va-37",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. 8",
+   "titulo": "Recentiores ex Epistola Sancti Coelestini Papae Divi Augustini auctoritatem limitant. Refelluntur.",
+   "colunas": "103-109",
+   "paginas": "427-433",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064749"
+  },
+  {
+   "id": "va-38",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. ultimum",
+   "titulo": "Centum ac triginta quinque Recentiorum contra Divum Augustinum convicia, dicteria, ac censurae ab eodem Sancto Doctore, & Sanctis Patribus repulsae.",
+   "colunas": "109-110",
+   "paginas": "433-434",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064759"
+  },
+  {
+   "id": "va-39",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. ultimum (continuatio)",
+   "titulo": "Censores. Sanctus Augustinus.",
+   "colunas": "110-137",
+   "paginas": "434-461",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064761"
+  },
+  {
+   "id": "va-40",
+   "tomo": "I",
+   "livro": "Vindiciae Augustinianae",
+   "capitulo": "Cap. ultimum (continuatio)",
+   "titulo": "S.P.N. Augustinus.",
+   "colunas": "137-139",
+   "paginas": "461-463",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7064763"
+  },
+  {
+   "id": "hp1-00",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Praefatio",
+   "titulo": "Praefatio ad Historiam Pelagianam",
+   "colunas": "f",
+   "paginas": "26-28",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7037362"
+  },
+  {
+   "id": "hp1-01",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 1",
+   "titulo": "Origines Pelagianae Sectae Princeps.",
+   "colunas": "1-4",
+   "paginas": "28-31",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038040"
+  },
+  {
+   "id": "hp1-02",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 2",
+   "titulo": "Rufinus Aquilejensis Origenista primus in Occidente Pelagianorum errores docet. Pelagius, ac Caelestus ejusdem in urbe discipuli. Origenes a Theophilo Alexandriae damnatur. Hieronymus, ac Rufinus mutuis se scriptis lacerant. Anastasius Papa cum Origene Rufinum damnat. Pelagius Rufini opera Romae in insignium Virorum clientelam irrepit.",
+   "colunas": "4-11",
+   "paginas": "31-38",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038047"
+  },
+  {
+   "id": "hp1-03",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 3",
+   "titulo": "Pelagii patria, professio Monastica, & doctrina. Scribit Romae commentarios in Epistolas Pauli. Coelestius Eunuchus Pelagii Acbates. Rufini in Sicilia obitus. Palinodia ejusdem ex codice Vaticano nunc primum recitatur.",
+   "colunas": "11-15",
+   "paginas": "38-42",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038115"
+  },
+  {
+   "id": "hp1-04",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 4",
+   "titulo": "Coelestius in Synodo Carthaginensi ab Aurelio Primate damnatus Ephesum pergens Presbyter consecratur. Pelagius ab Augustino, & Hieronymo scriptis confutatur. Theophilus Alexandrinus moritur.",
+   "colunas": "15-18",
+   "paginas": "42-45",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038126"
+  },
+  {
+   "id": "hp1-05",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 5",
+   "titulo": "Sanctus Flavius Marcellinus Donatistarum, ac Pelagianorum hostis occiditur. Dies martyris ejusdem statuitur.Insigne de illo elogium. Augustinus Carthagine publice e suggestu in Pelagianos declamat. Pelagius ad Augustinum, & Demetriadem Virginem scribit.",
+   "colunas": "18-21",
+   "paginas": "45-48",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038185"
+  },
+  {
+   "id": "hp1-06",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 6",
+   "titulo": "Liber Pelagii ab ejusdem discipulis proditur, & ab Augustino impugnatur. Sanctus Doctor Coelestii sophismata dissolvit. Paulus Orosius ex Hispania ad Augustinum venit, inde in Asiam ad Hiernonymum pergit.",
+   "colunas": "21-23",
+   "paginas": "48-50",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038319"
+  },
+  {
+   "id": "hp1-07",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 7",
+   "titulo": "Hieronymus libros Dialogorum contra Pelagium scribit. Haereticus Hierosolymnis a Joanne Episcopo examinatur. Iansenii ballucinatio notata. Orosii apologia de libertate arbitrii defenditur.",
+   "colunas": "23-25",
+   "paginas": "50-52",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038324"
+  },
+  {
+   "id": "hp1-08",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 8",
+   "titulo": "Pelagius in Synodo Diospolitana subdole absolutionem suffuratus in Hiernoymum scriptis, atque injuriis debacchatur.",
+   "colunas": "25-27",
+   "paginas": "52-54",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7038334"
+  },
+  {
+   "id": "hp1-09",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 9",
+   "titulo": "Theodorus Episcopus Mopsuestiae pro Pelagio contra Hieronimy dialogus scribit. Ejusdem librorum fragmenta contra Augustinum pro originalis peccato eliminando ex Codice MS. Vaticano referuntur.",
+   "colunas": "27-33",
+   "paginas": "54-60",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039862"
+  },
+  {
+   "id": "hp1-10",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 10",
+   "titulo": "Synodus Caribaginensis, & Milevitanae contra Pelagium, ac Coelestium celebrantur. De Milevitanis canonibus contra Pelagianos aliorum sententiae expenduntur.",
+   "colunas": "33-35",
+   "paginas": "60-62",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039864"
+  },
+  {
+   "id": "hp1-11",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 11",
+   "titulo": "Sanctus Innocentius Papa Pelagianos damnat, paulo post obit, ejusdem mortis tempus aliud a vulgari chronologia probatum. Augustinus contra Pelagii sectatores ad Paulinum scribit.",
+   "colunas": "35-38",
+   "paginas": "62-65",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039866"
+  },
+  {
+   "id": "hp1-12",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 12",
+   "titulo": "Pelagiani Zosimo Papae imponere conantur. De Erote, & Lazaro Pelagii accusatoribus nonnulla adnotantur, ac Fl. Dextri Chronicon redarguitur.",
+   "colunas": "38-41",
+   "paginas": "65-68",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039868"
+  },
+  {
+   "id": "hp1-13",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 13",
+   "titulo": "Pelagianorum dolis per Africanos Patres detectis Zosimus illos damnat. Synodi Africanae canones contra eosdem recitantur. Honorius Imperator Pelagium, & Coelestium proscribit. Praefecti Praetorio edicti promulgatores ex Codice Theodosiano probantur, ac Salmasii de eisdem error castigatur.",
+   "colunas": "41-46",
+   "paginas": "68-73",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039870"
+  },
+  {
+   "id": "hp1-14",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 14",
+   "titulo": "Recitata Pelagianorum damnatio rejectis aliorum Scriptorum sententiis illustratur. Ex Commonitorio Marii Mercatoris ad Theodosium Augustum nonnulla scitu digna adnotantur.",
+   "colunas": "46-48",
+   "paginas": "73-75",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039872"
+  },
+  {
+   "id": "hp1-15",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 15",
+   "titulo": "Augustinus missis Hierosolymam libris Pelagii infidias detegit. Pergit jubente Zosimo in Mauritaniam. Disputat Caesareae cum Emerito Donatistarum Episcopo. Hipponem reversus Romam ad Sixtum contra Pelagianos, dein ad Valerium comitem contra eosdem scribit.",
+   "colunas": "48-50",
+   "paginas": "75-77",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039874"
+  },
+  {
+   "id": "hp1-16",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 16",
+   "titulo": "Moritur Zosimus, inde schisma inter Eulalium, & Bonifacium conflatur. Placidia soror Honorii ad Augustinum scribit. Quid de schismate Pelagiani publicarent. De legatione Alipii ad Imperatorem contra Pelagianos Baronii, Jansenii, ac Scriptorum Augustinensium chronologia non probata. Edictum Honorii contra Pelagii, ac Coelestii defensores, itemque literae Aurelii Primatis Carthaginensis contra eosdem.",
+   "colunas": "50-52",
+   "paginas": "77-79",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039876"
+  },
+  {
+   "id": "hp1-17",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 17",
+   "titulo": "Cogitur Synodus Africana, ac de appellationibus transmarinis agitur. Recitatur codex Conciliorum Africae, & canones contra Pelagianos statuti in eadem Synodo leguntur. Marius Mercator Pelagianorum hostis ac Sancti Doctoris Hipponensis amicus laudatur. Bucherii metachronismus castigatur. Sanctus Augustinus a M. Antonii de Dominis calumnia in causa de appellationibus vindicatur.",
+   "colunas": "52-57",
+   "paginas": "79-84",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039878"
+  },
+  {
+   "id": "hp1-18",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 18",
+   "titulo": "Julianus Episcopus Eclanensis novus Pelagianus. Ejusdem Patria, Parentes, Nuptiae, Episcopatus, Haeresis exponuntur.",
+   "colunas": "57-60",
+   "paginas": "84-87",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039880"
+  },
+  {
+   "id": "hp1-19",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 19",
+   "titulo": "De Anniano Pelagiano Baronii, Vossii, ac Jansenii divinationes. Sigeberti, itemque Haberti de eodem dicta corriguntur. Sanctus Eusebius Cremonensis Pelagianos insequitur. Moritur D. Hieronymus. Vincentius Victor ab Augustino impugnatur. Fastidius Episcopus in Britannia Pelagianizat.",
+   "colunas": "60-63",
+   "paginas": "87-90",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039882"
+  },
+  {
+   "id": "hp1-20",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 20",
+   "titulo": "Constantius Imperator Pelagianos Roma exturbat. Annus imperii ejusdem contra vulgarem sententiam ex codice Theodosiano, & Olympiodoro demonstratur. Rufus Thessalonicensis, & Atticus Constantinopolitanus a Pelagianis frustra tentati. Ea occasione quaedam de Vicariatu Thessalonicensi adnotantur. Justiniani Novella castigatur. Vicariatus Corinthiorum a Morino, & Halliero assertus improbatur.",
+   "colunas": "63-68",
+   "paginas": "90-95",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039884"
+  },
+  {
+   "id": "hp1-21",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 21",
+   "titulo": "Alipius in Italiam venit, idemque in Africam revertens Juliani scripta ad Augustinum defert: Eadem Sanctus Doctor pluribus libris statim impugnat.",
+   "colunas": "68-70",
+   "paginas": "95-97",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039886"
+  },
+  {
+   "id": "hp1-22",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 22",
+   "titulo": "Moritur Honorius Imperator, ac postea Bonifacius Papa. Pelagiani a Coelestino ex Italia ejecti. Julianus cum collegis in Ciliciam ad Theodorum Mopsuestenum navigans eodem Magistro octo contra Sanctum Augustinum libros ibidem conscribit.",
+   "colunas": "70-72",
+   "paginas": "97-99",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039888"
+  },
+  {
+   "id": "hp1-23",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 23",
+   "titulo": "Monachi Adrumetini in Africa de gratia, & libero arbitrio litigantes acceptis ab Augustino libris in concordiam revocantur. Fuerint-ne iidem Monachi Augustiniani instituti? De Monachatus apud Africam origine Holstenii sententia expenditur. Adrumetini Monasterii insigne privilegium refertur. Leporii Monachi per Augustinum conversio ea occasione hic recitatur.",
+   "colunas": "72-76",
+   "paginas": "99-103",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039890"
+  },
+  {
+   "id": "hp1-24",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber primus",
+   "capitulo": "Cap. 24",
+   "titulo": "Pelagiani Joanne Tyranno in Occidente imperante tumultuant. Valentinianus occiso Joanne legem in Pelagianos promulgat. Sanctus Augustinus libros Retractationum scribens eosdem Haereticos confutat, & novis Juliani libris respondet.",
+   "colunas": "76-81",
+   "paginas": "103-108",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039891"
+  },
+  {
+   "id": "hp2-01",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 1",
+   "titulo": "Cassianus apud Massiliam Semipelagianismi Auctor. De Cassiani patria Holstenii sententia laudata. Plura Guesnay de Cassiano dicta confutantur.",
+   "colunas": "81-85",
+   "paginas": "108-112",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042856"
+  },
+  {
+   "id": "hp2-02",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 2",
+   "titulo": "Lerinenses Monachi Cassiano contra Sanctum Augustinum adhaerent. De Hilario Episcopo Arelatensi id praesertim contra vulgarem sententiam evidenter ostenditur.",
+   "colunas": "85-87",
+   "paginas": "112-114",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042861"
+  },
+  {
+   "id": "hp2-03",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 3",
+   "titulo": "Lerinenses Monachi fuerint ne Augustiniani? Illorum initia ea occastione indagata, ac de variis Monasteriorum Galliae regulis usque ad Pontificatum Sancti Gregorii Magni plura adnotata. Agaunenses, itemque Iurenses in Gallia Monachos Augustinianos fuisse ex eorundem Regula demonstratur.",
+   "colunas": "87-94",
+   "paginas": "114-121",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042867"
+  },
+  {
+   "id": "hp2-04",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 4",
+   "titulo": "Theodori Patriarchae Antiocheni, ac Theodori Mopsuesteni obitus. De Theodori Synodo conra Pelagianos. Praylus Antistes Pelagium Hierosolyma exturbat. Nestorius novus Antistes Constantinopolitanus.",
+   "colunas": "94-96",
+   "paginas": "121-123",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042869"
+  },
+  {
+   "id": "hp2-05",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 5",
+   "titulo": "Semipelagiani ab Augustino, & Prospero confutati. Quam honorifice uterque de eisdem loquatur. Germanus Antisiodorensis, ac Lupus Trecensis a Synodo Gallicana in Britanniam contra Pelagianos delegantur.",
+   "colunas": "96-99",
+   "paginas": "123-126",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042871"
+  },
+  {
+   "id": "hp2-06",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 6",
+   "titulo": "Julianus, ac collegae Ex-Episcopi Pelagiani Theodosii Imperatoris, ac Cleri Constantinopolitani patrocinium implorant. Marius Mercator Commonitorium Principi, ac Clero contra eosdem offert. Idem Commonitorium ex codice Vaticano recitatur, ex quo tempus damnati apud Constantinopolim ab Attico Coelesti exactius traditur, ac pleraque alia scitu digna colliguntur.",
+   "colunas": "99-103",
+   "paginas": "126-130",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042920"
+  },
+  {
+   "id": "hp2-07",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 7",
+   "titulo": "Nestorius pro Juliano, ac collegis apud Coelestinum intercedens ab eodem Pontifice increpatur. Pelagiani Ex-episcopi a Theodosio Imperatore Constantinopoli expelluntur. Augustinus contra Julianum scribens moritur. De eodem elogium, atque epinicia.",
+   "colunas": "103-106",
+   "paginas": "130-133",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042932"
+  },
+  {
+   "id": "hp2-08",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 8",
+   "titulo": "Alipius Tagastenjis Numidiae Primas. Civilis, ac Ecclesiastica Provinciarum Africae divisio praemittitur, ubi de Arzugitana provincia nonnulla adnotantur. De Numidiae Primatum vivente Augustino successione Cardinalis Baronii sententia ab objectis a Christiano Lupo erroribus vindicatur. Scriptorum Augustinensium de Profuturo Episcopo narratio expenditur. De Primatiali Numidarum sede Salmasii opinio rejecta. Caroli a Sancto Paulo, ac Holstenii tabulae Numidiae suppletae. Gregorii Magni textus restituitur...",
+   "colunas": "106-115",
+   "paginas": "133-142",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042943"
+  },
+  {
+   "id": "hp2-09",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 9",
+   "titulo": "Pelagiam in Synodo Epbesina cum Nestorio damnati. Episcopos Schismaticos nullum canonem in favorem Pelagianorum statuisse monstratur.",
+   "colunas": "115-120",
+   "paginas": "142-147",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042969"
+  },
+  {
+   "id": "hp2-10",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 10",
+   "titulo": "Coelestinus Pontifex S. Augustini reprebensores compescit, ac Pelagianos damnat. Mors ejusdem. Cassianus a S. Prospero confutatur. Semipelagiani ab eodem descriptio.",
+   "colunas": "120-123",
+   "paginas": "147-150",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042973"
+  },
+  {
+   "id": "hp2-11",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 11",
+   "titulo": "Faustus Abbas Lerinensis, & Vincentius Monachus ambo Semipelagiani. De Vincentio Lerinense id pluribus contra vulgarem opinionem ostenditur.",
+   "colunas": "123-129",
+   "paginas": "150-156",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042977"
+  },
+  {
+   "id": "hp2-12",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 12",
+   "titulo": "De legatione Episcoporum Galliae ad Britannos, ac Synodo Rejensi Baronii sententiae expensae. Julianus a Sexto Papa repulsus. Annus mortis Cyrilli statuitur. Pelagiani a Leone Magno apud Venetos repressi, & a Germano ex Brtiannia expulsi. Mors Germani, ac Adonis de eodem historia confutata. De anno obitus Cassiani, aliaque de eodem Guesnay dicta rejecta.",
+   "colunas": "129-134",
+   "paginas": "156-161",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7042982"
+  },
+  {
+   "id": "hp2-13",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 13",
+   "titulo": "Eucherii Lugdunensis, & Hilarii Arelatensis mors. Prosper ab epistolis Leoni Papae. Celebratur Synodus Calchedonensis. Valentinianus Imperator occiditur. Juliani Pelagiani mors recitatur.",
+   "colunas": "134-137",
+   "paginas": "161-164",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045390"
+  },
+  {
+   "id": "hp2-14",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 14",
+   "titulo": "Faustus Rejorum Episcopus. Prosperi obitus, de cujus Episcopatu sententia profertur. Plures libri eidem falso adscripti. Joannis Flaminii errores notati.",
+   "colunas": "137-140",
+   "paginas": "164-167",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045392"
+  },
+  {
+   "id": "hp2-15",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 15",
+   "titulo": "Faustus Rejensis magni nominis Episcopus sub praetextu Praedestinatiani erroris ex decreto Synodi Arelatensis, ac Lugdunensis confutandi Sancti Augustini doctrinam impugnat. Ubi plura de Praedestinatianis, de epistola Fausti ad Lucidum, atque de utraque Synodo disquiruntur.",
+   "colunas": "140-149",
+   "paginas": "167-176",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045395"
+  },
+  {
+   "id": "hp2-16",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 16",
+   "titulo": "Gennadius Massiliensis Semipelagianus. Moritur Faustus Rejorum Episcopus, de quo aliorum judicia expenduntur.",
+   "colunas": "149-151",
+   "paginas": "176-178",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045403"
+  },
+  {
+   "id": "hp2-17",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 17",
+   "titulo": "Faustis Rejensis, atque Cassiani libri a Gelasio Papa in Romana Synodo damnati. Sancti Augustini nomen, ac doctrina contra Pelagianos ab eodem Pontifice defensa.",
+   "colunas": "151-153",
+   "paginas": "178-180",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045426"
+  },
+  {
+   "id": "hp2-18",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 18",
+   "titulo": "Joannes Maxentius, ac Scythae Monachi pro Sancto Augustino Constantinopoli contra Faustum insurgunt. Idem Faustus ab Africanis Episcopis, & ab Hormisda Papa reprobatur.",
+   "colunas": "153-157",
+   "paginas": "180-184",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045429"
+  },
+  {
+   "id": "hp2-19",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 19",
+   "titulo": "Vitalianus Consul Fausti hostis, ac Monachorum Scytharum Patronus occiditur. Hormisdas Papa Fausti libros rejicit. De Jo: Maxentio Usserii hallucinatio.",
+   "colunas": "157-160",
+   "paginas": "184-187",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045431"
+  },
+  {
+   "id": "hp2-20",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 20",
+   "titulo": "Maxentius, ac Monachi Scythae Sancti Augustini contra Faustum Rejensem defensores ab Eutychianae haereseos nota vindicati.",
+   "colunas": "160-162",
+   "paginas": "187-189",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045437"
+  },
+  {
+   "id": "hp2-21",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 21",
+   "titulo": "Faustus Rejensis septem libris a Sancto Fulgentio confutatur. Ejusdem libri tanquam haeretici ab Africanis Episcopis condemnantur. Vandalorum in Africa Regum chronologia exactus tradita.",
+   "colunas": "162-166",
+   "paginas": "189-193",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045448"
+  },
+  {
+   "id": "hp2-22",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 22",
+   "titulo": "Sanctus Caesarius Arelatensis Faustum scriptis impugnat. Aliorum de Caesario Chronologiae rejectae.",
+   "colunas": "166-167",
+   "paginas": "193-194",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045456"
+  },
+  {
+   "id": "hp2-23",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 23",
+   "titulo": "Felix IV. Arausicana Synodus, & Bonifacius II. Semipelagianos damnant. Annus Syynodi, & utriusque Pontificis statuitur.",
+   "colunas": "167-171",
+   "paginas": "194-198",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045462"
+  },
+  {
+   "id": "hp2-24",
+   "tomo": "I",
+   "livro": "Historia Pelagiana, liber secundus",
+   "capitulo": "Cap. 24",
+   "titulo": "Mors Fulgentii, ac Caesarii, & utriusque comparatio.",
+   "colunas": "171-173",
+   "paginas": "198-200",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045465"
+  },
+  {
+   "id": "ds-00",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Praefatio",
+   "titulo": "Praefatio. Occasio, atque argumentum universi operis.",
+   "colunas": "f",
+   "paginas": "212-214",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7032204"
+  },
+  {
+   "id": "ds-01",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 1",
+   "titulo": "Novi in Palaestina Origines defensores. Justinianus imperator Originem damnari curat a Vigilio, aliisque Patriarchis. Quo tempore ista contigerint, curiosius indagatur.",
+   "colunas": "3-7",
+   "paginas": "214-218",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045777"
+  },
+  {
+   "id": "ds-02",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 2",
+   "titulo": "Justinianus ab Halloix objectionibus assertus. Illius in Theologicis disciplinis eruditio contra vulgarem sententiam demonstratur. Svidae textus restitutus, ac reprebensus. Origines jam olim ante Justiniani tempora ab Ecclesia damnatus, praesertim ab Heracla Alexandrino perperam hoc adversario pernegante.",
+   "colunas": "7-11",
+   "paginas": "218-222",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7045781"
+  },
+  {
+   "id": "ds-03",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 3",
+   "titulo": "Origenistae trium Capitulorum proscriptionem moliuntur. Scribit contra eadem edictum Justinianus, & obortis dissidiis Synodum Constantinopoli indicendam curat. Pergit eo Vigilius Papa.",
+   "colunas": "11-15",
+   "paginas": "222-226",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051465"
+  },
+  {
+   "id": "ds-04",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 4",
+   "titulo": "Vigilius Papa Judicatum conta tria capitula scribit. Africani, atque Illyrii acerrime Judicato adversantur.",
+   "colunas": "15-19",
+   "paginas": "226-230",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051469"
+  },
+  {
+   "id": "ds-05",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 5",
+   "titulo": "Theodorus Mopsuestiae Pelagianus e sacris Diptychis expunctus. Nonnulla de eisdem diptychis adnotantur, & Diptychion Mopsuestenum illustratur. Justinianus publicat edictum contra tria Capitula, ac Vigilium, & Africanos episcopos eidem resistentes saevius affligit. Moritur Mennas Patriarcha C.-P.",
+   "colunas": "19-27",
+   "paginas": "230-238",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051474"
+  },
+  {
+   "id": "ds-06",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 6",
+   "titulo": "Eutychius eligitur Patriarcha Constantinopolitanus. Annus obitus Sancti Datii Mediolanensis statuitur, eaque occasione Procopii de annis belli Gothici anacronismus demonstratur. Origenes Pelagianorum Amasius in Synodo V. Oecumenica damnatur. Halloix ubique falsi convictus.",
+   "colunas": "27-33",
+   "paginas": "238-244",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051502"
+  },
+  {
+   "id": "ds-07",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 7",
+   "titulo": "Synodus V. contra tria capitula celebratur. De anno Synodi singularis opinio Christiani Lupi V.C. confutatur. Vigilius Papa Concilii acta scripto Constituto reprobat. Evagrius, ac Didymus Origenistae in eadem Synodo damnantur, Halloix perperam negante.",
+   "colunas": "33-38",
+   "paginas": "244-249",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051504"
+  },
+  {
+   "id": "ds-08",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 8",
+   "titulo": "Vigilius Synodum V. approbat. Ejusdem exilium improbatur. De anno obitus Vigilii Tunnonenses, Sirmondi, aliorumque opiniones rejectae. Halloix ubique falsitatis convictus.",
+   "colunas": "38-41",
+   "paginas": "249-252",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051506"
+  },
+  {
+   "id": "ds-09a",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 1",
+   "titulo": "Romanos Pontifices Vigilii successores Synodum V. approbasse contra Halloix ostenditur, & Aquilejensium Schisma describitur. — De Pelagio Primo.",
+   "colunas": "41-44",
+   "paginas": "252-255",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051513"
+  },
+  {
+   "id": "ds-09b",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 2",
+   "titulo": "Joannes Tertius Synodum V. approbat. Justinianus Imperator moritur. De anno obitus ejusdem disseritur. Panvinii, ac plurium Scriptorum fasti corrguntur. Justinus successor contra schismaticos mitius agit. Hispani defendunt tria Capitula.",
+   "colunas": "44-46",
+   "paginas": "255-257",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051516"
+  },
+  {
+   "id": "ds-09c",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 3",
+   "titulo": "Justinus Narsetem ex Italia revocat. Schismatici Italiae sub Longobardis obstinatores contra Syndoum V. Benedictus Papa pro Synodo pugnat. Justino mortuo succedit Tiberius. De tempore imperii Justini, Tiberii, ac Mauricii, itemque Praeturae Urbanae, & Monachatus Sancti Gregorii Papae disputatur.",
+   "colunas": "46-50",
+   "paginas": "257-261",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051521"
+  },
+  {
+   "id": "ds-09d",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 4",
+   "titulo": "Schismaticorum Episcoporum Synodus apud Gradum cogitur. Pelagius II. literis, dein per Smaragdum Exarchum eosdem compescere conatur. Plurium Scriptorum de Patriarchis Aquilejensibus Schismaticis dicta corriguntur. Pelagium Vigilii Constitutum novisse contra Halloix demonstratur.",
+   "colunas": "50-56",
+   "paginas": "261-267",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051525"
+  },
+  {
+   "id": "ds-09e",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 5",
+   "titulo": "Sanctus Gregorius Magnus Synodum V. approbat, ac Schismaticos Episcopos Istriae compescit.",
+   "colunas": "56-61",
+   "paginas": "267-272",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051528"
+  },
+  {
+   "id": "ds-09f",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 9, § 6",
+   "titulo": "Aquilejensis Ecclesia Quintam denique Synodum recipit.",
+   "colunas": "61-62",
+   "paginas": "272-273",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051530"
+  },
+  {
+   "id": "ds-10",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 10",
+   "titulo": "Utrum ex Schismate ortum traxerit Patriarchatus Aquilejensis. Ecclesiasticae Hierarchiae divisio praemittitur. Salmasii opinio rejicitur. Patriarcharum nomen unde, & quinam antiquitus fuerint. De primatu Ecclesiae Aquilejensis, Mediolanensis, ac Ravennatis disputatur. Aquilejensis Metropolitae antiquitas defenditur. Variae Baronii, Sirmondi, ac Salmasii sententiae examinantur.",
+   "colunas": "62-73",
+   "paginas": "273-284",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7051532"
+  },
+  {
+   "id": "ds-11",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 11",
+   "titulo": "Theodorum Mopsuestenum Pelagianum, Ibam, ac Theodoretum Theodori laudatores contra Synodum V. ex Concilii Calchedonensis statutis Halloix perperam defendit.",
+   "colunas": "73-79",
+   "paginas": "284-290",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057237"
+  },
+  {
+   "id": "ds-12",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 12",
+   "titulo": "Origenem de divina gratia recte sensisse quidam Recentiores falso docuere.",
+   "colunas": "79-81",
+   "paginas": "290-292",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057239"
+  },
+  {
+   "id": "ds-13",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica",
+   "capitulo": "Cap. 13",
+   "titulo": "Rufinus Origenistarum, ac Pelagianorum Coryphaeus, itemque Eusebius Caesareensis Arianus ab Halloix perperam defenduntur.",
+   "colunas": "81-87",
+   "paginas": "292-298",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057241"
+  },
+  {
+   "id": "dsa-01",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica, Appendix",
+   "capitulo": "Cap. 1",
+   "titulo": "Probatur, Sanctum Augustinum satisfecisse argumentis Juliani. Sex libri contra eundem Julianum recens inventi Sancto Augustino auctori a Synodis attributi. Egregium de iisdem Marii Mercatoris testimonium.",
+   "colunas": "87-90",
+   "paginas": "298-301",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057245"
+  },
+  {
+   "id": "dsa-02",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica, Appendix",
+   "capitulo": "Cap. 2",
+   "titulo": "Cassianus a Semipelagianismo infeliciter a nonnullis vindicatus. Massilienses Semipelagiani a quibusdam injuste excusati.",
+   "colunas": "90-94",
+   "paginas": "301-305",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057248"
+  },
+  {
+   "id": "dsa-03",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica, Appendix",
+   "capitulo": "Cap. 3",
+   "titulo": "Faustus alter Semi-Pelagianorum Princeps defenditur a Recentioribus. Sancti Patres Fausti damnatores ab eisdem improbati, & haereseos falso accusati.",
+   "colunas": "94-96",
+   "paginas": "305-307",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057251"
+  },
+  {
+   "id": "dsa-04",
+   "tomo": "I",
+   "livro": "Dissertatio de Synodo V oecumenica, Appendix",
+   "capitulo": "Cap. 4",
+   "titulo": "Gennadius Massiliensis Semi-Pelagianus a Recentioribus excusatur.",
+   "colunas": "96-98",
+   "paginas": "307-309",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7057253"
+  },
+  {
+   "id": "pre-01",
+   "tomo": "I",
+   "livro": "Paratextos do volume",
+   "capitulo": "Dedicatoria",
+   "titulo": "Sereniss. ac Reverendiss. Principi Francisco Mariae Mediceo S.R.E. Cardinali.",
+   "colunas": "f",
+   "paginas": "12-16",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7031996"
+  },
+  {
+   "id": "pre-02",
+   "tomo": "I",
+   "livro": "Paratextos do volume",
+   "capitulo": "Vita auctoris",
+   "titulo": "Vita Eminentissimi Auctoris",
+   "colunas": "f",
+   "paginas": "16-22",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7032001"
+  },
+  {
+   "id": "pre-03",
+   "tomo": "I",
+   "livro": "Paratextos do volume",
+   "capitulo": "Epigramma",
+   "titulo": "S. Prosperi Aquitani Adversus Calumniatorem D. Augustini. Epigramma.",
+   "colunas": "f",
+   "paginas": "25-26",
+   "scan": "https://digital.ub.uni-paderborn.de/eab/download/pdf/7039794"
+  }
+ ]
+}

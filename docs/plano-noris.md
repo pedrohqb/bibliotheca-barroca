@@ -28,6 +28,8 @@ Obra no repositório: `obras/noris-historia-pelagiana/`. Cada sessão retoma pel
 
 A divisão interna (livros, capítulos, parágrafos) se confirma no catálogo; se a *Historia* não estiver em dois livros, ajuste as siglas no catálogo e anote aqui.
 
+**Catálogo (2026-12-05):** 116 capítulos, conferidos va-01, hp1-13 e ds-09d nas páginas. A *Historia* está em dois livros de 24 capítulos, com a *Praefatio ad Historiam* como `hp1-00`. As *Vindiciae* têm os caps. 3 a 5 divididos em §§ na estrutura de Paderborn: cada § é um capítulo, com ids em sequência (`va-01` = cap. 1, `va-03` = cap. 3, § 1 … `va-34` = cap. 5, § 12; `va-35` a `va-37` = caps. 6 a 8; `va-38` a `va-40` = cap. ultimum e as duas tabelas que o seguem); o texto do capítulo antes do § 1 entra no § 1. Na *Dissertatio*, o cap. 9 vai em `ds-09a` a `ds-09f` (§§ 1 a 6) e o Apêndice em `dsa-01` a `dsa-04`. Paratextos: `pre-01` (dedicatória ao cardeal Francisco Maria de Médici), `pre-02` (*Vita auctoris*, não é de Noris), `pre-03` (epigrama de Próspero). Índices, folhas de rosto e errata não entram. As três partes têm paginação própria.
+
 ## Unidade, ids e trechos
 
 - **Capítulo:** cada capítulo impresso (`Cap. n.`), como na estrutura de Paderborn; o PDF de cada um é o `scan` do capítulo. Prefácio ou proêmio de uma parte: `00`.
