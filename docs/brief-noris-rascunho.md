@@ -29,4 +29,15 @@ Curto: capítulo; commit (hash) ou por que não; número de trechos; entradas no
 
 ## Convenções da calibração
 
-(Preenchidas na calibração do `va-01`.)
+Fixadas na calibração do `va-01` (2026-12-05); o Pedro confirma ao ler o resumo.
+
+- **Cabeçalho do latim:** sem `tomo` (volume único); `livro` = nome da parte no catálogo; `livro_sub` só no primeiro capítulo da parte, com o título completo como impresso (ex.: *Vindiciae Augustinianae, quibus Sancti Doctoris scripta adversus Pelagianos a Recentiorum censura asseruntur.*); `capitulo` como no catálogo (`Caput I`; nos §§, `Caput III, § 1`); `colunas` = páginas impressas da parte.
+- **Cabeçalho da tradução:** `livro: Defesas de Agostinho (Vindiciae Augustinianae)` e `livro_curto: Defesas de Agostinho` nas *Vindiciae*; nas outras partes, o mesmo padrão (`História pelagiana, livro I`; `Dissertação sobre o V Concílio`), a confirmar pelo Pedro.
+- **Trechos:** por parágrafo da impressão (`@p` entre parágrafos), partindo os longos em fim de frase, 60 a 250 palavras; não se corta antes de palavra minúscula (*Quid quod? scribis…* fica junto) nem dentro de citação em itálico. Referência: a página onde o trecho começa (`@s5 2`).
+- **Remissões no texto** (*cap. 4. pag. 581.*, *lib. 3. contra Jul. cap. 7.*) ficam no corpo, como impressas; na tradução, por extenso e sem abreviar demais ("cap. 4, p. 581"; "no livro 3 contra Juliano, cap. 7"). Numeração antiga das cartas e dos sermões de Agostinho: em `@n`, com a maurina quando conhecida e "a conferir" quando não.
+- **Nota marginal** (`@m`): só as remissões bíblicas da margem (*Rom. 11.*, *2. Pet. cap. ult.*), presas ao trecho em que estão.
+- **Citações em itálico**: o itálico da impressão vai em `*…*`; texto em redondo dentro de citação (a Escritura dentro de Agostinho) fecha o itálico antes e o reabre depois, como impresso. Versos: numa linha só, com ` / ` entre os versos e o travessão do verso começado no meio.
+- **Maiúsculas de realce** (*AUGUSTIN*, *AEQUALITER*, *NULLA EST OBSCURITAS*, *CLEMENS X.*): mantidas como impressas; na tradução também.
+- **Francês e grego citados**: como impressos, com os acentos próprios da língua (*Liberté*, *même*; *φιλαυτίᾳ*); só os acentos gráficos do latim saem.
+- **Erro tipográfico evidente** (palavra partida errada na linha, como *Augus-ni*): transcreve-se a forma certa, e a da impressão vai em `@n` na tradução.
+- **Termos próprios de Noris:** *Recentiores* (com maiúscula) → "os modernos", como no Augustinus; *Semipelagiani* sem hífen → "semipelagianos". *Intellectu* em *difficilis intellectu* é supino ("difícil de entender"), não o termo *intellectus*; o glossário de Noris não fixa *intellectus*.

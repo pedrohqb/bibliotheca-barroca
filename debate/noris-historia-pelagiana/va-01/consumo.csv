@@ -1,0 +1,12 @@
+﻿fonte;rodada_ou_parte;situacao;tentativa;modelo;esforco;chamadas;entrada_total;cache_lido;cache_gravado;saida;raciocinio;buscas;segundos;creditos_codex_estimados;usd_api_estimado
+codex;R1;aceita;10150b00;gpt-6.1-sol;high;1;3555213;3323264;;21730;14060;106;679;25,3381;
+gemini;R1;descartada: EXIT_CODE: 1;f79be902;gemini-4-argon-high;high;1;0;0;;0;0;0;4;;
+gemini;R1;descartada: EXIT_CODE: 1;b9a91635;gemini-4-argon-high;high;1;0;0;;0;0;0;4;;
+gemini;R1;aceita;d33d5ee1;gemini-4-neon-high;high;1;1591256;1445914;;57398;43748;64;848;;
+codex;R2;aceita;3f60b22d;gpt-6.1-sol;high;1;2423193;2226688;;15576;8657;34;461;19,2860;
+gemini;R2;aceita;51e299c6;gemini-4-neon-high;high;1;399335;323095;;17674;13447;14;194;;
+claude;sessao;;;claude-opus-5-5;;114;35933712;35095938;837518;110361;;;;;15,9300
+claude;debate;;;claude-opus-5-5;;51;22198474;21719037;479329;28308;;;;;8,7500
+claude;preparo;;;claude-opus-5-5;;1;401704;400966;736;530;;;;;0,1000
+claude;rodadas;;;claude-opus-5-5;;50;21796770;21318071;478593;27778;;;;;8,6500
+claude;subagentes;;;claude-opus-5-5;;0;0;0;0;0;;;;;0,0000

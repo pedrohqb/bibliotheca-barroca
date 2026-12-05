@@ -1,1 +1,438 @@
-[]
+[
+ {
+  "lema": "gratia",
+  "formas": [
+   "gratia",
+   "gratiae",
+   "gratiam"
+  ],
+  "pt": [
+   "graça"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. Sempre \"graça\". Não confundir com *gratis* (\"em vão\"), embora Jansênio jogue com as duas palavras."
+ },
+ {
+  "lema": "salus",
+  "formas": [
+   "salus",
+   "salute",
+   "salutis",
+   "salutem"
+  ],
+  "pt": [
+   "salvação"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Salvação\". Nos animais (cap. 1, § 1) o sentido é de incolumidade, mas a palavra se mantém para conservar o paralelo com o homem."
+ },
+ {
+  "lema": "liberum arbitrium",
+  "formas": [
+   "liberum arbitrium",
+   "liberi arbitrii"
+  ],
+  "pt": [
+   "livre-arbítrio"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. Sempre \"livre-arbítrio\"; *libertas* fica \"liberdade\"."
+ },
+ {
+  "lema": "vires naturae",
+  "formas": [
+   "vires",
+   "viribus",
+   "virium"
+  ],
+  "pt": [
+   "forças",
+   "força"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Forças\" (da natureza, do livre-arbítrio). Evitar \"poderes\" ou \"capacidades\"."
+ },
+ {
+  "lema": "charitas",
+  "formas": [
+   "charitas",
+   "charitatis",
+   "charitatem",
+   "charitate"
+  ],
+  "pt": [
+   "caridade"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. Sempre \"caridade\" (grafia da impressão: *charitas*); *amor* fica \"amor\" e *dilectio*, a fixar quando aparecer."
+ },
+ {
+  "lema": "mysterium",
+  "formas": [
+   "mysterium",
+   "mysteria",
+   "mysteriis",
+   "mysterii",
+   "mysteriorum"
+  ],
+  "pt": [
+   "mistério",
+   "mistérios"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Mistério\", tanto no sentido de verdade revelada quanto no de sacramento (cap. 2: *mysteriis initiatus*)."
+ },
+ {
+  "lema": "praedestinatio",
+  "formas": [
+   "praedestinatio",
+   "praedestinationis",
+   "praedestinationem",
+   "praedestinatione",
+   "praedestinationes"
+  ],
+  "pt": [
+   "predestinação",
+   "predestinações"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Predestinação\". *Praedefinitio* fica \"predefinição\"."
+ },
+ {
+  "lema": "Scholastici",
+  "formas": [
+   "Scholastici",
+   "Scholasticorum",
+   "Scholasticis",
+   "Scholasticos"
+  ],
+  "pt": [
+   "escolásticos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Escolásticos\", com minúscula; *Scholastica Theologia*, \"teologia escolástica\"."
+ },
+ {
+  "lema": "Pelagiani",
+  "formas": [
+   "Pelagiani",
+   "Pelagianos",
+   "Pelagianis",
+   "Pelagianorum",
+   "Pelagianus"
+  ],
+  "pt": [
+   "pelagianos",
+   "pelagiano"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Pelagianos\", com minúscula, como os demais nomes de seita em português (\"celestianos\", \"maniqueus\", \"semipelagianos\")."
+ },
+ {
+  "lema": "consuetudo",
+  "formas": [
+   "consuetudo",
+   "consuetudinis",
+   "consuetudini",
+   "consuetudinem",
+   "consuetudine",
+   "consuetudinum"
+  ],
+  "pt": [
+   "costume",
+   "costumes"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Costume\": em Agostinho, a inclinação adquirida pela repetição dos atos (*consuetudo carnalis*, \"costume carnal\"; *consuetudo naturalis*, \"costume natural\"), a que Jansênio assimila a concupiscência inata (livro II do *De statu naturae lapsae*, cap. 7). Distinto de *habitus*, \"hábito\", termo escolástico."
+ },
+ {
+  "lema": "Massilienses",
+  "formas": [
+   "Massilienses",
+   "Massiliensium",
+   "Massiliensibus"
+  ],
+  "pt": [
+   "massilienses"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Massilienses\", com minúscula: os monges de Marselha e do sul da Gália que criticaram a doutrina de Agostinho, depois chamados semipelagianos."
+ },
+ {
+  "lema": "affectus",
+  "formas": [
+   "affectus",
+   "affectum",
+   "affectu",
+   "affectibus",
+   "affectuum"
+  ],
+  "pt": [
+   "afeto",
+   "afetos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Afeto\": o movimento ou disposição da vontade para um bem ou contra um mal (amor, desejo, alegria, temor, tristeza); *affectus amoris*, \"afeto do amor\" (livro II do *De statu naturae lapsae*, cap. 12). Não confundir com o particípio *affectus*, \"afetado\"."
+ },
+ {
+  "lema": "Sedes Apostolica",
+  "formas": [
+   "Sedes Apostolica",
+   "Apostolicae Sedis",
+   "Sedem Apostolicam",
+   "Apostolica Sede",
+   "Apostolica Sedes"
+  ],
+  "pt": [
+   "Sé Apostólica"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Sé Apostólica\", com maiúsculas, como nos capítulos anteriores; *Pontificia Sedes*, \"Sé pontifícia\"; *Romana Ecclesia*, \"Igreja romana\"."
+ },
+ {
+  "lema": "meritum",
+  "formas": [
+   "meritum",
+   "merita",
+   "meritis",
+   "meriti"
+  ],
+  "pt": [
+   "mérito",
+   "méritos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. Sempre \"mérito\" (*secundum merita* = \"segundo os méritos\"). O advérbio *merito* (\"com razão\") não é este termo."
+ },
+ {
+  "lema": "praescientia",
+  "formas": [
+   "praescientia",
+   "praescientiam",
+   "praescientiae"
+  ],
+  "pt": [
+   "presciência"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Presciência\" (o conhecimento antecipado de Deus); *praescire*, \"saber de antemão\" ou \"prever\"; *praevisio*, \"previsão\". A predestinação *secundum praescientiam* é a dos massilienses (livro VIII, cap. 21)."
+ },
+ {
+  "lema": "vocatio",
+  "formas": [
+   "vocatio",
+   "vocationis",
+   "vocationi",
+   "vocationem",
+   "vocatione"
+  ],
+  "pt": [
+   "vocação"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Vocação\": o chamado de Deus à fé e à salvação (Rm 8,30: *quos praedestinavit, hos et vocavit*); *vocatio secundum propositum*, \"vocação segundo o propósito\" (Rm 8,28). O verbo *vocare* fica \"chamar\". Heresia pelagiana, livro VI, cap. 8."
+ },
+ {
+  "lema": "propositum",
+  "formas": [
+   "propositum",
+   "propositi",
+   "proposito"
+  ],
+  "pt": [
+   "propósito"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Propósito\": o desígnio de Deus de salvar (Rm 8,28, *secundum propositum vocati*; 2Tm 1,9; Ef 1,11), que os pelagianos reduzem ao propósito de salvar quem crê, ou entendem como propósito do homem. Mantém-se \"propósito\" nos dois sentidos, porque o argumento depende da palavra. Heresia pelagiana, livro VI, cap. 8."
+ },
+ {
+  "lema": "gratia congrua",
+  "formas": [
+   "gratia congrua",
+   "gratiae congruae",
+   "gratiam congruam",
+   "gratia congrua"
+  ],
+  "pt": [
+   "graça côngrua"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Graça côngrua\": a graça dos congruístas (Suárez, Belarmino), dada nas circunstâncias em que Deus prevê que a vontade consentirá; termo da polêmica de Jansênio com os modernos (prefácio do livro I do De gratia Christi Salvatoris). Já usado nos livros III e VI."
+ },
+ {
+  "lema": "reprobatio",
+  "formas": [
+   "reprobatio",
+   "reprobationis",
+   "reprobationem",
+   "reprobatione",
+   "reprobus",
+   "reprobi",
+   "reproborum",
+   "reprobos"
+  ],
+  "pt": [
+   "reprovação",
+   "réprobo",
+   "réprobos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Reprovação\": o decreto com que Deus não elege e deixa na massa condenada; *reprobus*, \"réprobo\". Os pelagianos a entendem, como a predestinação, por presciência das obras (Heresia pelagiana, livro VI, cap. 10). O verbo *reprobare*, \"reprovar\"."
+ },
+ {
+  "lema": "gratia efficax",
+  "formas": [
+   "gratia efficax",
+   "gratiae efficacis",
+   "gratiam efficacem",
+   "gratia efficaci",
+   "efficax"
+  ],
+  "pt": [
+   "graça eficaz",
+   "eficaz"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Graça eficaz\": na escolástica pós-tridentina, a graça que obtém de fato o seu efeito, oposta à graça suficiente (*gratia sufficiens*). Para Jansênio, depois da queda toda graça de Cristo ou é eficaz ou é tão ineficaz que dela não pode seguir a obra (livro IV do *De gratia Christi Salvatoris*, cap. 10). *Inefficax*, \"ineficaz\"."
+ },
+ {
+  "lema": "perseverantia",
+  "formas": [
+   "perseverantia",
+   "perseverantiae",
+   "perseverantiam"
+  ],
+  "pt": [
+   "perseverança"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Perseverança\": o dom de permanecer no bem até o fim (Agostinho, *De dono perseverantiae*; *De correptione et gratia*). O advérbio *perseveranter*, \"com perseverança\"; *perseverare*, \"perseverar\"."
+ },
+ {
+  "lema": "initium fidei",
+  "formas": [
+   "initium fidei",
+   "initio fidei",
+   "fidei initium",
+   "fidei initio"
+  ],
+  "pt": [
+   "início da fé"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Início da fé\": o primeiro movimento de crer (a vontade de crer), que os massilienses atribuíam ao livre-arbítrio e Agostinho à graça; ponto central do semipelagianismo (Heresia pelagiana, livro VII, cap. 1). Forma já usada nos capítulos anteriores; evitar \"começo da fé\"."
+ },
+ {
+  "lema": "fatum",
+  "formas": [
+   "fatum",
+   "fati",
+   "fato",
+   "fata"
+  ],
+  "pt": [
+   "destino",
+   "destinos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Destino\": o *fatum* dos pagãos, que Jansênio divide em dois, o dos astrólogos (a força da posição dos astros no nascimento) e o dos estoicos (a conexão e série imutável das causas), e de que os pelagianos e os massilienses acusam a predestinação agostiniana (Heresia pelagiana, livro VII, caps. 8 e 9). O adjetivo *fatalis* fica \"fatal\" (*fatale decretum*, \"decreto fatal\"), no sentido de \"do destino\"."
+ },
+ {
+  "lema": "culpa",
+  "formas": [
+   "culpa",
+   "culpae",
+   "culpam"
+  ],
+  "pt": [
+   "culpa"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Culpa\": o pecado como falta imputável, oposto à pena. *Malum culpae* e *malum poenae*, \"mal de culpa\" e \"mal de pena\" (livro IX, cap. 3: a predestinação respeita a pena, não a culpa)."
+ },
+ {
+  "lema": "Praedestinatiani",
+  "formas": [
+   "Praedestinatiani",
+   "Praedestinatianorum",
+   "Praedestinatianos",
+   "Praedestinatianis"
+  ],
+  "pt": [
+   "predestinacianos"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Predestinacianos\", com minúscula: a seita que teria negado o valor das boas obras para os predestinados; para Jansênio, nome caluniador que os massilienses (Genádio, Fausto) davam a Agostinho e seus discípulos (Heresia pelagiana, livro VIII). *Praedestinati*, no mesmo sentido, \"predestinados\". Paralelo, cap. 1."
+ },
+ {
+  "lema": "dispositio",
+  "formas": [
+   "dispositio",
+   "dispositionem",
+   "dispositionis",
+   "dispositione",
+   "dispositiones"
+  ],
+  "pt": [
+   "disposição",
+   "disposições"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Disposição\": em especial a disposição para a justificação (*dispositio ad justificationem*), o que prepara o pecador para receber a graça no sacramento; o verbo *disponere*, \"dispor\". Livro V da Graça de Cristo, cap. 25 (a atrição como disposição suficiente)."
+ },
+ {
+  "lema": "perditio",
+  "formas": [
+   "perditio",
+   "perditionis",
+   "perditionem",
+   "perditione"
+  ],
+  "pt": [
+   "perdição"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Perdição\": o estado do gênero humano condenado em Adão, de que Deus liberta os eleitos (*massa perditionis*, \"massa da perdição\"); junto de *damnatio* (\"condenação\") em *perditione seu damnatione* (livro X, cap. 2)."
+ },
+ {
+  "lema": "concordia",
+  "formas": [
+   "concordia",
+   "concordiae",
+   "concordiam"
+  ],
+  "pt": [
+   "concórdia"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Concórdia\": o acordo entre a graça e o livre-arbítrio (*concordia gratiae et liberi arbitrii*), tema do livro VIII do *De gratia Christi Salvatoris*; o verbo *conciliare* fica \"conciliar\" e *conciliatio*, \"conciliação\"."
+ },
+ {
+  "lema": "pietas",
+  "formas": [
+   "pietas",
+   "pietatis",
+   "pietatem",
+   "pietate"
+  ],
+  "pt": [
+   "piedade"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Piedade\": em Agostinho, o culto de Deus (*pietas cultus Dei est*, Ep. 140, com Jó 28,28 na Vetus Latina: *ecce pietas est sapientia*); livro V, cap. 5."
+ },
+ {
+  "lema": "difficultas",
+  "formas": [
+   "difficultas",
+   "difficultatem",
+   "difficultate",
+   "difficultatis"
+  ],
+  "pt": [
+   "dificuldade"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca. \"Dificuldade\": no par agostiniano *ignorantia et difficultas* (*De libero arbitrio* III, 18), as duas penas do pecado que tiram a liberdade para o bem; Jansênio identifica a *difficultas* com a concupiscência, que Agostinho também chama *necessitas* (livro I do *De gratia Christi*, cap. 7). No sentido corrente de dificuldade de uma questão (*ad multas difficultates penetrandas*), a mesma palavra."
+ },
+ {
+  "lema": "Recentiores",
+  "formas": [
+   "Recentiores",
+   "Recentiorum",
+   "Recentioribus",
+   "Recentior"
+  ],
+  "pt": [
+   "modernos",
+   "moderno"
+  ],
+  "nota": "Os teólogos modernos (no Noris, sobretudo os molinistas e os que acusam Agostinho de excesso), em oposição a Agostinho e aos antigos. Mesma forma do Augustinus (recentiores → \"os modernos\"); com maiúscula na impressão de Noris. Singular Recentior: \"o moderno\", \"esse moderno\"."
+ },
+ {
+  "lema": "Semipelagiani",
+  "formas": [
+   "Semipelagiani",
+   "Semipelagianorum",
+   "Semipelagianos",
+   "Semipelagianis",
+   "Semipelagianismi"
+  ],
+  "pt": [
+   "semipelagianos",
+   "semipelagiano",
+   "semipelagianismo"
+  ],
+  "nota": "Mesma forma do Augustinus (Semi-Pelagiani → semipelagianos); a impressão de Noris escreve sem hífen."
+ }
+]
