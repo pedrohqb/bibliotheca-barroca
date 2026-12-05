@@ -182,3 +182,13 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana: 66% antes do lote, 69% depois (renova 2026-12-06 02:00 UTC).
 
 **Próximo passo:** livros XXXIX em diante (D. 39.1 em diante; `trabalho/planejar.py <tag> 39 40 ...`). Restam 173 títulos.
+
+## 2026-12-05 — livros XXXIX e XL (Sonnet, 22 blocos)
+
+- Publicados D. 39.1 a 39.6 e D. 40.1 a 40.16 (livros XXXIX e XL completos): 22 títulos; `validar` sem erro, `build` ok. Total publicado: 281 de 432 títulos.
+- Método: igual; blocos em `trabalho/blocos-b39.md` (A a V). D. 39.2 em 3 partes, D. 39.3 em 2, D. 40.4 em 2, D. 40.5 em 3, D. 40.7 em 2, D. 40.12 em 2. `colunas` dos títulos repartidos: da 1ª parte até o início do título seguinte.
+- Hulot do tomo VI (D. 39 em diante) é de 1805; García del Corral tomo III, 1897 (confirmar nos livros seguintes, que podem estar em outro tomo).
+- Para uniformizar numa revisão: "participar do preço" (D. 40.12) e "repartir o preço" (D. 40.13); Vignali "em parte" aplicado a todos os títulos repartidos (alguns agentes escreveram sem ressalva).
+- Cota da semana: 69% antes do lote.
+
+**Próximo passo:** livros XLI a XLIII (plano em `trabalho/blocos-b41.md`; blocos A a G e I a S lançados; H e U ainda por fazer; T, V, W, X e Y também), depois XLIV a L.
