@@ -192,3 +192,15 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana: 69% antes do lote.
 
 **Próximo passo:** livros XLI a XLIII (plano em `trabalho/blocos-b41.md`; blocos A a G e I a S lançados; H e U ainda por fazer; T, V, W, X e Y também), depois XLIV a L.
+
+## 2026-12-05 — livros XLI a XLIII (Sonnet, 25 blocos)
+
+- Publicados D. 41.1 a 41.10, D. 42.1 a 42.8 e D. 43.1 a 43.33 (livros XLI a XLIII completos): 51 títulos; `validar` sem erro, `build` ok. Total publicado: 332 de 432 títulos.
+- Método: igual; blocos em `trabalho/blocos-b41.md` (A a Y). Partes: D. 41.1 (2), 41.2 (2), 41.3 (2), 42.1 (2), 43.24 (2).
+- Hulot: os agentes leram "AN XIII (1804)" na folha de rosto do tomo VI; mantido "Hulot (1805)" em todos para uniformidade (conferir o ano exato numa revisão). Otto vol. IV: folha de rosto diz Leipzig 1832; mantido 1831 (o `processo` usa 1831 para toda a obra; conferir).
+- `colunas`: o catálogo está deslocado em vários títulos (43.23, 43.24 ainda com valor antigo no 43.23). Corrigidos nos cabeçalhos dos títulos montados; D. 43.23 (`colunas`/scan) por conferir.
+- Para uniformizar: "interdito *quod vi aut clam*"; "denunciar/notificar" (D. 43.24); "Interditos" como obra de Venuleio.
+- Vignali "em parte" na maioria; García del Corral "em parte" em alguns (D. 43.20).
+- Cota da semana: 69% (início de XXXIX–XL), 75%, 79% ao fim de XLI–XLIII (renova 2026-12-06 02:00 UTC).
+
+**Próximo passo:** livros XLIV a L (79 títulos; plano em `trabalho/blocos-b44.md`, 63 blocos A a BK; lote 1 = A a S lançado).
