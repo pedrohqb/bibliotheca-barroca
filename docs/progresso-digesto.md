@@ -204,3 +204,17 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
 - Cota da semana: 69% (início de XXXIX–XL), 75%, 79% ao fim de XLI–XLIII (renova 2026-12-06 02:00 UTC).
 
 **Próximo passo:** livros XLIV a L (79 títulos; plano em `trabalho/blocos-b44.md`, 63 blocos A a BK; lote 1 = A a S lançado).
+
+## 2026-12-05 — livros XLIV a L (Sonnet, 63 blocos): Digesto completo
+
+- Publicados D. 44.1 a 50.17 (livros XLIV a L completos): 100 títulos. **Digesto completo: 432 de 432 títulos, 920.916 palavras latinas.** `validar` sem erro.
+- Método: igual; blocos em `trabalho/blocos-b44.md` (A a BK). Partes: D. 44.4, 44.7, 45.1 (5), 46.1, 46.3 (3), 47.2 (4), 47.10, 48.5, 48.19, 49.14, 49.15, 50.16 (3), 50.17 (2).
+- Uniformizado: "Hulot (1805)", "Otto, Schilling e Sintenis (1831)", "Vignali (1857)" nos `processo` (agentes escreveram 1804, 1832 e 1859 em alguns). Uma nota `@n` vazia em D. 50.16 @s321 foi removida.
+- **Pendências para eventual revisão independente (nada foi revisado por humano):**
+  - Vignali "em parte" em quase todos os títulos (OCR sujo); García del Corral "em parte" em alguns; Scott "em parte" em alguns.
+  - Anos: García del Corral tomo III 1897 nos livros 37 em diante, mas 1889 nos livros anteriores (conferir tomo e ano de cada livro); Hulot "AN XIII (1804)" na folha de rosto do tomo VI; Otto vol. III/IV 1831/1832.
+  - `colunas` do catálogo deslocado em vários títulos (corrigidas nos cabeçalhos; `catalogo.json` não foi tocado).
+  - Quadros de parentesco de D. 38.10 omitidos (nota no lugar).
+  - Leis sem cotejo nenhum: D. 36.1.84-85, D. 36.4.16-17.
+  - Uniformizar termos entre lotes (ver as notas de cada lote acima).
+- Cota semanal: 80% antes do lote final, 93% ao fim.
