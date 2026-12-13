@@ -1675,5 +1675,76 @@
    "latrocínio de Éfeso"
   ],
   "nota": "O segundo Concílio de Éfeso (449), presidido por Dióscoro, que Leão Magno chamou *latrocinium* (ds-11)."
+ },
+ {
+  "lema": "Patriarcha",
+  "formas": [
+   "Patriarcha",
+   "Patriarchae",
+   "Patriarcham",
+   "Patriarcharum",
+   "Patriarchatus",
+   "Patriarchatum",
+   "Patriarchalis",
+   "Patriarchale"
+  ],
+  "pt": [
+   "patriarca",
+   "patriarcas",
+   "patriarcado",
+   "patriarcal"
+  ],
+  "nota": "O grau supremo da hierarquia episcopal (Roma, Alexandria, Antioquia; depois Constantinopla e Jerusalém) e o título honorário de Aquileia; *Patriarchatus*, \"patriarcado\" (ds-10)."
+ },
+ {
+  "lema": "Metropolita",
+  "formas": [
+   "Metropolita",
+   "Metropolitae",
+   "Metropolitam",
+   "Metropolitanus",
+   "Metropolitani",
+   "Metropolitanum",
+   "Metropoliticus",
+   "Metropoliticam"
+  ],
+  "pt": [
+   "metropolita",
+   "metropolitas",
+   "metropolitano",
+   "metropolitana"
+  ],
+  "nota": "O bispo da metrópole, com jurisdição sobre os sufragâneos de uma província; *Metropolita* e *Metropolitanus* (substantivo), ambos \"metropolita\"; como adjetivo, \"metropolitano\" (ds-10)."
+ },
+ {
+  "lema": "Autocephalus",
+  "formas": [
+   "Autocephalus",
+   "Autocephali",
+   "Autocephalis",
+   "Autocephalos",
+   "autocephalia",
+   "autocephaliam"
+  ],
+  "pt": [
+   "autocéfalo",
+   "autocéfalos",
+   "autocefalia"
+  ],
+  "nota": "O primaz ou exarca independente de patriarca (Éfeso, Heracleia, Cesareia; o de Ravena que a usurpa); *autocephalia*, \"autocefalia\" (ds-10)."
+ },
+ {
+  "lema": "suffraganeus",
+  "formas": [
+   "suffraganeus",
+   "suffraganei",
+   "suffraganeis",
+   "Suffraganeos"
+  ],
+  "pt": [
+   "sufragâneo",
+   "sufragâneos"
+  ],
+  "nota": "O bispo sujeito ao metropolita da sua província (ds-10)."
  }
 ]
