@@ -1452,5 +1452,41 @@
    "hesitantes"
   ],
   "nota": "Os monofisitas que recusavam o Concílio de Calcedônia (gr. *diakrinómenoi*), o mesmo grupo dos *Acephali*, \"acéfalos\" (ds-09a, segundo Leôncio, *De sectis*)."
+ },
+ {
+  "lema": "Scythae Monachi",
+  "formas": [
+   "Scythae Monachi",
+   "Scythas Monachos",
+   "Monachis Scythis",
+   "Scytharum Monachos"
+  ],
+  "pt": [
+   "monges citas"
+  ],
+  "nota": "Os monges da Cítia Menor (Dobruja) do grupo de João Maxêncio, defensores da fórmula teopasquita e de Agostinho contra Fausto de Riez (hp2-20 e seguintes). \"Monges citas\", como já em hp2-20."
+ },
+ {
+  "lema": "diptycha",
+  "formas": [
+   "diptycha",
+   "diptychis"
+  ],
+  "pt": [
+   "dípticos"
+  ],
+  "nota": "As tábuas litúrgicas com os nomes de vivos e mortos (bispos, imperadores, concílios) recitados na missa; riscar um nome dos dípticos é romper a comunhão (ds-04, ds-05)."
+ },
+ {
+  "lema": "cautio",
+  "formas": [
+   "cautio",
+   "cautionem",
+   "cautionis"
+  ],
+  "pt": [
+   "caução"
+  ],
+  "nota": "A garantia escrita, com juramento, que os bispos novos enviavam à Sé Apostólica, condenando os Três Capítulos (a de Laurêncio de Milão, em Gregório Magno; ds-09c). Termo jurídico; a *syngrapha* e o *chirographum* que a contêm traduzem-se \"documento\" e \"documento autógrafo\"."
  }
 ]
