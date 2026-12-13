@@ -2865,5 +2865,38 @@
       "opinião comum"
     ],
     "nota": "\"Opinião comum\" (dos doutores): conceito técnico da argumentação do direito comum. A impressão de 1610 destaca *Communis opinio* em itálico (marca tipográfica de Brederode, que o prefácio dele anuncia); o itálico se conserva no latim."
+  },
+  {
+    "lema": "suus heres",
+    "formas": [
+      "suus haeres",
+      "Suus haeres",
+      "sui haeredes",
+      "suis haeredibus",
+      "suum haeredem",
+      "sui haeredis",
+      "suorum haeredum",
+      "suus heres",
+      "sui heredes",
+      "suis heredibus"
+    ],
+    "pt": [
+      "herdeiro seu",
+      "herdeiros seus"
+    ],
+    "nota": "\"Herdeiro seu\": o descendente que estava sob o pátrio poder do falecido e lhe sucede sem precisar aceitar (*sui et necessarii*, \"seus e necessários\"); oposto ao emancipado e aos estranhos (*extranei*). Explicado em nota na primeira ocorrência de cada capítulo."
+  },
+  {
+    "lema": "suitas",
+    "formas": [
+      "suitas",
+      "suitatis",
+      "suitatem",
+      "suitate"
+    ],
+    "pt": [
+      "suidade"
+    ],
+    "nota": "\"Suidade\": a qualidade de herdeiro seu (*suus heres*)."
   }
 ]

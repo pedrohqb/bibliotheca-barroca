@@ -5,7 +5,7 @@ livro_curto: Possessor malae fidei
 capitulo: Parágrafo quinto
 titulo: Do título da prescrição
 tradutor: Pedro H. Q. Barreto
-processo: Primeira versão com Claude
+processo: Primeira versão com Claude, revista por um segundo agente
 estado: rascunho
 ---
 
@@ -60,8 +60,8 @@ Quarta conclusão: a prescrição centenária, que em regra é necessária contr
 @p
 
 @s9
-Quinta conclusão: sempre que a presunção do direito comum está contra quem prescreve, seja na prescrição contra a Igreja Romana, que é centenária, seja na de quarenta anos contra uma igreja inferior, a alegação do título e a sua prova são sempre necessárias; ou então é preciso, em lugar dessas prescrições, provar a quase posse de tempo imemorial. Texto notável *in d. capit. 1. de praescript. in 6.*; Dino, *num. 27.*, nesta regra; glosa *communiter.* recebida *in d. cap. si diligenti.* Também nós examinamos esta conclusão, *lib. 1. variar. resolut. cap. 17. num. 7.*, onde tocamos e explicamos que presunção do direito é essa.
-@n "Quase posse" (*quasi possessio*): a posse de direitos (jurisdição, servidões, rendas), que não são coisas corpóreas. "Glosa *communiter* recebida": a glosa comumente aceita, com *communiter* em itálico na impressão; a construção é elíptica, a conferir.
+Quinta conclusão: sempre que a presunção do direito comum está contra quem prescreve, seja na prescrição contra a Igreja Romana, que é centenária, seja na de quarenta anos contra uma igreja inferior, a alegação do título e a sua prova são sempre necessárias; ou então é preciso, em lugar dessas prescrições, provar a quase posse de tempo imemorial. Texto notável *in d. capit. 1. de praescript. in 6.*; Dino, *num. 27.*, nesta regra; a glosa comumente recebida, *in d. cap. si diligenti.* Também nós examinamos esta conclusão, *lib. 1. variar. resolut. cap. 17. num. 7.*, onde tocamos e explicamos que presunção do direito é essa.
+@n "Quase posse" (*quasi possessio*): a posse de direitos (jurisdição, servidões, rendas), que não são coisas corpóreas. "A glosa comumente recebida" (*gloss. communiter. recepta.*): a impressão põe *communiter* em itálico, como se fosse alegação, mas a palavra pertence à frase (*glossa communiter recepta*); a conferir.
 
 @p
 
@@ -80,8 +80,8 @@ Assim também ainda hoje existe a diferença entre a emancipação e o pátrio p
 @n "Posse dos bens contra o testamento" (*bonorum possessio contra tabulas*): o remédio do pretor que dá ao descendente preterido a sua parte, sem anular o testamento. "Preterido": omitido no testamento, sem ser instituído nem deserdado. *Cap. Raynutius, de testam.*: X 3, 26, 16, que o próprio Covarrubias comentou numa *relectio* (tomo I, *De testamentis*).
 
 @s13
-A isto deve-se acrescentar o que André Tiraqueau ensina sobre esta continuação do domínio do pai no filho, *in l. si vnquam. C. de reuocand. donat. in princip. num. 19.*, de onde se comprova a resposta dos imperadores *in d. l. nihil.* Estêvão, *in Necyomantia Iuris, dialogo 36.*, explica-lhe a interpretação de outro modo, contra a comum (lê-o), e também Víglio, *in §. sui. Instit. de haeredum qualit. et differen.*: eles entendem a constituição imperial neste sentido, que os estranhos não podem usucapir com título de herdeiro enquanto vivem os herdeiros seus; por essa razão, o sentido comum se afasta muito da sentença da lei.
-@n Estêvão: Étienne Forcadel (*Stephanus Forcatulus*), autor da *Necyomantia iurisperiti*, diálogos sobre questões de direito; Víglio: Viglius van Aytta, comentador das Institutas. "Por essa razão, o sentido comum se afasta muito da sentença da lei": isto é, a leitura deles se afasta da comum; frase de construção difícil, a conferir.
+A isto deve-se acrescentar o que André Tiraqueau ensina sobre esta continuação do domínio do pai no filho, *in l. si vnquam. C. de reuocand. donat. in princip. num. 19.*, de onde se comprova a resposta dos imperadores *in d. l. nihil.* Estêvão, *in Necyomantia Iuris, dialogo 36.*, explica-lhe a interpretação de outro modo, contra a comum; lê-o, e também a Víglio, *in §. sui. Instit. de haeredum qualit. et differen.*: eles entendem a constituição imperial neste sentido, que os estranhos não podem usucapir com título de herdeiro enquanto vivem os herdeiros seus; e, por essa razão, o entendimento comum se afasta muito do sentido da lei.
+@n Estêvão: Étienne Forcadel (*Stephanus Forcatulus*), autor da *Necyomantia iurisperiti*, diálogos sobre questões de direito; Víglio: Viglius van Aytta, comentador das Institutas. "Lê-o, e também a Víglio": *eum legito: et Viglium*, os dois acusativos objeto de *legito*. "O entendimento comum se afasta muito do sentido da lei" (*qua ratione communis sensus admodum abhorret a sententia legis*): a frase parece dar a conclusão de Estêvão e Víglio (pela leitura deles, a interpretação comum se afasta do sentido da lei), e não que a leitura deles se afaste da comum; a conferir.
 
 @s14
 Baldo, contudo, *in rubr. de praescript.*, entende que esta decisão é verdadeira quando o filho alega que usucapiu ou prescreveu com título de filho herdeiro, pela cláusula da filiação e da suidade, que tem a herança; como se fosse diferente quando o filho alegar que possuiu e teve a herança a título de agnação, isto é, pela cláusula dos agnados, omitida a cláusula da suidade e da filiação: então, com efeito, procede a prescrição com título de herdeiro, por este direito de agnação. Alexandre, *in l. in suis. colum. 3. ff. de liber. et posthum.*, considera admirável essa conclusão, e segue-o Balbo, *in repet. l. Celsus. ff. de vsucap. in 1. part. princ. colum. penul.*
