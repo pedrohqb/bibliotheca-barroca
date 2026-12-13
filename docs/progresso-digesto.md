@@ -218,3 +218,12 @@ O Pedro pediu cotejo com as edições francesa, alemã, italiana e espanhola, ob
   - Leis sem cotejo nenhum: D. 36.1.84-85, D. 36.4.16-17.
   - Uniformizar termos entre lotes (ver as notas de cada lote acima).
 - Cota semanal: 80% antes do lote final, 93% ao fim.
+
+## 2026-12-12 — revisão independente dos livros VIII a L
+
+- 43 revisores Opus em paralelo, um por livro, com relatório em `docs/revisao/livro-NN.md`. Livros VIII a XIX: 12 relatórios, cerca de 220 correções (11 de sentido, 6 de latim em D. 12 e 14). Livros XX a L: 31 relatórios, revisão parcial (ver o que ficou por ler em cada um).
+- Erros de sentido típicos achados: negação invertida, dativo lido como sujeito, finalidade lida como consequência, *Idem* mantido na inscrição, mesóclises.
+- **Incidente:** a sessão do Noris/Institutio rodou `git pull --rebase --autostash` e `git stash` sobre a mesma árvore, e as correções dos revisores foram revertidas e guardadas em stashes. Recuperadas por fusão a três vias (cada stash contra o seu próprio pai), commit `6a57e00`. Três conflitos ignorados (D. 2.11, 2.14 e 47.12, de stashes velhos). **Regra daqui em diante:** uma só sessão grava na árvore de cada vez, ou cada uma trabalha em worktree própria.
+- Decisões de uniformidade em `docs/brief-digesto-titulo.md` (fim do arquivo). Uniformização mecânica já aplicada ao corpus: "Basílicos", "autoridade do tutor", "Tuberão", "coliberto", "conjectura".
+- **/tmp cheio (tmpfs de 12 GB, 100%)** durante a sessão, por `/tmp/bib` (6,4 GB, imagens de páginas de outras sessões) e `ocrmypdf.io.*` (1,2 GB). Não apaguei nada que não fosse meu.
+- Pendente: validar e buildar com o repositório estável; revisão complementar dos livros XX a L; uniformização das decisões acima nos textos já publicados.

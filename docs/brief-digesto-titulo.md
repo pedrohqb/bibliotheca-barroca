@@ -153,3 +153,21 @@ Erro tipográfico evidente da impressão: mantenha-o no latim e explique em `@n`
 ## Relatório final (curto)
 
 Para cada título: número de trechos; correções de latim que mudam o sentido (uma linha cada); leituras duvidosas (`[?]`); formas novas de termos técnicos e de nomes de obras; problemas que você não resolveu.
+
+## Decisões de uniformidade (2026-12-12, tomadas pelo coordenador a pedido do Pedro: "Resolva você")
+
+Valem para a obra inteira; onde o texto já publicado diverge, a uniformização é mecânica e se faz numa passada própria.
+
+- **Número do livro citado no corpo do texto:** em algarismo arábico, com o título da obra em itálico (*Digestos*, livro 12). Nas inscrições vale a regra de sempre.
+- ***noxae dedere***: "entregar por noxa"; *noxae deditio*: "abandono noxal". D. 9.1 e 9.2 ainda dizem "dar em abandono noxal" para o verbo: uniformizar.
+- ***Macer***: segue a impressão. *Aemilius Macer* → "Emílio Macro"; só *Macer* → "Macro". Nenhuma mudança em massa.
+- ***fideiubere***: **"afiançar"** (98 ocorrências, D. 17.1 inteiro, com nota de s1). "Fazer-se fiador" (5 ocorrências) só onde o contexto pede a locução. A regra anterior do roteiro ("fazer-se fiador") fica revogada.
+- ***testamenti factio***: "capacidade de testar" (54 ocorrências, contra 7 da forma anterior "capacidade de fazer testamento").
+- **Venuleio**: "Venuleio Saturnino" em toda inscrição; ocorrências só "Venuleio" por uniformizar.
+- **Já uniformizados em todo o corpus** (commit "Digesto: uniformiza Basílicos…"): "Basílicos" (nunca "Basílicas"); "autoridade do tutor" (*tutore auctore*; nunca "autorização"); "Tuberão"; "coliberto"; "conjectura/conjecturar".
+- **"há de" + infinitivo:** não é erro; corrige-se só o que soa pesado ou arcaizante, caso a caso. Mesóclises, ênclises duplas e as contrações "mo/to/lho/lhos" continuam proibidas.
+- **Inscrições com *Idem*:** sempre o nome do autor, nunca "o mesmo" nem "no mesmo livro".
+- **Obras fora da tabela, formas adotadas:** "Comentários ao edito do pretor"; "Interditos" (Venuleio, *interdictorum*); "Da fórmula hipotecária" (Gaio); "Dos delatores"; "Assuntos militares"; "Digestos epitomados por Paulo" (Alfeno, sem vírgula); "Edito breve" (*brevis edicti*) e "Breves" (*brevium*), como estão; "Das penas dos paisanos" (*de poenis paganorum*; as 3 ocorrências de "civis" uniformizar); "Questões tratadas em público" (Cévola); "Sentenças imperiais proferidas em cognições, extraídas de seis livros".
+- **Aspas:** ‘…’ para citação e fala dentro do texto traduzido, como no resto da obra; as aspas duplas em D. 9.2, 31, 32 e 42.4–42.5 uniformizar.
+
+**Pendências de revisão (2026-12-12).** Livros I a VII: revisão completa. Livros VIII a XIX: revisão quase integral (relatórios em `docs/revisao/livro-08.md` a `livro-19.md`). Livros XX a L: revisão **parcial**, com varreduras mecânicas e leitura de parte dos trechos; cada relatório diz o que ficou por ler (os maiores: D. 36.1, 37.4–37.10, 40.5, 47.2, 48.5, 50.16 e 50.17). O latim contra o scan de 1889 foi conferido só por amostragem nos livros VIII a XIX e quase não foi conferido em XX a L. Os pontos "a decidir" estão em cada relatório.
