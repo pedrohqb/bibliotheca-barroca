@@ -5,7 +5,7 @@ livro_curto: Possessor malae fidei
 capitulo: § 2 (terceira parte)
 titulo: O efeito da prescrição civil no foro da consciência
 tradutor: Pedro H. Q. Barreto
-processo: Primeira versão com Claude
+processo: Primeira versão com Claude, revista por um segundo agente
 estado: rascunho
 ---
 
@@ -50,7 +50,7 @@ Ora, se quem prescreveu uma coisa com boa-fé e título a reclamar em juízo daq
 @n "O possuidor que outrora foi dono": a hipótese é a de que o antigo dono tenha recuperado a posse da coisa depois de consumada a prescrição.
 
 @s9
-De minha parte, para confessar de modo expresso e franco o que livremente penso nesta questão e em outras semelhantes, tenho por bastante certo que quem tem a autoridade de uma lei humana e justa, que não procede por presunção, mas pela razão da verdade que é conhecida também no juízo da alma, está seguro no que toca a Deus e não está obrigado à restituição; foi o que procurei igualmente provar, numa controvérsia semelhante, *in cap. cum esses de testam.*
+De minha parte, sem dúvida, para confessar de modo expresso e franco o que livremente penso nesta questão e em outras semelhantes, tenho por bastante certo que quem tem a autoridade de uma lei humana e justa, que não procede por presunção, mas pela razão da verdade que é conhecida também no juízo da alma, está seguro no que toca a Deus e não está obrigado à restituição; foi o que procurei igualmente provar, numa controvérsia semelhante, *in cap. cum esses de testam.*
 @n "Por presunção": a lei que se funda numa presunção (que dá por provado o que pode não ser verdade) deixa de valer no foro interno quando a verdade é conhecida (ver o trecho 13). A lei da prescrição, diz Covarrubias, não é desse tipo. *In cap. cum esses de testam.*: a *relectio* do próprio Covarrubias sobre o c. *Cum esses* (X 3, 26, 10), no tomo I.
 
 @s10
@@ -90,13 +90,14 @@ Este é o fim pretendido pela lei humana em geral. Nem por isso, todavia, a lei 
 @n "Em geral" traduz *in vniuersum* ("no todo", "universalmente"), por oposição a "em alguns casos".
 
 @s19
-Mas, ainda que no juízo da alma não haja lugar para lides nem para a incerteza dos domínios, a lei da usucapião permanece inabalada, porque a sua razão não cessou em geral, o que sempre se deve considerar nesta matéria; sobretudo porque a justiça da lei ainda se mantém e é perpétua quanto ao foro externo, e por isso deve também ser perpétua quanto ao juízo da alma, diga o que disser Alciato.
+Mas, ainda que no juízo da alma não haja lugar para lides nem para a incerteza dos domínios, todavia a lei da usucapião ainda permanece inabalada, porque a sua razão não cessou em geral, o que sempre se deve considerar nesta matéria; sobretudo porque a justiça da lei ainda se mantém e é perpétua quanto ao foro externo, e por isso deve também ser perpétua quanto ao juízo da alma, diga o que disser Alciato.
 @n "Diga o que disser Alciato" (*quicquid Alciatus excogitauerit*): literalmente, "o que quer que Alciato tenha excogitado".
 
 @p
 
 @s20
 Daqui consta, em primeiro lugar, que a opinião da Glosa, de Inocêncio e do Panormitano é verdadeira também no caso em que o antigo possuidor e dono da coisa não tenha incorrido em culpa nenhuma de negligência. Com efeito, também neste caso a prescrição consumada pela lei humana deixa seguro no juízo da alma quem prescreveu; e esta opinião aprovam-na Inocêncio, *in c. quia plerique de immunit. eccles.*, e Silvestre, *in verb. praescriptio. 1. q. 14.*, quando sustentam que quem prescreveu uma coisa está seguro no juízo da alma ainda que se possa dar contra a prescrição a restituição por inteiro, enquanto a prescrição não for rescindida pela restituição por inteiro; e, todavia, há lugar para a restituição contra a prescrição quando o próprio dono, contra quem a prescrição corre, não teve culpa nenhuma nem incorreu em negligência alguma, como logo explicaremos, sobretudo se o dono for maior de vinte e cinco anos. Pois aos menores a própria negligência não prejudica, porque a restituição lhes é concedida para evitar a lesão.
+@n "Restituição por inteiro" (*restitutio in integrum*): o remédio que desfaz a prescrição consumada em favor de quem tinha justa causa; distinto da restituição da coisa ao dono (*restitutio*).
 @n A margem do n. 3 cai na dobra do volume e só se vê um traço do algarismo; o número é deduzido da sequência e do sumário.
 @n "Como logo explicaremos": no parágrafo seguinte (§ 3 da terceira parte), *De restitutione in integrum aduersus praescriptionem*. A restituição do menor, diz o texto, não depende da negligência: é concedida para evitar a lesão.
 
@@ -130,6 +131,7 @@ Aí Felino, *col. 4.*, e Balbo, *de praescript. 4. part. 4. partis princip. quae
 Em terceiro lugar, colige-se da mesma raiz que não se deve admitir a denúncia evangélica contra quem adquiriu por prescrição uma coisa alheia com boa-fé e segundo as condições da lei humana, já que ele de modo nenhum comete pecado ao reter a coisa, ainda que tenha tido ciência de que a coisa era alheia depois de consumada a prescrição; é o que ensinam longamente os doutores *in c. nouit. de iud.*, onde Décio, muito bem, *numer. 11.*, e Baldo, *de praescript. 2. par. 3. part. princ. q. 10.*
 @n "Denúncia evangélica": a correção fraterna de Mt 18, 15-17 levada ao juiz eclesiástico, que por ela podia conhecer de causas temporais em razão do pecado (*ratione peccati*). *C. nouit, de iudiciis*: X 2, 1, 13, a decretal de Inocêncio III que funda essa competência. Sem pecado, não há denúncia.
 @n "A coisa": a impressão tem *rem [ill]am* e *praescripti[on]e* sob uma mancha do papel, lidos pelo contexto; e *alinae* por *alienae*, erro tipográfico corrigido.
+@n "Baldo" (*Bald.*): assim na impressão, que repete ainda o *de* na virada da linha (*Bald. de / de praescript.*, emendado); a obra citada (*de praescript. 2. par. 3. part. princ. q. 10*) e a remissão do trecho 10 (*Francisc. Balbus de praescript. 2. part. 3. part. princi. quaestio 9*) indicam que se deve ler *Balb.*, Francesco Balbo, a conferir.
 
 @p
 
@@ -147,7 +149,7 @@ Em quinto lugar, deduz-se ainda destas coisas que o dono anterior, contra quem a
 @p
 
 @s29
-Em sexto lugar, daqui se poderá ponderar a decisão de Ângelo, *in l. 1. de praescript 30. vel 40. ann.*, onde julga que a exceção de prescrição, mesmo justa, não deve ser admitida perante o arbitrador, que está obrigado a proceder segundo a equidade, como homem de bem; o mesmo sustenta Baldo, *in dict. l. 1. vers. item si causa.* Esta opinião, porém, é falsa, já que o arbítrio de homem de bem deve ser instruído pelas constituições de ambos os direitos, segundo o que notou Alexandre, *in l. si sic legatum. in princ. ff. de legatis 1.*, e Felino, *in capit. 1. col. 2. de constitut.*
+Em sexto lugar, daqui se poderá ponderar a decisão de Ângelo, *in l. 1. de praescript 30. vel 40. ann.*, onde julga que a exceção de prescrição, mesmo justa, não deve ser admitida perante o arbitrador, que está obrigado a proceder segundo a equidade, como homem de bem; o mesmo sustenta Baldo, *in dict. l. 1. vers. item si causa.* Esta opinião, na verdade, é falsa, já que o arbítrio de homem de bem deve ser instruído pelas constituições de ambos os direitos, segundo o que notou Alexandre, *in l. si sic legatum. in princ. ff. de legatis 1.*, e Felino, *in capit. 1. col. 2. de constitut.*
 @n Ângelo: Ângelo degli Ubaldi, comentador do Código (*l. 1, C. de praescriptione triginta vel quadraginta annorum*, C. 7, 39, 1, a conferir). Alexandre: Alexandre Tartagni (de Ímola).
 @n "Arbitrador" (*arbitrator*): o que decide por equidade, *ex aequo et bono*, "como homem de bem" (*vt bonus vir*), por oposição ao árbitro (*arbiter*), que julga segundo o direito.
 
