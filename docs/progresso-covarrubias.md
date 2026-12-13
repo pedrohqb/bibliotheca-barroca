@@ -25,11 +25,18 @@ Os 5 workflows foram parados antes de alguma revisão independente terminar.
   - Saíram do repositório porque estão incompletos e o validador os recusaria. Podem servir de ponto de partida, mas é preciso conferir até onde vão.
 - **Glossário:** 144 lemas, os da calibração; nenhum foi acrescentado pelos agentes.
 
+## Sessão de 12/12/2026 (22h27-23h)
+
+Só revisão independente dos capítulos já em rascunho; produção nova não cabia no tempo.
+
+- **Revistos por segundo agente e publicados (12):** t1-pmf-00, 01, 02, 03, 04, 07, 08, 11, 12, 13, 17, 18. Em cada um: `debate/covarrubias-opera/<id>/revisao.md` (latim corrigido, tradução corrigida, pontos para o Pedro).
+- **Revisão interrompida às 23h (5):** t1-pmf-06, 09, 14, t1-qp-00 e 01. As revisões parciais (e o diff de pmf-14) estão fora do repositório, em `~/bibliotheca-fontes/covarrubias-opera/parciais-revisao-2026-12-12/`. No repositório esses capítulos continuam como rascunho sem revisão.
+
 ## Como retomar
 
 Rodar de novo o mesmo esquema (produtor e revisor por capítulo) com:
 
-- **Revisão** dos 17 capítulos publicados acima;
+- **Revisão** de t1-pmf-06, 09, 14, t1-qp-00 e 01 (os outros 12 já revistos);
 - **Produção e revisão** dos 327 restantes do catálogo, a partir de t1-pmf-05.
 
 O produtor pula o capítulo que já existe em rascunho e vai direto à revisão.
