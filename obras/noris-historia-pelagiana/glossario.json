@@ -1047,5 +1047,43 @@
    "penitência"
   ],
   "nota": "No sentido eclesiástico (o *poenitentiae remedium* concedido aos condenados, hp1-22); \"arrependimento\" só em nota, quando o contexto pedir o ato interior."
+ },
+ {
+  "lema": "impeccantia",
+  "formas": [
+   "impeccantia",
+   "impeccantiae",
+   "impeccantiam"
+  ],
+  "pt": [
+   "impecabilidade"
+  ],
+  "nota": "Termo de Jerônimo (carta 133, a Ctesifonte; prefácio do livro 4 sobre Jeremias) para a tese de que o homem pode viver sem pecado; equivale ao grego ἀναμαρτησία. Mesma forma do Augustinus: \"impecabilidade\", não a dos bem-aventurados, mas a vida sem pecado pelas próprias forças (hp1-01)."
+ },
+ {
+  "lema": "impassibilitas",
+  "formas": [
+   "impassibilitas",
+   "impassibilitatis",
+   "impassibilitatem",
+   "impassibilitate"
+  ],
+  "pt": [
+   "impassibilidade"
+  ],
+  "nota": "A ἀπάθεια dos estoicos e de Evágrio, que Jerônimo aproxima da impecabilidade pelagiana. Mesma forma do Augustinus (hp1-01)."
+ },
+ {
+  "lema": "unio hypostatica",
+  "formas": [
+   "unionem hypostaticam",
+   "hypostaticae unionis",
+   "unio hypostatica",
+   "unione hypostatica"
+  ],
+  "pt": [
+   "união hipostática"
+  ],
+  "nota": "A união do Verbo com a natureza humana na única pessoa de Cristo; Noris a usa contra a tese de que ela foi dada por méritos precedentes (Orígenes, Nestório; hp1-01)."
  }
 ]
