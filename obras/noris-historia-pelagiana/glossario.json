@@ -1085,5 +1085,137 @@
    "união hipostática"
   ],
   "nota": "A união do Verbo com a natureza humana na única pessoa de Cristo; Noris a usa contra a tese de que ela foi dada por méritos precedentes (Orígenes, Nestório; hp1-01)."
+ },
+ {
+  "lema": "tractoria",
+  "formas": [
+   "tractoria",
+   "tractoriam",
+   "tractoriae"
+  ],
+  "pt": [
+   "tratória"
+  ],
+  "nota": "A epistula tractoria de Zósimo (418), carta circular que condenou Celéstio e Pelágio e devia ser subscrita pelos bispos; termo técnico mantido (hp1-14)."
+ },
+ {
+  "lema": "vitium",
+  "formas": [
+   "vitium",
+   "vitio"
+  ],
+  "pt": [
+   "vício",
+   "vícios"
+  ],
+  "nota": "\"Vício\": o defeito da natureza que vem do pecado original; em Agostinho, a concupiscência é *vitium*, não *natura* (va-04). *Vitiosus*, \"vicioso\"; *vitiatus*, \"viciado\"."
+ },
+ {
+  "lema": "habitus",
+  "formas": [
+   "habitus",
+   "habitum",
+   "habitu",
+   "habitualis",
+   "habitualem"
+  ],
+  "pt": [
+   "hábito",
+   "hábitos",
+   "habitual"
+  ],
+  "nota": "Mesma forma do Augustinus: \"hábito\" no sentido escolástico (disposição estável da potência); *habitus vitiosus*, \"hábito vicioso\"; *habitualis*, \"habitual\" (va-04)."
+ },
+ {
+  "lema": "continentia",
+  "formas": [
+   "continentia",
+   "continentiae",
+   "continentiam"
+  ],
+  "pt": [
+   "continência"
+  ],
+  "nota": "\"Continência\": a virtude que resiste à concupiscência e se abstém do uso conjugal; oposta a *concupiscentia* no argumento de Agostinho contra Juliano (va-04). *Pudicitia*, \"pudicícia\"; *castitas*, \"castidade\"."
+ },
+ {
+  "lema": "appetitus sensitivus",
+  "formas": [
+   "appetitus sensitivi",
+   "appetitus sensitivus",
+   "appetitu sensitivo"
+  ],
+  "pt": [
+   "apetite sensitivo"
+  ],
+  "nota": "Termo escolástico: a potência apetitiva da parte sensível, oposta ao *appetitus rationalis*, \"apetite racional\", a vontade (va-04)."
+ },
+ {
+  "lema": "libellus",
+  "formas": [
+   "libellus",
+   "libellum",
+   "libello",
+   "libelli",
+   "libellis"
+  ],
+  "pt": [
+   "libelo",
+   "libelos"
+  ],
+  "nota": "O escrito formal apresentado a um juiz ou ao papa: a profissão de fé de Pelágio e de Celéstio (libellus fidei), a acusação do diácono Paulino a Zósimo. Não \"livrinho\" (hp1-12)."
+ },
+ {
+  "lema": "collatio",
+  "formas": [
+   "collatio",
+   "collationis",
+   "collationi",
+   "Collationi"
+  ],
+  "pt": [
+   "conferência"
+  ],
+  "nota": "A conferência de Cartago de 411 entre bispos católicos e donatistas (*collatio Carthaginensis*), e também as sessões (*collationes*) do V Concílio ecumênico (hp1-04). Não confundir com *conlatio* no sentido de \"comparação\"."
+ },
+ {
+  "lema": "apathia",
+  "formas": [
+   "apathiam",
+   "apathiae",
+   "apathia"
+  ],
+  "pt": [
+   "impassibilidade"
+  ],
+  "nota": "A ἀπάθεια estoica que Jerônimo atribui a Pelágio, a ausência de paixões pela qual o homem estaria sem pecado (hp1-04). \"Impassibilidade\", e não \"apatia\", que no português corrente quer dizer indiferença."
+ },
+ {
+  "lema": "anathema",
+  "formas": [
+   "anathema",
+   "anathemate",
+   "anathematis"
+  ],
+  "pt": [
+   "anátema"
+  ],
+  "nota": "A sentença de exclusão da Igreja; *anathemate percutere*, \"ferir com o anátema\"; *anathema sit*, \"seja anátema\" (hp1-10)."
+ },
+ {
+  "lema": "canon",
+  "formas": [
+   "canon",
+   "canonem",
+   "canones",
+   "canonum",
+   "canonibus",
+   "canone"
+  ],
+  "pt": [
+   "cânon",
+   "cânones"
+  ],
+  "nota": "Decreto de concílio; a atribuição dos cânones africanos a Cartago ou a Milevi é discutida em hp1-10. Não confundir com o cânon das Escrituras."
  }
 ]
