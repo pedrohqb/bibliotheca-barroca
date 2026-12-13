@@ -28,7 +28,7 @@ Quasi in conscientiae iudicio illud obtineat, quod nemo cum aliena iactura locup
 @p
 
 @s5 455
-Ceterum contrariam sententiam possumus non admodum difficili probatione veram esse ostendere, quamobrem in hac quaestione vnicam constituimus conclusionem. Qui rem alienam iuxta legis humanae constitutiones vsuceperit, aut praescripserit, potest iustissime eam possidere in animae iudicio, nec tenetur eam veteri domino restituere, etiamsi sciat rem alienam fuisse.
+Caeterum contrariam sententiam possumus non admodum difficili probatione veram esse ostendere, quamobrem in hac quaestione vnicam constituimus conclusionem. Qui rem alienam iuxta legis humanae constitutiones vsuceperit, aut praescripserit, potest iustissime eam possidere in animae iudicio, nec tenetur eam veteri domino restituere, etiamsi sciat rem alienam fuisse.
 
 @s6 455
 Haec assertio praemittit ad eius veritatem praescriptionem iure humano perfectam titulo, bona fide, et tempore legibus definito, et deinde quod scientia rei alienae habita sit post iam perfectam praescriptionem. Probatur conclusio ex eo, quod lex iusta in animae iudicio vim obtinet, ac seruanda est gloss. communi omnium consensu recepta *in c. quae in ecclesiarum. de const.* S. Thomas. *1. 2. q. 96. artic. 4.* lex vero inducens praescriptionem, iusta est, sicuti iam probauimus: et ea transfert dominium in vsucapientem, igitur haec dominii translatio et in animae iudicio seruari, et rata haberi debet.
