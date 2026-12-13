@@ -94,9 +94,9 @@ Item, vt propositam controuersiam expediamus, poterit patronus laicus habere ius
 @p
 
 @s20 440
-Ex quo infertur, catholicos Hispaniarum Reges etiam si nullum priuilegium a Romanis Pontificibus habuerint ad praesentationem Episcoporum, qui Ecclesiis cathedralibus praesint, posse iure optimo vt Ecclesiarum patronos ius istud ex praescriptione obtinere, licet Ecclesiae, quarum patroni sunt, collegiales, vel cathedrales existant. Hoc enim corollarium deducitur ab his, quae proxime probata fuere. Siquidem Hispaniarum Reges patronatus ius obtinent in Ecclesiis cathedralibus, cum eas erexerint, construxerint, et amplis patrimoniis dotauerint. Quod satis constat ex veterum Historicorum monumentis: atque ex *l. 18. tit. 5. part. 1. l. 3. lib. 1. ord.*{a1} Imo et iure communi Reges sunt patroni maiorum Ecclesiarum sui principatus: quod notant Archi. *in c. lectis. 93[?]. dist.* Bald. *in c. quanto. de iudic. colu. vlt. et in proemio, Rex pacificus. colum. 2.* Anto. Corset. *in tracta. de excellen. Regis. quaest. 34.*
+Ex quo infertur, catholicos Hispaniarum Reges etiam si nullum priuilegium a Romanis Pontificibus habuerint ad praesentationem Episcoporum, qui Ecclesiis cathedralibus praesint, posse iure optimo vt Ecclesiarum patronos ius istud ex praescriptione obtinere, licet Ecclesiae, quarum patroni sunt, collegiales, vel cathedrales existant. Hoc enim corollarium deducitur ab his, quae proxime probata fuere. Siquidem Hispaniarum Reges patronatus ius obtinent in Ecclesiis cathedralibus, cum eas erexerint, construxerint, et amplis patrimoniis dotauerint. Quod satis constat ex veterum Historicorum monumentis: atque ex *l. 18. tit. 5. part. 1. l. 3. lib. 1. ord.*{a1} Imo et iure communi Reges sunt patroni maiorum Ecclesiarum sui principatus: quod notant Archi. *in c. lectis. 93. dist.* Bald. *in c. quanto. de iudic. colu. vlt. et in proemio, Rex pacificus. colum. 2.* Anto. Corset. *in tracta. de excellen. Regis. quaest. 34.*
 @m n. 5[?]
-@a *l. 1. tit. 6. lib. 1. Recop.*
+@a *l. 1. tit. 6. lib. 1. Recopi.*
 
 @p
 
@@ -125,7 +125,7 @@ Etenim et Regis interest nosse, qui sint qui Ecclesias intra eius prouinciam sun
 Caeterum absque vlla controuersia Hispaniarum Reges ius, et quasi possessionem habent ab eo tempore, cuius initium memoriam hominum excedit, eligendi et nominandi eos, qui a Romano Pontifice Episcopatibus sunt praeficiendi, ita quidem, vt nisi a rege nominatus nemo possit his dignitatibus insigniri.
 
 @s27 441
-Hoc vero ius seclusa praescriptione, semoto item Romanorum Pontificum priuilegio deducitur a concilio Toletano *12. cap. 6.* Etenim sub Agathone, aut Leone secundo Rom. Pont. anno primo Heruigii Gothorum regis, qui Hispanias obtinebat, Natiuitatis Domini nostri Iesu Christi anno 685. auctore Roderico Archiepiscopo Toletano *lib. 3. cap. 12.* qui ex Aera Caesaris annum computauit, septingentesimum vigesimumtertium. Toleti celebratum est concilium Toletanum duodecimum, quo decretum est, quod Rex ad Episcopalem dignitatem promouendos eligeret. ipse vero Toletanus Antistes praeuia morum examinatione instituerent.
+Hoc vero ius seclusa praescriptione, semoto item Romanorum Pontificum priuilegio deducitur a concilio Toletano *12. cap. 6.* Etenim sub Agathone, aut Leone secundo Rom. Pont. anno primo Heruigii Gothorum regis, qui Hispanias obtinebat, Natiuitatis Domini nostri Iesu Christi anno 685. auctore Roderico Archiepiscopo Toletano *lib. 3. cap. 12.* qui ex Aera Caesaris annum computauit, septingentesimum vigesimumtertium. Toleti celebratum est concilium Toletanum duodecimum, quo decretum est, quod Rex ad Episcopalem dignitatem promouendos eligeret. ipse vero Toletanus Antistes praeuia morum examinatione institueret.
 @m n. 6
 
 @s28 441
@@ -173,7 +173,7 @@ Nec quicquam refert quod Fred. *cons. 234.* Corn. *cons. 47. l. 3. col. 2.* et D
 @p
 
 @s40 442
-Secunda conclusio: In Ecclesia quae libera non est, nec olim fuerit, sed patronos habuit, ius patronatus etiam a laicis potest praescriptione acquiri aduersus priorem, et verum patronum. Hanc opinionem constat asseruisse, et probasse omnes auctores, vno dempto Archidiacono: quorum mentionem feci ad comprobationem, et authoritatem primae conclusionis: atque ideo eam esse communem, omniumque consensu receptam opinor. et probatur *in d. cap. cura. de iure patron.* aliisque rationibus, quas commemorat Caesar Lambert. *de iure patro. 2. par. 1. lib. 1. q. art. 1.* quamuis Archid. sententiam velit defendere Panormit. *in d. c. querelam. de elect. colum. 3.*
+Secunda conclusio: In Ecclesia quae libera non est, nec olim fuerit, sed patronos habuit, ius patronatus etiam a laicis potest praescriptione acquiri aduersus priorem, et verum patronum. Hanc opinionem constat asseruisse, et probasse omnes auctores, vno dempto Archidiacono: quorum mentionem feci ad comprobationem, et authoritatem primae conclusionis: atque ideo eam esse communem, omniumque consensu receptam opinor. et probatur *in d. cap. cura. de iure patron.* aliisque rationibus, quas commemorat Caesar Lambert. *de iure patro. 2. par. 1. lib. 1. 1[?]. q. art. 1.* quamuis Archid. sententiam velit defendere Panormit. *in d. c. querelam. de elect. colum. 3.*
 @m n. 8
 
 @p
