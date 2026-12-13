@@ -806,5 +806,143 @@
    "sacramentos"
   ],
   "nota": "\"Sacramento\" (batismo, Eucaristia). *Sumptio* da Eucaristia: \"recepção\"; *realis sumptio*, \"recepção real\", oposta à participação espiritual (va-14)."
+ },
+ {
+  "lema": "gratia sanctificans",
+  "formas": [
+   "gratiam sanctificantem",
+   "gratia sanctificans",
+   "gratiae sanctificantis",
+   "gratia sanctificante"
+  ],
+  "pt": [
+   "graça santificante"
+  ],
+  "nota": "Termo escolástico: a graça que torna justo e santo; aparece na questão da santificação de Jeremias e de João Batista no ventre materno (va-33)."
+ },
+ {
+  "lema": "intentio",
+  "formas": [
+   "intentio",
+   "intentionis",
+   "intentionem",
+   "intentione"
+  ],
+  "pt": [
+   "intenção"
+  ],
+  "nota": "A intenção do ministro (ou de quem recebe) na teologia dos sacramentos: *intentio faciendi quod facit Ecclesia*, \"intenção de fazer o que faz a Igreja\" (va-17)."
+ },
+ {
+  "lema": "cupiditas",
+  "formas": [
+   "cupiditas",
+   "cupiditatis",
+   "cupiditatem",
+   "cupiditate",
+   "cupiditati",
+   "cupiditates"
+  ],
+  "pt": [
+   "cupidez",
+   "cupidezes"
+  ],
+  "nota": "Mesma forma do Augustinus: \"cupidez\", o amor desordenado da criatura, oposto à caridade; distinta de *concupiscentia* (\"concupiscência\") e de *libido* (\"libido\"), que Agostinho no livro 1 *Do livre-arbítrio* define como *improbanda cupiditas* (va-21)."
+ },
+ {
+  "lema": "lex aeterna",
+  "formas": [
+   "lex aeterna",
+   "legem aeternam",
+   "legis aeternae",
+   "aeterna lex",
+   "aeterna lege"
+  ],
+  "pt": [
+   "lei eterna"
+  ],
+  "nota": "\"Lei eterna\": em Agostinho (*Do livre-arbítrio*, livro 1), a lei divina pela qual é justo que todas as coisas sejam ordenadíssimas, oposta à lei temporal ou civil (va-21)."
+ },
+ {
+  "lema": "moderamen inculpatae tutelae",
+  "formas": [
+   "moderamine inculpatae tutelae",
+   "moderamen inculpatae tutelae"
+  ],
+  "pt": [
+   "moderação de uma defesa inculpável"
+  ],
+  "nota": "Fórmula do direito comum para a legítima defesa: \"com a moderação de uma defesa inculpável\", isto é, sem exceder o necessário para repelir a agressão (va-21)."
+ },
+ {
+  "lema": "tradux",
+  "formas": [
+   "traducem",
+   "traduce"
+  ],
+  "pt": [
+   "transmissão"
+  ],
+  "nota": "A transmissão da alma dos pais aos filhos (o traducianismo), oposta à criação de cada alma por Deus: *ex traduce*, \"por transmissão\"; *tradux animarum*, \"transmissão das almas\"; o verbo *traduci*, \"ser transmitido\". *Propago*, *propagatio*, \"propagação\" (va-13)."
+ },
+ {
+  "lema": "electio",
+  "formas": [
+   "electio",
+   "electionis",
+   "electionem",
+   "electione"
+  ],
+  "pt": [
+   "eleição"
+  ],
+  "nota": "\"Eleição\": a escolha gratuita de Deus (Rm 9,11, *secundum electionem propositum Dei*), correlata da predestinação e oposta à reprovação (va-32)."
+ },
+ {
+  "lema": "poena damni",
+  "formas": [
+   "poena damni",
+   "poenam damni"
+  ],
+  "pt": [
+   "pena de dano"
+  ],
+  "nota": "Termo escolástico: a privação da visão de Deus, distinta da *poena sensus*, \"pena de sentido\" (va-32, Báñez)."
+ },
+ {
+  "lema": "massa",
+  "formas": [
+   "massa",
+   "massam"
+  ],
+  "pt": [
+   "massa"
+  ],
+  "nota": "A *massa* agostiniana (*massa peccatorum*, *massa damnata*): o gênero humano inteiro, réu em Adão, de que Deus faz vasos de honra e de desonra (Rm 9,21). *Conspersio*, a massa amassada, fica \"massa\" também, com nota (va-32)."
+ },
+ {
+  "lema": "gratia operans",
+  "formas": [
+   "gratiae operantis",
+   "gratia operans",
+   "gratiam operantem"
+  ],
+  "pt": [
+   "graça operante"
+  ],
+  "nota": "\"Graça operante\": a graça com que Deus opera em nós, como agente, o primeiro bom movimento da vontade, distinta da cooperante (*gratia cooperans*, \"graça cooperante\"). Na disputa com Doni sobre Sadoleto (va-23): os inícios da fé vêm *ex spiritu gratiae operantis*."
+ },
+ {
+  "lema": "gratia praeveniens",
+  "formas": [
+   "praeveniente Dei gratia",
+   "gratia praeveniens",
+   "gratiam praevenientem",
+   "gratiae praevenientis"
+  ],
+  "pt": [
+   "graça preveniente"
+  ],
+  "nota": "\"Graça preveniente\": a graça que antecede toda boa vontade e a move (va-23, carta de Sadoleto a Contarini). O verbo *praevenire*, \"prevenir\", no sentido de \"antecipar-se\"."
  }
 ]
