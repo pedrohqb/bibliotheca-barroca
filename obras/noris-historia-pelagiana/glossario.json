@@ -1567,5 +1567,74 @@
    "mestres da milícia"
   ],
   "nota": "O comandante-geral do exército imperial (*magister militum*), título de Vitaliano e de Justiniano sob Justino; \"mestre da milícia\", como em hp1-12 (hp2-18)."
+ },
+ {
+  "lema": "Schismatici",
+  "formas": [
+   "Schismatici",
+   "Schismaticorum",
+   "Schismaticos",
+   "Schismaticis",
+   "schismatici",
+   "schismaticorum",
+   "schismaticos",
+   "schismaticis",
+   "Schismatico",
+   "Schismaticus",
+   "schismaticus"
+  ],
+  "pt": [
+   "cismáticos",
+   "cismático",
+   "cismática"
+  ],
+  "nota": "Os bispos de Aquileia, Venécia e Ístria que, em defesa dos Três Capítulos, romperam a comunhão com Roma depois do V Concílio; *schisma*, \"cisma\" (ds-09e, como em ds-09f)."
+ },
+ {
+  "lema": "Apocrisarius",
+  "formas": [
+   "Apocrisarius",
+   "Apocrisarium",
+   "Apocrisarii"
+  ],
+  "pt": [
+   "apocrisiário"
+  ],
+  "nota": "O representante permanente do papa junto ao imperador, em Constantinopla (Gregório Magno sob Pelágio II); \"apocrisiário\" (ds-09e)."
+ },
+ {
+  "lema": "Exarchus",
+  "formas": [
+   "Exarchus",
+   "Exarcho",
+   "Exarchum",
+   "Exarchi",
+   "Exarchatum"
+  ],
+  "pt": [
+   "exarca",
+   "exarcas",
+   "exarcado"
+  ],
+  "nota": "O governador imperial da Itália bizantina, com sede em Ravena (Esmaragdo, Romano, Calínico); *Exarchatus*, \"exarcado\" (ds-09e)."
+ },
+ {
+  "lema": "regula",
+  "formas": [
+   "regula",
+   "regulam",
+   "regulae",
+   "regulas",
+   "regulis",
+   "regularum",
+   "Regula",
+   "Regulam",
+   "Regulae"
+  ],
+  "pt": [
+   "regra",
+   "regras"
+  ],
+  "nota": "A regra monástica (de Agostinho, de Pacômio, de Cesário, de Tarnate); distinta das \"constituições\" ou \"estatutos\" (*constitutiones*, *statuta*) particulares de cada casa, distinção que está no centro do argumento de Noris sobre os monges da Gália (hp2-03)."
  }
 ]
