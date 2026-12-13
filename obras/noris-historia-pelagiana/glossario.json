@@ -979,18 +979,6 @@
   "nota": "Mesma forma do Augustinus: a transgressão de uma lei conhecida (Rm 4,15). *Praevaricationis gratia* (Gl 3,19), \"por causa da prevaricação\" (va-08)."
  },
  {
-  "lema": "adjutorium",
-  "formas": [
-   "adjutorium",
-   "adjutorio",
-   "adjutorii"
-  ],
-  "pt": [
-   "auxílio"
-  ],
-  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca: \"auxílio\", como *auxilium*. Em especial o *adjutorium sine quo non* dado a Adão e aos anjos (*De correptione et gratia* 11-12), distinto do *adjutorium quo* dos que perseveram (va-20)."
- },
- {
   "lema": "potentia proxime expedita",
   "formas": [
    "potentia proxime expedita",
@@ -1001,5 +989,63 @@
    "potência proximamente expedita"
   ],
   "nota": "Fórmula de Noris (cap. 3 das *Vindiciae* e va-20): o poder desimpedido e imediato de perseverar no bem, que Adão tinha pelo auxílio recebido e que o gênero humano perdeu pelo pecado original; a sua privação é pena do pecado original e permanece depois do batismo. *Ad perseverandum*, \"para perseverar\"; *potentia* fica \"potência\", como no Augustinus (*potentia voluntatis*)."
+ },
+ {
+  "lema": "approbatio",
+  "formas": [
+   "approbatio",
+   "approbationem",
+   "approbatione",
+   "approbationi",
+   "approbationibus"
+  ],
+  "pt": [
+   "aprovação",
+   "aprovações"
+  ],
+  "nota": "\"Aprovação\": o reconhecimento da doutrina de Agostinho pela Sé Apostólica e pelos concílios (Celestino, Hormisdas, Orange), que os modernos (Annat, Moraines) restringem; tema dos caps. 6 a 8 das Vindiciae (va-36). O verbo *approbare*, \"aprovar\"; *commendatio*, \"recomendação\"."
+ },
+ {
+  "lema": "possibilitas",
+  "formas": [
+   "possibilitas",
+   "possibilitatem",
+   "possibilitate",
+   "possibilitatis"
+  ],
+  "pt": [
+   "possibilidade"
+  ],
+  "nota": "Termo de Pelágio (*posse*, *velle*, *esse*): a capacidade natural de não pecar, que Deus dá com a natureza e que, para Pelágio, a graça só ajuda; *naturae possibilitas*, \"possibilidade da natureza\" (hp1-15)."
+ },
+ {
+  "lema": "Manichaei",
+  "formas": [
+   "Manichaei",
+   "Manichaeis",
+   "Manichaeorum",
+   "Manichaeos",
+   "Manichaeas",
+   "Manichaeus"
+  ],
+  "pt": [
+   "maniqueus",
+   "maniqueu",
+   "maniqueia",
+   "maniqueias"
+  ],
+  "nota": "Os seguidores de Mani e o adjetivo correspondente (hp1-22: *sordes Manichaeas*, \"sujeira maniqueia\"). Mani (*Manes*, gen. *Manetis*) fica \"Mani\"."
+ },
+ {
+  "lema": "poenitentia",
+  "formas": [
+   "poenitentia",
+   "poenitentiae",
+   "poenitentiam"
+  ],
+  "pt": [
+   "penitência"
+  ],
+  "nota": "No sentido eclesiástico (o *poenitentiae remedium* concedido aos condenados, hp1-22); \"arrependimento\" só em nota, quando o contexto pedir o ato interior."
  }
 ]
