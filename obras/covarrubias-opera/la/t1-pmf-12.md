@@ -11,7 +11,7 @@ transcricao: provisoria
 ---
 
 @s1 436
-Summaria. 1 Successor vniuersalis non potest praescribere rem a defuncto mala fide possessam. 2 Haeres tenetur ex persona defuncti, et quatenus. 3 Fructuarius haeres an vsucapere possit, et ibi intellect. leg. neque fructuarium C. de vsufruct. 4 Haeres eius, qui precario possidet, an intelligatur domino possidere. 5 Mala fides defuncti non obstat haeredi bona fide praescribenti annis triginta. 6 Quid de haerede conficiente Inuentarium. 7 Mala fides praesumpta vel ficta ipsius defuncti, non nocet haeredi. 8 Successori singulari, an noceat mala fides authoris. 9 Missus in possessionem ex causa noxali, vel damni infecti, an praescribat mala fide? Et ibi intellectus leg. et generaliter ff. de noxalibus.
+Summaria. 1 Successor vniuersalis non potest praescribere rem a defuncto mala fide possessam. 2 Haeres tenetur ex persona defuncti, et quatenus. 3 Fructuarius haeres an vsucapere possit, et ibid intellect. leg. neque fructuarium C. de vsufruct. 4 Haeres eius, qui precario possidet, an intelligatur domino possidere. 5 Mala fides defuncti non obstat haeredi bona fide praescribenti annis triginta. 6 Quid de haerede conficiente Inuentarium. 7 Mala fides praesumpta vel ficta ipsius defuncti, non nocet haeredi. 8 Successori singulari, an noceat mala fides authoris. 9 Missus in possessionem ex causa noxali, vel damni infecti, an praescribat mala fide? Et inibi intellectus leg. et generaliter ff. de noxalibus.
 
 @p
 
@@ -46,7 +46,7 @@ Denique vt haec breuiter absoluam, ni fallor, minime procedit argumentatio ista:
 @p
 
 @s10 437
-Sed et communi opinioni adhuc adstipulatur text. *in l. neque fructuarium. Cod. de vsufruct.* cuius hic est contextus: Neque fructuarium ad obtinendam proprietatem rerum, quarum vsumfructum habet, neque successores eius, vlla temporis ex causa tenentes praescriptio munit, quo in loco Pau. de Cast. scribit: quod si is, qui possidebat precario nomine, mortuus est, et haeredes eius per triginta annos, et vltra etiam praecariam ignorantes possederunt proprio nomine, non propterea rem ipsam praescripserunt, ea ratione, quod cum defunctus nomine precario tenuerit rem, eius haeredes censentur eodem modo tenuisse, licet tenuerint vt domini: quia non superueniente noua causa non interuerterunt possessionem: sicuti nec defunctus potuisset mutare causam possessionis. *in l. nemo. Cod. de acquir. possess.*
+Sed et communi opinioni adhuc adstipulatur text. *in l. neque fructuarium. Cod. de vsufruct.* cuius hic est contextus: Neque fructuarium ad obtinendam proprietatem rerum, quarum vsumfructum habet, neque successores eius, vlla temporis ex causa tenentes praescriptio munit, quo in loco Pau. de Cast. scribit: quod si is, qui possidebat precario nomine, mortuus est, et haeredes eius per triginta annos, et vltra etiam praecariam ignorantes possederunt proprio nomine, non propterea rem ipsam praescripserunt, ea ratione, quod cum defunctus nomine precario tenuerit rem, eius haeredes censentur eodem modo tenuisse, licet tenuerint vt domini: quia non superueniente noua causa non interuerterunt possessionem: sicuti nec defunctus potuisset mutare causam possessionis. *in nemo. Cod. de acquir. possess.*
 @m n. 3
 
 @s11 437
@@ -69,7 +69,7 @@ sicuti in specie voluerunt Ancharan. *in capit. cum venissent. de restitut. spol
 Qua distinctione vtuntur Bartol. *in dict. l. si de eo. §. si forte.* Panormit. *in dict. capitul. cum venissent. colum. penultim. et vltim.* Paul. Castr. *consilio 10. columna secunda, libro 1.* Matth. Afflict. *decisio. 40. colum. penult. versicul. praeterea ex negligentia.* Andr. Tiraquel. *in 3. part. de constitut. limitat. 21. numer. 8.* Quo fit, vt minime impediatur praescriptio. ex ratione Paul. Castrens. *in dict. l. neque fructuarium.* saltem ex eo tempore, quo haeres proprio nomine inceperit possidere. idcirco communis sententia dubia videtur adhuc.
 
 @s17 437
-Nam et opinionem Dyni *in hac regul.* praeter supra citatos sequuntur Alexand. *in consilio 110. num. 7.* et ibi Carol. Molin. *lib. 1.* idem Alexand. *in consil. 39. num. 2. libr. 2.* et alii per Balbum relati. licet idem Alex. in aliis responsis communem fuerit secutus. Imo nullam esse inter ius Canonicum, et Ciuile hac in re differentiam asserit Carolus Molinae. *in dict. consil. 4. colum. 1.* sentiens etiam iure ciuili admittendam fore opinionem Dyni. Tandem ex hac disputatione sunt aliquot explicanda, quae ab omnibus ad examen huius quaestionis adducuntur.
+Nam et opinionem Dyni *in hac regul.* praeter supra citatos sequuntur Alexand. *in consilio 110. num. 7.* et ibi Carol. Molin. *lib. 1.* idem Alexand. *in consil. 39. num. 2. libr. 2.* et alii per Balbum relati. licet idem Alex. in aliis responsis communem fuerit secutus. Imo nullam esse inter ius Canonicum, et Ciuile hac in re differentiam asserit Carolus Molinae. *in dict. cons. 4. colum. 1.* sentiens etiam iure ciuili admittendam fore opinionem Dyni. Tandem ex hac disputatione sunt aliquot explicanda, quae ab omnibus ad examen huius quaestionis adducuntur.
 
 @p
 
