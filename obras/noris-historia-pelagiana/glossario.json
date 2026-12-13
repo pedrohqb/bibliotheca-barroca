@@ -944,5 +944,62 @@
    "graça preveniente"
   ],
   "nota": "\"Graça preveniente\": a graça que antecede toda boa vontade e a move (va-23, carta de Sadoleto a Contarini). O verbo *praevenire*, \"prevenir\", no sentido de \"antecipar-se\"."
+ },
+ {
+  "lema": "adjutorium",
+  "formas": [
+   "adjutorium",
+   "adjutorio",
+   "adjutorii",
+   "auxilium",
+   "auxilio",
+   "auxilii",
+   "auxilia",
+   "auxiliis"
+  ],
+  "pt": [
+   "auxílio",
+   "auxílios"
+  ],
+  "nota": "Mesma forma do Augustinus: *adjutorium* e *auxilium* vertidos ambos por \"auxílio\". *Adjutorium sine quo non* e *quo*, \"auxílio sem o qual não\" e \"pelo qual\" (De correptione et gratia 11–12); *auxilium proxime sufficiens*, \"auxílio proximamente suficiente\"; *auxilia remota*, \"auxílios remotos\" (va-08)."
+ },
+ {
+  "lema": "praevaricatio",
+  "formas": [
+   "praevaricatio",
+   "praevaricationis",
+   "praevaricatorem",
+   "praevaricatores"
+  ],
+  "pt": [
+   "prevaricação",
+   "prevaricador",
+   "prevaricadores"
+  ],
+  "nota": "Mesma forma do Augustinus: a transgressão de uma lei conhecida (Rm 4,15). *Praevaricationis gratia* (Gl 3,19), \"por causa da prevaricação\" (va-08)."
+ },
+ {
+  "lema": "adjutorium",
+  "formas": [
+   "adjutorium",
+   "adjutorio",
+   "adjutorii"
+  ],
+  "pt": [
+   "auxílio"
+  ],
+  "nota": "Forma fixada no glossário do Augustinus desta Bibliotheca: \"auxílio\", como *auxilium*. Em especial o *adjutorium sine quo non* dado a Adão e aos anjos (*De correptione et gratia* 11-12), distinto do *adjutorium quo* dos que perseveram (va-20)."
+ },
+ {
+  "lema": "potentia proxime expedita",
+  "formas": [
+   "potentia proxime expedita",
+   "potentiae proxime expeditae",
+   "potentiam proxime expeditam"
+  ],
+  "pt": [
+   "potência proximamente expedita"
+  ],
+  "nota": "Fórmula de Noris (cap. 3 das *Vindiciae* e va-20): o poder desimpedido e imediato de perseverar no bem, que Adão tinha pelo auxílio recebido e que o gênero humano perdeu pelo pecado original; a sua privação é pena do pecado original e permanece depois do batismo. *Ad perseverandum*, \"para perseverar\"; *potentia* fica \"potência\", como no Augustinus (*potentia voluntatis*)."
  }
 ]
