@@ -434,5 +434,377 @@
    "semipelagianismo"
   ],
   "nota": "Mesma forma do Augustinus (Semi-Pelagiani → semipelagianos); a impressão de Noris escreve sem hífen."
+ },
+ {
+  "lema": "excessus",
+  "formas": [
+   "excessus",
+   "excessum",
+   "excessu"
+  ],
+  "pt": [
+   "excesso",
+   "excessos"
+  ],
+  "nota": "A acusação dos modernos que Noris discute no cap. 3 das Vindiciae: Agostinho teria falado \"com excesso\" (*cum excessu*, *per excessum*), passando da medida contra os pelagianos. Sempre \"excesso\"; o verbo *excedere* (*excesserit*), \"exceder-se\"."
+ },
+ {
+  "lema": "praevisio",
+  "formas": [
+   "praevisio",
+   "praevisionem",
+   "praevisione"
+  ],
+  "pt": [
+   "previsão"
+  ],
+  "nota": "A previsão dos méritos (*ante praevisa merita*, *ante meritorum praevisionem*) na questão da predestinação à glória. \"Previsão\"; *praevisa merita*, \"méritos previstos\". Não confundir com *praescientia* (\"presciência\")."
+ },
+ {
+  "lema": "delectatio",
+  "formas": [
+   "delectatio",
+   "delectatione",
+   "delectationes",
+   "delectationibus",
+   "delectationem"
+  ],
+  "pt": [
+   "deleite",
+   "deleites"
+  ],
+  "nota": "Mesma forma do Augustinus (\"deleite\"); o verbo *delectare*, \"deleitar\". *Delectatio morosa*: ver *cogitatio morosa*."
+ },
+ {
+  "lema": "cogitatio morosa",
+  "formas": [
+   "morosas",
+   "morosa",
+   "morosae"
+  ],
+  "pt": [
+   "morosos",
+   "moroso"
+  ],
+  "nota": "*Cogitationes morosae*, *delectationes morosae* (va-16): os pensamentos ou deleites em que a mente se demora (*mora*) com complacência, sem querer a obra; termo da teologia moral. \"Pensamentos morosos\", \"deleites morosos\", com nota na primeira ocorrência."
+ },
+ {
+  "lema": "peccatum mortale",
+  "formas": [
+   "peccatum mortale"
+  ],
+  "pt": [
+   "pecado mortal"
+  ],
+  "nota": "\"Pecado mortal\"; oposto a *peccatum veniale*, \"pecado venial\"."
+ },
+ {
+  "lema": "peccatum veniale",
+  "formas": [
+   "peccatum veniale"
+  ],
+  "pt": [
+   "pecado venial"
+  ],
+  "nota": "\"Pecado venial\"."
+ },
+ {
+  "lema": "advertentia",
+  "formas": [
+   "advertentia",
+   "advertentiae"
+  ],
+  "pt": [
+   "advertência"
+  ],
+  "nota": "Termo da teologia moral: a percepção pela mente da malícia do ato, condição do pecado mortal (*plena advertentia*, \"plena advertência\"). O verbo *advertere* (*plene advertit*), \"perceber\"."
+ },
+ {
+  "lema": "damnatio",
+  "formas": [
+   "damnatio",
+   "damnationem",
+   "damnationis",
+   "damnatione"
+  ],
+  "pt": [
+   "condenação"
+  ],
+  "nota": "Mesma forma do Augustinus: \"condenação\", no sentido teológico (*aeterna damnatio*, \"condenação eterna\"); o verbo *damnari*, \"ser condenado\"."
+ },
+ {
+  "lema": "flagitium",
+  "formas": [
+   "flagitium",
+   "flagitia",
+   "flagitii"
+  ],
+  "pt": [
+   "torpeza",
+   "torpezas"
+  ],
+  "nota": "Mesma forma do Augustinus: \"torpeza\", o pecado que corrompe o próprio sujeito, em par com *facinus*, \"crime\"."
+ },
+ {
+  "lema": "voluptas",
+  "formas": [
+   "voluptas",
+   "voluptatis",
+   "voluptatem",
+   "voluptate"
+  ],
+  "pt": [
+   "prazer",
+   "prazeres"
+  ],
+  "nota": "Mesma forma do Augustinus: \"prazer\". Distinto de *delectatio*, \"deleite\", e de *libido*, \"libido\" (va-10)."
+ },
+ {
+  "lema": "concupiscentia",
+  "formas": [
+   "concupiscentia",
+   "concupiscentiae",
+   "concupiscentiam"
+  ],
+  "pt": [
+   "concupiscência"
+  ],
+  "nota": "Mesma forma do Augustinus: \"concupiscência\"."
+ },
+ {
+  "lema": "libido",
+  "formas": [
+   "libido",
+   "libidinis",
+   "libidinem",
+   "libidine",
+   "libidini"
+  ],
+  "pt": [
+   "libido"
+  ],
+  "nota": "Mesma forma do Augustinus: \"libido\", o desejo carnal desordenado; quase sinônimo de *concupiscentia carnis*."
+ },
+ {
+  "lema": "poena sensus",
+  "formas": [
+   "poena sensus",
+   "poenam sensus"
+  ],
+  "pt": [
+   "pena de sentido"
+  ],
+  "nota": "Termo escolástico: a pena sensível (tormento), distinta da *poena damni* (privação da visão de Deus); recorre na questão das crianças mortas sem batismo."
+ },
+ {
+  "lema": "peccatum originale",
+  "formas": [
+   "peccatum originale",
+   "originale peccatum",
+   "peccati originalis",
+   "originalis peccati",
+   "peccato originali",
+   "peccatum originis",
+   "peccati originis"
+  ],
+  "pt": [
+   "pecado original"
+  ],
+  "nota": "Mesma forma do Augustinus. *Peccatum originis* também \"pecado original\" (va-05)."
+ },
+ {
+  "lema": "reatus",
+  "formas": [
+   "reatus",
+   "reatum",
+   "reatu"
+  ],
+  "pt": [
+   "reato"
+  ],
+  "nota": "Mesma forma do Augustinus: \"reato\", o estado de quem é réu de um pecado; *reatus culpae*, \"reato da culpa\" (va-05)."
+ },
+ {
+  "lema": "poena",
+  "formas": [
+   "poena",
+   "poenae",
+   "poenam",
+   "poenas",
+   "poenis",
+   "poenalis",
+   "poenales",
+   "poenalibus"
+  ],
+  "pt": [
+   "pena",
+   "penas",
+   "penal",
+   "penais"
+  ],
+  "nota": "Mesma forma do Augustinus: \"pena\", o castigo do pecado; *poenalis*, \"penal\". *Supplicium* fica \"suplício\" (va-05)."
+ },
+ {
+  "lema": "status naturae purae",
+  "formas": [
+   "statu naturae purae",
+   "status naturae purae",
+   "statum naturae purae",
+   "statu purae naturae",
+   "status purae naturae"
+  ],
+  "pt": [
+   "estado de natureza pura"
+  ],
+  "nota": "Mesma forma do Augustinus: a hipótese escolástica do homem criado sem graça nem pecado (va-05)."
+ },
+ {
+  "lema": "novitas",
+  "formas": [
+   "novitas",
+   "novitatis",
+   "novitatem",
+   "novitate"
+  ],
+  "pt": [
+   "novidade"
+  ],
+  "nota": "\"Novidade\": a doutrina nova, sem apoio nos Padres anteriores, de que os modernos acusam Agostinho (*novitatis accusare*, \"acusar de novidade\") (va-28)."
+ },
+ {
+  "lema": "antilogia",
+  "formas": [
+   "antilogia",
+   "antilogiae",
+   "antilogiam",
+   "antilogias",
+   "antilogiis"
+  ],
+  "pt": [
+   "antilogia",
+   "antilogias"
+  ],
+  "nota": "Contradição entre passagens de um mesmo autor, acusação dos modernos contra Agostinho; mantém-se \"antilogia\" para distinguir de *contradictio* (\"contradição\"), que Noris usa ao lado (va-02)."
+ },
+ {
+  "lema": "demeritum",
+  "formas": [
+   "demeritum",
+   "demerita",
+   "demeritorum",
+   "demeritis"
+  ],
+  "pt": [
+   "demérito",
+   "deméritos"
+  ],
+  "nota": "Mesma forma do Augustinus: \"demérito\"; *praescientia demeritorum*, \"presciência dos deméritos\" (va-02)."
+ },
+ {
+  "lema": "gratia sufficiens",
+  "formas": [
+   "gratia sufficiens",
+   "gratiae sufficientis",
+   "gratiam sufficientem",
+   "gratia sufficienti"
+  ],
+  "pt": [
+   "graça suficiente"
+  ],
+  "nota": "Mesma forma do Augustinus. *Pure sufficiens*, \"puramente suficiente\"; *remote sufficiens*, \"remotamente suficiente\" (va-02)."
+ },
+ {
+  "lema": "concursus generalis",
+  "formas": [
+   "concursus generalis",
+   "generalis Dei concursus",
+   "concursu generali",
+   "concursum generalem",
+   "generalem concursum"
+  ],
+  "pt": [
+   "concurso geral"
+  ],
+  "nota": "Mesma forma do Augustinus: \"concurso geral\" (de Deus), a cooperação comum de Deus com toda ação da criatura, distinta da graça especial (va-31, André de Vega)."
+ },
+ {
+  "lema": "philautia",
+  "formas": [
+   "philautia",
+   "philautiae",
+   "philautiam"
+  ],
+  "pt": [
+   "amor-próprio"
+  ],
+  "nota": "\"Amor-próprio\" (grego φιλαυτία, como em va-01): a complacência desordenada em si e nas próprias virtudes, raiz da soberba. Distinto de *amor sui*, \"amor de si\" (Agostinho, *De civitate Dei* 14,28) (va-06)."
+ },
+ {
+  "lema": "infidelis",
+  "formas": [
+   "infideles",
+   "infidelium",
+   "infidelibus",
+   "infidelem"
+  ],
+  "pt": [
+   "infiéis",
+   "infiel"
+  ],
+  "nota": "\"Infiéis\": os que não têm fé (pagãos, filósofos, gentios), na questão das virtudes e obras dos infiéis (va-06). *Gentiles*, \"gentios\"; *pagani*, \"pagãos\"."
+ },
+ {
+  "lema": "inanis gloria",
+  "formas": [
+   "inanis gloriae",
+   "inani gloria",
+   "inanem gloriam"
+  ],
+  "pt": [
+   "vanglória"
+  ],
+  "nota": "\"Vanglória\": buscar o louvor dos outros pelas boas obras; par de *philautia*, a glória buscada em si mesmo (va-06)."
+ },
+ {
+  "lema": "auxilium sufficiens",
+  "formas": [
+   "auxilia sufficientia",
+   "auxilium sufficiens",
+   "auxilio sufficienti",
+   "auxiliis sufficientibus"
+  ],
+  "pt": [
+   "auxílios suficientes",
+   "auxílio suficiente"
+  ],
+  "nota": "Par de *gratia sufficiens*, \"graça suficiente\": o auxílio que dá o poder sem o efeito, proposto a todos os adultos (Driedo, em va-29)."
+ },
+ {
+  "lema": "timor servilis",
+  "formas": [
+   "timor servilis",
+   "timorem servilem",
+   "timore servili"
+  ],
+  "pt": [
+   "temor servil"
+  ],
+  "nota": "\"Temor servil\": o que teme a pena, distinto do temor filial ou casto; questão escolástica sobre se é bom e meritório (va-29)."
+ },
+ {
+  "lema": "sacramentum",
+  "formas": [
+   "Sacramentum",
+   "Sacramenti",
+   "Sacramento",
+   "Sacramenta",
+   "Sacramentis",
+   "sacramento"
+  ],
+  "pt": [
+   "sacramento",
+   "sacramentos"
+  ],
+  "nota": "\"Sacramento\" (batismo, Eucaristia). *Sumptio* da Eucaristia: \"recepção\"; *realis sumptio*, \"recepção real\", oposta à participação espiritual (va-14)."
  }
 ]
