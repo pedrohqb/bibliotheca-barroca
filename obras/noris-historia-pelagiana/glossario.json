@@ -1371,5 +1371,86 @@
    "indiferença"
   ],
   "nota": "A indiferença da vontade ou do livre-arbítrio (o poder de querer ou não querer, de escolher o bem ou o mal), que os molinistas tinham por necessária à liberdade e Noris aproxima da tese de Orígenes e Pelágio (hp1-01, ds-12)."
+ },
+ {
+  "lema": "concellita",
+  "formas": [
+   "concellitae",
+   "concellitis",
+   "syncellitis",
+   "syncellitae"
+  ],
+  "pt": [
+   "companheiro de cela",
+   "companheiros de cela"
+  ],
+  "nota": "Os monges de Lérins que viveram juntos na ilha (Hilário, Fausto, Vicente, Euquério); Noris usa *concellita* e a forma grega *syncellita* no mesmo sentido (hp2-02). Não confundir com *syncellus*, o cargo de assistente de um bispo ou patriarca."
+ },
+ {
+  "lema": "Laura",
+  "formas": [
+   "Laura",
+   "Lauram",
+   "Laurae",
+   "lauram",
+   "laura"
+  ],
+  "pt": [
+   "laura",
+   "lauras"
+  ],
+  "nota": "Colônia de anacoretas em celas dispersas e separadas umas das outras, como Noris explica (ds-01); a *maxima Laura* de São Sabas é a \"Grande Laura\" e a *Laura Nova*, a \"Nova Laura\" dos origenistas. Mantém-se o termo técnico."
+ },
+ {
+  "lema": "Apocrysarius",
+  "formas": [
+   "Apocrysarius",
+   "Apocrysarium",
+   "Apocrysarii",
+   "Apocrisiarius",
+   "Apocrisiarium",
+   "Apocrisiarii"
+  ],
+  "pt": [
+   "apocrisiário",
+   "apocrisiários"
+  ],
+  "nota": "O representante permanente do papa (ou de outro patriarca) junto à corte imperial de Constantinopla, como o diácono Pelágio junto de Justiniano (ds-01). Liberato diz também *responsalis* (na citação de ds-01, *responsario*), que se traduz \"responsal\"."
+ },
+ {
+  "lema": "Judicatum",
+  "formas": [
+   "Judicatum",
+   "Judicati",
+   "Judicato"
+  ],
+  "pt": [
+   "Judicato"
+  ],
+  "nota": "O *Judicatum* do papa Vigílio (11 de abril de 548), em que condenou os Três Capítulos e que depois retirou: \"Judicato\", com maiúscula, como nome de documento, em paralelo com *Constitutum*, \"Constituto\" (ds-08)."
+ },
+ {
+  "lema": "Acephali",
+  "formas": [
+   "Acephali",
+   "Acephalos",
+   "Acephalorum",
+   "Acephalis"
+  ],
+  "pt": [
+   "acéfalos"
+  ],
+  "nota": "Os monofisitas que rejeitaram o Concílio de Calcedônia e ficaram sem patriarca (\"sem cabeça\"); Noris os iguala aos *Haesitantes*, \"hesitantes\" (ds-09a). Com minúscula, como os demais nomes de seita."
+ },
+ {
+  "lema": "Haesitantes",
+  "formas": [
+   "Haesitantes",
+   "Haesitantium"
+  ],
+  "pt": [
+   "hesitantes"
+  ],
+  "nota": "Os monofisitas que recusavam o Concílio de Calcedônia (gr. *diakrinómenoi*), o mesmo grupo dos *Acephali*, \"acéfalos\" (ds-09a, segundo Leôncio, *De sectis*)."
  }
 ]
