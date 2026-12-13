@@ -37,12 +37,12 @@ O Gemini só foi aceito na R1 na terceira tentativa, com autorização do Pedro.
 
 - [gemini:R1:O8], item 3 (§ 26): *ut pareat* não é erro por *pateat*; *paret*, "é evidente", é latim corrente. Na R2, os dois revisores concordaram.
 
-## Acolhidas, não aplicadas
+## Acolhidas na rodada final, aplicadas depois do debate
 
-Vieram na rodada final e não passaram por nova revisão. Por isso não estão no texto publicado; ficam para o Pedro decidir.
+Vieram na rodada final e não passaram por nova revisão. Foram aplicadas em 12/12/2026, com autorização do Pedro ("terminar a tradução").
 
-- § 7, nota: *Serm. 5 de Verb. Apost.* é o sermão 154,1,1 (maurina). Os dois revisores confirmaram na R2; a nota ainda diz "153 ou 154 (os revisores divergem)".
-- § 20, notas: Hilário, carta 226,9; Próspero, carta 225,7 (e 225,9 para Hilário de Arles). Confirmados pelos dois na R2; as notas ainda dizem "parágrafo a conferir". No § 13, a citação de Próspero é 225,2.
+- § 7, nota: *Serm. 5 de Verb. Apost.* é o sermão 154,1,1 (maurina). Os dois revisores confirmaram na R2.
+- § 20, notas: Hilário, carta 226,9; Próspero, carta 225,7 (e 225,9 para Hilário de Arles). Confirmados pelos dois na R2. No § 13, a citação de Próspero é 225,2.
 - § 17 ([codex:R2:O1], alta): *neque per ipsum stetit, quin… compesceret* exclui a culpa de Agostinho, mas não afirma que as agitações cessaram. Proposta: "e fez tudo o que dele dependia para apaziguar as agitações nascidas ali, enviando…".
 - § 16 ([codex:R2:O2]): "pois não se pode culpar o Sol por a toupeira não o ver".
 - § 18 ([codex:R2:O3]): *ab intentione… doctrinae suae* fica "do empenho em sustentar a sua doutrina veracíssima e fidelíssima".
