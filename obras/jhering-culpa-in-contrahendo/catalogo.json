@@ -1,0 +1,68 @@
+[
+  {
+    "id": "c00",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "Einleitung",
+    "titulo": "Culpa in contrahendo oder Schadensersatz bei nichtigen oder nicht zur Perfection gelangten Verträgen",
+    "colunas": "1-8",
+    "paginas": "10-17",
+    "palavras": 1768,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n9"
+  },
+  {
+    "id": "c01",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "I",
+    "titulo": "Unmittelbarer Inhalt des Quellenmaterials",
+    "colunas": "8-22",
+    "paginas": "17-31",
+    "palavras": 3017,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n16"
+  },
+  {
+    "id": "c02",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "II",
+    "titulo": "Begründung der Theorie der culpa in contrahendo",
+    "colunas": "23-56",
+    "paginas": "32-65",
+    "palavras": 7039,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n31"
+  },
+  {
+    "id": "c03-1",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "III (1)",
+    "titulo": "Casuistik der culpa in contrahendo",
+    "colunas": "56-82",
+    "paginas": "65-91",
+    "palavras": 6038,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n64"
+  },
+  {
+    "id": "c03-2",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "III (2)",
+    "titulo": "Casuistik der culpa in contrahendo",
+    "colunas": "82-106",
+    "paginas": "91-115",
+    "palavras": 5417,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n90"
+  },
+  {
+    "id": "c04",
+    "tomo": "IV",
+    "livro": "Jahrbücher, Bd. 4",
+    "capitulo": "Nachtrag",
+    "titulo": "Nachtrag",
+    "colunas": "106-112",
+    "paginas": "115-121",
+    "palavras": 1575,
+    "scan": "https://archive.org/details/jahrbcherfrdied00jhergoog/page/n114"
+  }
+]

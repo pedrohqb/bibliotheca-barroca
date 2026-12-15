@@ -22,6 +22,14 @@ O texto latino é uma transcrição normalizada para leitura, não diplomática:
 
 Limitação do projeto: a transcrição é conferida pelo agente que a faz e, depois, no debate (os revisores apontam leituras suspeitas, e quem aplica o resultado confere na imagem do scan antes de corrigir o latim). Não há conferência humana integral contra o scan; o Pedro corrige só o defeito que perceber. O campo `transcricao` fica `provisoria` e só passa a `conferida` se o capítulo for conferido inteiro por uma pessoa; o site não mostra esse campo.
 
+## Transcrição do alemão (obras pandectísticas; a confirmar pelo Pedro, ver `docs/calibracao-pandectistica.md`)
+
+- Fraktur em letra comum; *ſ* → *s*; ligaduras desfeitas; grafia da impressão mantida (*Theil*, *seyn*, *Daseyn*), sem modernizar.
+- Espaçado (*Sperrsatz*, inclusive Antiqua espaçada) → `*…*`; se só parte de um composto está espaçada, marca-se a palavra inteira. Palavras em Antiqua dentro da Fraktur ficam sem marcação.
+- Cabeçalho corrente e número de página fora do texto; hifenização de fim de linha desfeita. Trecho = parágrafo da impressão.
+- Notas do autor com `@r` (chamada `{r1}`, por trecho; citações de fontes e literatura como impressas, só a prosa se traduz). No Jhering, a nota abre com o número impresso, porque o autor remete a notas por número.
+- O OCR (MDZ, Internet Archive) é só ponto de partida e sempre se confere contra a imagem: erros típicos são *tz* lido como *k*, *s* ou *z*, *J* como *I*, *x* como *r*. Defeito do exemplar e erro de impressão ficam como estão, com `@n`.
+
 ## Tradução
 
 **Registro.** Português culto, mas legível e atual: o de um bom ensaio de hoje, não o de um texto do século XIX.

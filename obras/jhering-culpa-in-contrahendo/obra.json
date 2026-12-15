@@ -1,0 +1,31 @@
+{
+  "id": "jhering-culpa-in-contrahendo",
+  "autor": "Rudolf von Jhering",
+  "autor_pt": "Rudolf von Jhering",
+  "titulo": "Culpa in contrahendo oder Schadensersatz bei nichtigen oder nicht zur Perfection gelangten Verträgen",
+  "titulo_pt": "Culpa in contrahendo, ou indenização em contratos nulos ou não aperfeiçoados",
+  "descricao": "O artigo de 1861 em que Jhering funda a responsabilidade pela culpa na formação do contrato: quem, por culpa, causa a nulidade de um contrato ou impede que ele se aperfeiçoe responde pelo dano da outra parte. Origem da doutrina da responsabilidade pré-contratual.",
+  "referencia": "pagina",
+  "lang": "de",
+  "edicao_base": {
+    "titulo": "Jahrbücher für die Dogmatik des heutigen römischen und deutschen Privatrechts, Bd. 4",
+    "local": "Jena",
+    "local_pt": "Jena",
+    "impressor": "Mauke",
+    "ano": "1861",
+    "exemplar": "Internet Archive (digitalização de exemplar de biblioteca, via Google Livros)",
+    "urn": "",
+    "nota": "Artigo nas pp. 1-112. Reimpresso em Gesammelte Aufsätze aus den Jahrbüchern für die Dogmatik, Bd. 1 (Jena, Fischer, 1881), pp. 327-425, usada só como apoio de leitura; a base é a impressão de 1861."
+  },
+  "idiomas": {
+    "la": "Alemão",
+    "pt": "Português"
+  },
+  "licenca": {
+    "transcricao": "CC BY-NC-ND 4.0",
+    "traducao": "CC BY-NC-ND 4.0"
+  },
+  "traducoes_cotejadas": [
+    "Francês: O. de Meulenaere, *De la culpa in contrahendo ou des dommages-intérêts dans les conventions nulles ou qui n'arrivent pas à perfection*, em Jhering, *Œuvres choisies*, t. 1 (Paris, Marescq aîné, 1893)."
+  ]
+}
