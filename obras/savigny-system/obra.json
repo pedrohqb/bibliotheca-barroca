@@ -1,0 +1,28 @@
+{
+  "id": "savigny-system",
+  "autor": "Friedrich Carl von Savigny",
+  "autor_pt": "Friedrich Carl von Savigny",
+  "titulo": "System des heutigen römischen Rechts",
+  "titulo_pt": "Sistema do direito romano atual",
+  "descricao": "A exposição sistemática do direito romano tal como ainda vigorava no século XIX: fontes do direito, interpretação, relações jurídicas, pessoas, fatos jurídicos, ações e conflito de leis no espaço e no tempo. Obra central da Escola Histórica e base da pandectística.",
+  "referencia": "pagina",
+  "lang": "de",
+  "edicao_base": {
+    "titulo": "System des heutigen römischen Rechts",
+    "local": "Berlin",
+    "local_pt": "Berlim",
+    "impressor": "Veit und Comp.",
+    "ano": "1840–1849",
+    "exemplar": "Bayerische Staatsbibliothek, digitalizado pelo Münchener DigitalisierungsZentrum (MDZ)",
+    "urn": "",
+    "nota": "Oito volumes; não houve segunda edição revista pelo autor"
+  },
+  "idiomas": {
+    "la": "Alemão",
+    "pt": "Português"
+  },
+  "licenca": {
+    "transcricao": "CC BY-NC-ND 4.0",
+    "traducao": "CC BY-NC-ND 4.0"
+  }
+}

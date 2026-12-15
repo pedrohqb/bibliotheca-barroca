@@ -13,7 +13,7 @@ A lista de fontes, com os identificadores de cada volume, também está em `docs
 - **Tradução do original alemão**, nunca de uma tradução. As traduções históricas servem ao cotejo, trecho a trecho; nada se copia delas, e divergência de sentido entre elas vai em `@n`.
 - **Sem debate entre IAs** (regra do Pedro de 2026-11-27, no `CRITERIOS.md`): as duas obras têm traduções existentes, então são traduzidas do alemão, comparadas com elas e ficam `estado: cotejada` ("tradução com comparações" no site). As edições efetivamente cotejadas vão em `obra.json` → `traducoes_cotejadas` e no `processo` de cada capítulo.
 - Registro, fidelidade, glossário fixo, notas e limitações: os do `CRITERIOS.md`.
-- Domínio público pelo critério brasileiro (Lei 9.610/98, art. 41: autor morto até 1955). Cumprem: Savigny († 1861), Windscheid († 1892), Scialoja († 1933), Fadda († 1931), Bensa († 1928), Holloway († 1893). Guenoux, Mesía, Poley, Rattigan e Guthrie publicaram entre 1840 e 1884; as datas de morte deles se conferem na etapa 0, antes de entrarem em `traducoes_cotejadas`.
+- Domínio público pelo critério brasileiro (Lei 9.610/98, art. 41: autor morto até 1955). Cumprem: Savigny († 1861), Windscheid († 1892), Scialoja († 1933), Fadda († 1931), Bensa († 1928), Holloway († 1893). Guenoux, Mesía, Poley, Rattigan e Guthrie publicaram entre 1840 e 1884. Conferido em 2026-12-14: Rattigan (1842–1904, [Online Books](https://onlinebooks.library.upenn.edu/webbin/who/Rattigan%2c%20W%2e%20H%2e%20%28William%20Henry%29%2c%20Sir%2c%201842%2d1904)) e Guthrie (1835–1908, *Dictionary of National Biography*, supl. 1912). **Guenoux, Mesía e Poley: datas ainda não achadas**; não entram em `traducoes_cotejadas` sem isso.
 
 ## As obras e as edições de base
 

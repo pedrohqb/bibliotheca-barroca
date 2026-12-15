@@ -1,0 +1,310 @@
+[
+  {
+    "lema": "Rechtsverhältniß",
+    "formas": [
+      "Rechtsverhältniß",
+      "Rechtsverhältnisses",
+      "Rechtsverhältnisse",
+      "Rechtsverhältnissen"
+    ],
+    "pt": [
+      "relação jurídica",
+      "relações jurídicas"
+    ],
+    "nota": "Savigny, §§ 4 e 52–53."
+  },
+  {
+    "lema": "Rechtsinstitut",
+    "formas": [
+      "Rechtsinstitut",
+      "Rechtsinstituts",
+      "Rechtsinstitutes",
+      "Rechtsinstitute",
+      "Rechtsinstituten"
+    ],
+    "pt": [
+      "instituto jurídico",
+      "institutos jurídicos"
+    ],
+    "nota": "Savigny, § 5."
+  },
+  {
+    "lema": "Rechtsquelle",
+    "formas": [
+      "Rechtsquelle",
+      "Rechtsquellen"
+    ],
+    "pt": [
+      "fonte do direito",
+      "fontes do direito"
+    ],
+    "nota": "Sempre \"fonte do direito\"."
+  },
+  {
+    "lema": "Volksgeist",
+    "formas": [
+      "Volksgeist",
+      "Volksgeiste",
+      "Volksgeistes"
+    ],
+    "pt": [
+      "espírito do povo"
+    ],
+    "nota": "Manter o termo alemão em nota na primeira ocorrência."
+  },
+  {
+    "lema": "Gewohnheitsrecht",
+    "formas": [
+      "Gewohnheitsrecht",
+      "Gewohnheitsrechts",
+      "Gewohnheitsrechtes",
+      "Gewohnheitsrechte"
+    ],
+    "pt": [
+      "direito consuetudinário"
+    ],
+    "nota": "Sempre \"direito consuetudinário\"."
+  },
+  {
+    "lema": "gemeines Recht",
+    "formas": [
+      "gemeines Recht",
+      "gemeinen Rechts",
+      "gemeinen Recht",
+      "gemeine Recht"
+    ],
+    "pt": [
+      "direito comum"
+    ],
+    "nota": "Sempre \"direito comum\"."
+  },
+  {
+    "lema": "heutiges römisches Recht",
+    "formas": [
+      "heutiges Römisches Recht",
+      "heutigen Römischen Rechts",
+      "heutigen römischen Rechts",
+      "heutige Römische Recht"
+    ],
+    "pt": [
+      "direito romano atual"
+    ],
+    "nota": "Sempre \"direito romano atual\"."
+  },
+  {
+    "lema": "Rechtsfähigkeit",
+    "formas": [
+      "Rechtsfähigkeit"
+    ],
+    "pt": [
+      "capacidade de direito"
+    ],
+    "nota": "Aprovado pelo Pedro em 2026-12-14."
+  },
+  {
+    "lema": "Handlungsfähigkeit",
+    "formas": [
+      "Handlungsfähigkeit"
+    ],
+    "pt": [
+      "capacidade de agir"
+    ],
+    "nota": "Aprovado pelo Pedro em 2026-12-14."
+  },
+  {
+    "lema": "Geschäftsfähigkeit",
+    "formas": [
+      "Geschäftsfähigkeit"
+    ],
+    "pt": [
+      "capacidade negocial"
+    ],
+    "nota": "Aprovado pelo Pedro em 2026-12-14."
+  },
+  {
+    "lema": "juristische Person",
+    "formas": [
+      "juristische Person",
+      "juristischen Person",
+      "juristische Personen",
+      "juristischen Personen"
+    ],
+    "pt": [
+      "pessoa jurídica",
+      "pessoas jurídicas"
+    ],
+    "nota": "Sempre \"pessoa jurídica\"."
+  },
+  {
+    "lema": "Rechtsgeschäft",
+    "formas": [
+      "Rechtsgeschäft",
+      "Rechtsgeschäfts",
+      "Rechtsgeschäftes",
+      "Rechtsgeschäfte",
+      "Rechtsgeschäften"
+    ],
+    "pt": [
+      "negócio jurídico",
+      "negócios jurídicos"
+    ],
+    "nota": "Sempre \"negócio jurídico\"."
+  },
+  {
+    "lema": "Willenserklärung",
+    "formas": [
+      "Willenserklärung",
+      "Willenserklärungen"
+    ],
+    "pt": [
+      "declaração de vontade",
+      "declarações de vontade"
+    ],
+    "nota": "Sempre \"declaração de vontade\"."
+  },
+  {
+    "lema": "Irrthum",
+    "formas": [
+      "Irrthum",
+      "Irrthums",
+      "Irrthumes",
+      "Irrthümer",
+      "Irrthümern"
+    ],
+    "pt": [
+      "erro"
+    ],
+    "nota": "Sempre \"erro\"."
+  },
+  {
+    "lema": "Anspruch",
+    "formas": [
+      "Anspruch",
+      "Anspruchs",
+      "Anspruches",
+      "Ansprüche",
+      "Ansprüchen"
+    ],
+    "pt": [
+      "pretensão",
+      "pretensões"
+    ],
+    "nota": "Aprovado pelo Pedro em 2026-12-14."
+  },
+  {
+    "lema": "Klage",
+    "formas": [
+      "Klage",
+      "Klagen"
+    ],
+    "pt": [
+      "ação",
+      "ações"
+    ],
+    "nota": "Sempre \"ação\"."
+  },
+  {
+    "lema": "Klagerecht",
+    "formas": [
+      "Klagerecht",
+      "Klagrecht",
+      "Klagerechts",
+      "Klagrechts"
+    ],
+    "pt": [
+      "direito de ação"
+    ],
+    "nota": "Sempre \"direito de ação\"."
+  },
+  {
+    "lema": "Einrede",
+    "formas": [
+      "Einrede",
+      "Einreden"
+    ],
+    "pt": [
+      "exceção",
+      "exceções"
+    ],
+    "nota": "Sempre \"exceção\"."
+  },
+  {
+    "lema": "Verjährung",
+    "formas": [
+      "Verjährung"
+    ],
+    "pt": [
+      "prescrição"
+    ],
+    "nota": "Sempre \"prescrição\"."
+  },
+  {
+    "lema": "Ersitzung",
+    "formas": [
+      "Ersitzung"
+    ],
+    "pt": [
+      "usucapião"
+    ],
+    "nota": "Sempre \"usucapião\"."
+  },
+  {
+    "lema": "Besitz",
+    "formas": [
+      "Besitz",
+      "Besitzes"
+    ],
+    "pt": [
+      "posse"
+    ],
+    "nota": "Sempre \"posse\"."
+  },
+  {
+    "lema": "Eigenthum",
+    "formas": [
+      "Eigenthum",
+      "Eigenthums",
+      "Eigenthumes"
+    ],
+    "pt": [
+      "propriedade"
+    ],
+    "nota": "Sempre \"propriedade\"."
+  },
+  {
+    "lema": "Obligation",
+    "formas": [
+      "Obligation",
+      "Obligationen"
+    ],
+    "pt": [
+      "obrigação",
+      "obrigações"
+    ],
+    "nota": "Sempre \"obrigação\"."
+  },
+  {
+    "lema": "Schenkung",
+    "formas": [
+      "Schenkung",
+      "Schenkungen"
+    ],
+    "pt": [
+      "doação",
+      "doações"
+    ],
+    "nota": "Sempre \"doação\"."
+  },
+  {
+    "lema": "Wiedereinsetzung in den vorigen Stand",
+    "formas": [
+      "Wiedereinsetzung",
+      "Restitution"
+    ],
+    "pt": [
+      "restituição por inteiro",
+      "restituição"
+    ],
+    "nota": "*In integrum restitutio*."
+  }
+]
