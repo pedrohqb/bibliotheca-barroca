@@ -15,7 +15,7 @@ Etapa 1 do `docs/plano-pandectistica.md`: Jhering, *Culpa in contrahendo* (intei
 
 ## Achados que importam
 
-1. **Defeito do exemplar (Savigny, p. 6, § 4)**: duas linhas em corpo menor, estranhas ao texto, aparecem coladas depois de "angehörenden". Não foram transcritas; Scialoja confirma a leitura ("…fonti giuridiche ad esso pertinenti"). Está em `@n`.
+1. **Leitura corrigida (Savigny, p. 6, § 4)**: as duas linhas em corpo menor e em duas colunas no pé da p. 6 foram tomadas, na calibração, por fragmento estranho colado ao exemplar. Na produção, o agente dos §§ 1–3 e a imagem mostraram que são o fim da nota (a) do § 3 (que começa na p. 5), e a nota do § 4 foi corrigida. Lição: antes de declarar defeito do exemplar, ler a nota anterior.
 2. **OCR**: o OCR do MDZ e o de 1881 leem *tz* como *k*, *s* ou *z* ("Gesek", "Schadensersak", "benußt") e *J* como *I*. Só a conferência pela imagem corrige.
 3. **Páginas do PDF do Jhering**: página do PDF = S + 9 (S. 1 é a p. 10; a p. 9 está em branco). Links de scan e catálogo já acertados.
 4. **Meulenaere traduziu o texto de 1881, não o de 1861**. Diverge do alemão de 1861 em remissões de página, números de artigos de projeto de lei (1881 trocou o projeto de Nuremberg pelo Código Comercial promulgado) e em pequenas leituras; os pontos de sentido estão em `@n`. Num caso (o telegrama do c00) Meulenaere acrescenta por conta própria um erro (*haufen* "quer dizer comprar").

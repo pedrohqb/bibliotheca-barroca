@@ -306,5 +306,451 @@
       "restituição"
     ],
     "nota": "*In integrum restitutio*."
+  },
+  {
+    "lema": "Rechtsregel",
+    "formas": [
+      "Rechtsregel",
+      "Rechtsregeln"
+    ],
+    "pt": [
+      "regra de direito",
+      "regras de direito"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Rechtssatz",
+    "formas": [
+      "Rechtssatz",
+      "Rechtssatzes",
+      "Rechtssätze"
+    ],
+    "pt": [
+      "regra jurídica",
+      "regras jurídicas"
+    ],
+    "nota": "Jhering; distinto de Rechtsregel. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Rechtsfall",
+    "formas": [
+      "Rechtsfall",
+      "Rechtsfalls",
+      "Rechtsfälle"
+    ],
+    "pt": [
+      "caso jurídico",
+      "casos jurídicos"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Urtheil",
+    "formas": [
+      "Urtheil",
+      "Urtheils",
+      "Urtheile",
+      "Urtheilen"
+    ],
+    "pt": [
+      "juízo",
+      "sentença"
+    ],
+    "nota": "\"Sentença\" quando é ato do juiz (richterliches Urtheil); \"juízo\" na operação lógica. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Befugniß",
+    "formas": [
+      "Befugniß",
+      "Befugnisse"
+    ],
+    "pt": [
+      "faculdade",
+      "faculdades"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Subsumtion",
+    "formas": [
+      "Subsumtion",
+      "Subsumption"
+    ],
+    "pt": [
+      "subsunção"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Gesammtanschauung",
+    "formas": [
+      "Gesammtanschauung",
+      "Anschauung"
+    ],
+    "pt": [
+      "visão de conjunto",
+      "visão"
+    ],
+    "nota": "Anschauung simples: visão. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Unrecht",
+    "formas": [
+      "Unrecht",
+      "Unrechts"
+    ],
+    "pt": [
+      "ilícito",
+      "injusto"
+    ],
+    "nota": "Ilícito, como fato jurídico (Jhering); injusto, como categoria geral oposta a Recht (Savigny § 52). Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Schadensersatz",
+    "formas": [
+      "Schadensersatz",
+      "Schadensersatzes"
+    ],
+    "pt": [
+      "indenização",
+      "indenizações"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Schaden",
+    "formas": [
+      "Schaden",
+      "Schadens",
+      "Schäden"
+    ],
+    "pt": [
+      "dano",
+      "danos"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Ersatz",
+    "formas": [
+      "Ersatz",
+      "Ersatzes",
+      "Schadloshaltung"
+    ],
+    "pt": [
+      "ressarcimento"
+    ],
+    "nota": "Ersatz simples e Schadloshaltung; Schadensersatz é indenização. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Verschulden",
+    "formas": [
+      "Verschulden",
+      "Verschuldung",
+      "Verschuldens"
+    ],
+    "pt": [
+      "culpa"
+    ],
+    "nota": "Schuld no sentido de dívida (Schulden) não entra: é dívida. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Vertrag",
+    "formas": [
+      "Vertrag",
+      "Vertrags",
+      "Verträge",
+      "Verträgen",
+      "Contract",
+      "Contracte",
+      "Contracts"
+    ],
+    "pt": [
+      "contrato",
+      "contratos"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Perfection",
+    "formas": [
+      "Perfection"
+    ],
+    "pt": [
+      "perfeição"
+    ],
+    "nota": "zur Perfection gelangen: chegar a aperfeiçoar-se. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Contrahent",
+    "formas": [
+      "Contrahent",
+      "Contrahenten"
+    ],
+    "pt": [
+      "contratante",
+      "contratantes"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Offerte",
+    "formas": [
+      "Offerte",
+      "Offerten"
+    ],
+    "pt": [
+      "oferta",
+      "ofertas"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Verbindlichkeit",
+    "formas": [
+      "Verbindlichkeit",
+      "Verbindlichkeiten"
+    ],
+    "pt": [
+      "obrigação",
+      "obrigações"
+    ],
+    "nota": "\"Força vinculante\" só para a abstrakte Verbindlichkeit do contrato, com nota. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Gültigkeit",
+    "formas": [
+      "Gültigkeit"
+    ],
+    "pt": [
+      "validade"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Ungültigkeit",
+    "formas": [
+      "Ungültigkeit"
+    ],
+    "pt": [
+      "invalidade"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Nichtigkeit",
+    "formas": [
+      "Nichtigkeit"
+    ],
+    "pt": [
+      "nulidade"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Erfüllung",
+    "formas": [
+      "Erfüllung"
+    ],
+    "pt": [
+      "cumprimento"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Erfüllungsinteresse",
+    "formas": [
+      "Erfüllungsinteresse",
+      "positive Vertragsinteresse"
+    ],
+    "pt": [
+      "interesse no cumprimento",
+      "interesse contratual positivo"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "negatives Vertragsinteresse",
+    "formas": [
+      "negative Vertragsinteresse",
+      "negatives Vertragsinteresse"
+    ],
+    "pt": [
+      "interesse contratual negativo"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Bote",
+    "formas": [
+      "Bote",
+      "Boten"
+    ],
+    "pt": [
+      "mensageiro",
+      "mensageiros"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Versehen",
+    "formas": [
+      "Versehen"
+    ],
+    "pt": [
+      "lapso",
+      "lapsos"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Depesche",
+    "formas": [
+      "Depesche",
+      "Depeschen"
+    ],
+    "pt": [
+      "telegrama",
+      "telegramas"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Darlehn",
+    "formas": [
+      "Darlehn",
+      "Darlehen",
+      "Darlehns"
+    ],
+    "pt": [
+      "mútuo",
+      "mútuos"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Contractsklage",
+    "formas": [
+      "Contractsklage",
+      "Contraktsklage"
+    ],
+    "pt": [
+      "ação contratual"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Auslobung",
+    "formas": [
+      "Auslobung"
+    ],
+    "pt": [
+      "promessa pública de recompensa"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Vertrauen",
+    "formas": [
+      "Vertrauen"
+    ],
+    "pt": [
+      "confiança"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Zuverlässigkeit",
+    "formas": [
+      "Zuverlässigkeit"
+    ],
+    "pt": [
+      "confiabilidade"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Haftung",
+    "formas": [
+      "Haftung"
+    ],
+    "pt": [
+      "responsabilidade"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Leistung",
+    "formas": [
+      "Leistung",
+      "Leistungen"
+    ],
+    "pt": [
+      "prestação",
+      "prestações"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Verkehr",
+    "formas": [
+      "Verkehr"
+    ],
+    "pt": [
+      "tráfico"
+    ],
+    "nota": "Jhering: tráfico contratual e extracontratual. Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Stellvertreter",
+    "formas": [
+      "Stellvertreter"
+    ],
+    "pt": [
+      "representante"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Vollmacht",
+    "formas": [
+      "Vollmacht"
+    ],
+    "pt": [
+      "procuração"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Kläger",
+    "formas": [
+      "Kläger"
+    ],
+    "pt": [
+      "demandante"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Beklagter",
+    "formas": [
+      "Beklagter",
+      "Beklagten"
+    ],
+    "pt": [
+      "réu"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
+  },
+  {
+    "lema": "Schriftsteller",
+    "formas": [
+      "Schriftsteller"
+    ],
+    "pt": [
+      "autor"
+    ],
+    "nota": "Proposto na calibração de 2026-12-15 e aceito pelo Pedro (\"Vamos embora\")."
   }
 ]

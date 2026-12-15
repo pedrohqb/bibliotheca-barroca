@@ -24,5 +24,12 @@
   "licenca": {
     "transcricao": "CC BY-NC-ND 4.0",
     "traducao": "CC BY-NC-ND 4.0"
-  }
+  },
+  "traducoes_cotejadas": [
+    "Italiano: Vittorio Scialoja, *Sistema del diritto romano attuale*, 8 vols. (Turim, Unione Tipografico-Editrice, 1886-1898).",
+    "Francês: Charles Guenoux, *Traité de droit romain*, 8 tomos, 2ª ed. (Paris, Firmin Didot, 1855-1860).",
+    "Espanhol: Jacinto Mesía e Manuel Poley, *Sistema del derecho romano actual*, 6 tomos (Madri, Góngora, 1878-1879), traduzido do francês de Guenoux.",
+    "Inglês: William Holloway, *System of the Modern Roman Law*, vol. I (Madras, Higginbotham, 1867); William Henry Rattigan, *Jural Relations* (vol. II, Londres, Wildy, 1884); William Guthrie, *Private International Law* (vol. VIII, Edimburgo, Clark, 1880).",
+    "Cada capítulo indica no cabeçalho as traduções efetivamente cotejadas. A tradução portuguesa é feita do alemão; as demais servem ao cotejo, e as divergências de sentido entre elas vão em nota."
+  ]
 }

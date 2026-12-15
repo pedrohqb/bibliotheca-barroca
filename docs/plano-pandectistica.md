@@ -233,7 +233,7 @@ Na VM, como nas outras obras: `~/bibliotheca-fontes/savigny-system/` e `~/biblio
 
 1. Original: texto do OCR do MDZ, dividido em trechos pelos parágrafos, com a página de cada trecho; notas do autor separadas com as âncoras.
 2. Conferência contra a imagem da página, linha a linha (texto e notas), pelos critérios acima.
-3. Cotejo: trechos correspondentes de cada tradução de apoio à vista (Savigny: Scialoja e Guenoux sempre; Mesía-Poley e o inglês do volume, quando houver; Windscheid: Fadda-Bensa). Onde o OCR da tradução falhar, ler a imagem.
+3. Cotejo **de todas as traduções disponíveis** para o trecho (regra do Pedro, 2026-12-15: "tem que cotejar tudo"); o campo `processo` de cada capítulo lista só as traduções efetivamente cotejadas nele, e `obra.json` → `traducoes_cotejadas` é atualizado à medida que cada tradução entra ou deixa de entrar na obra. Trechos correspondentes de cada tradução de apoio à vista (Savigny: Scialoja e Guenoux sempre; Mesía-Poley e o inglês do volume, quando houver; Windscheid: Fadda-Bensa). Onde o OCR da tradução falhar, ler a imagem.
 4. Tradução em `pt/`, pelo `CRITERIOS.md` e pelo glossário; `processo: Primeira versão com Claude, feita do alemão e cotejada com as traduções de <as usadas, com ano>`; `estado: cotejada`; divergências de sentido entre as traduções antigas que dependam de interpretação vão em `@n`.
 5. `node tools/validar.mjs` e `node tools/build.mjs`; commit só dos arquivos da obra e push.
 
