@@ -226,7 +226,7 @@ Um glossário **comum às duas obras** (Windscheid segue a terminologia de Savig
 Na VM, como nas outras obras: `~/bibliotheca-fontes/savigny-system/` e `~/bibliotheca-fontes/windscheid-pandekten/`, cada uma com:
 
 - `ocr/<vol>/<n>.hocr` e `ocr/<vol>.json` (texto por página, do MDZ) e `paginas.json` (imagem → página impressa, do manifesto);
-- `apoio/pdf/` e `apoio/txt/` por tradução (Scialoja, Guenoux, Mesía-Poley, ingleses; Fadda-Bensa): os PDFs do Pedro vão para `apoio/pdf/` (os do Windscheid, em `windscheid-pandekten/apoio/pdf/fadda-bensa-*.pdf`; os do Savigny, em `savigny-system/apoio/pdf/mesia-poley-tomo-*.pdf`); os do Internet Archive e da BDL, baixados pelo Chromium da VM;
+- `apoio/pdf/` e `apoio/txt/` por tradução (Scialoja, Guenoux, Mesía-Poley, ingleses; Fadda-Bensa): os PDFs do Pedro vão para `apoio/pdf/` (os do Windscheid, em `windscheid-pandekten/apoio/pdf/fadda-bensa-*.pdf`; os do Savigny, em `savigny-system/apoio/pdf/mesia-poley-tomo-*.pdf`); os do Internet Archive e da BDL, baixados por script (ou pelo Chromium da VM);
 - `apoio/<sigla>-indice.json`: § → volume e página de cada tradução (pelos cabeçalhos correntes do OCR, como no Digesto), que alimenta a concordância.
 
 ## Fluxo de cada §
@@ -247,6 +247,24 @@ Na VM, como nas outras obras: `~/bibliotheca-fontes/savigny-system/` e `~/biblio
 | 3. Fechamento | auditoria de uniformidade dos termos | relatório ao Pedro |
 
 Tamanho: cerca de 4.300 páginas de scan no Savigny e 2.150 no Windscheid, com notas extensas; a contagem de palavras sai do OCR na etapa 0. Lote de sessão sugerido: até 10 mil palavras alemãs, terminando no fim de um §.
+
+## Estado da etapa 0 (2026-12-15)
+
+Feito, para `savigny-system`:
+
+- `tools/` e `site/` adaptados (notas `@r`, `lang` do original); `obra.json`, `glossario.json` (26 lemas) e `catalogo.json` criados.
+- OCR do MDZ completo (4.300 páginas, vols. 1–8).
+- `catalogo.json`: 414 capítulos (400 §§ e 14 Beylagen), 977.147 palavras (I 101.138; II 132.357; III 119.519; IV 154.319; V 158.315; VI 124.814; VII 69.718; VIII 116.967). Títulos e limites são provisórios (saem do OCR): conferir cada § na imagem ao produzir. Início só aproximado nos §§ 289, 351 e 376.
+- Beylagen: I–XIV nos vols. 1–5; os vols. 6–8 não têm.
+- Traduções em `~/bibliotheca-fontes/savigny-system/apoio/`: Scialoja (8 vols., Biblioteca Digitale Lombarda, PDF com texto); Guenoux (t. 1–8) e Mesía-Poley (t. 1–6), do Internet Archive; Holloway (vol. 1), Rattigan (vol. 2) e Guthrie (vol. 8, 1880).
+- Jhering, em `~/bibliotheca-fontes/jhering-culpa-in-contrahendo/apoio/`: *Jahrbücher* Bd. 4 (1861) e Meulenaere (1893). Os PDFs não têm camada de texto; o texto está em `apoio/txt/`. O OCR do alemão em Fraktur é ruim: transcrever pela imagem.
+
+Falta:
+
+- Datas de morte de Guenoux, Mesía e Poley (sem elas não entram em `traducoes_cotejadas`).
+- Índices `apoio/<sigla>-indice.json` (§ → volume e página de cada tradução).
+- Windscheid: nada baixado nem catalogado.
+- Calibração (etapa 1), depois da aprovação do Pedro.
 
 ## Decisões (aprovadas pelo Pedro em 2026-12-14: "Sim, pode começar", sobre as propostas)
 
