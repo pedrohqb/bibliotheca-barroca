@@ -43,7 +43,11 @@ ${scripts}
 `;
 
 // Acréscimos de editor posterior (@a): a âncora {aN} vira chamada sobrescrita que leva ao rodapé do trecho, na mesma coluna.
-const chamadas = (html, tid, lg) => html.replace(/\s*\{a(\d+)\}/g, (_, n) => `<sup class="ac"><a href="#${tid}-${lg}-a${n}" id="${tid}-${lg}-c${n}" title="Acréscimo ${n}">a${n}</a></sup>`);
+// Notas do autor (@r): mesmo mecanismo, âncora {rN}, classe própria.
+const chamadas = (html, tid, lg) => html.replace(/\s*\{([ar])(\d+)\}/g, (_, x, n) => x === 'a'
+  ? `<sup class="ac"><a href="#${tid}-${lg}-a${n}" id="${tid}-${lg}-c${n}" title="Acréscimo ${n}">a${n}</a></sup>`
+  : `<sup class="ra"><a href="#${tid}-${lg}-r${n}" id="${tid}-${lg}-cr${n}" title="Nota do autor ${n}">${n}</a></sup>`);
+const rodapeAutor = (lista, tid, lg, gl) => lista.map((a, k) => `<div class="ra" id="${tid}-${lg}-r${k + 1}"><b><a href="#${tid}-${lg}-cr${k + 1}">${k + 1}</a> Nota do autor</b>${formatar(a, gl)}</div>`).join('');
 const rodape = (lista, tid, lg, rot, gl) => lista.map((a, k) => `<div class="ac" id="${tid}-${lg}-a${k + 1}"><b><a href="#${tid}-${lg}-c${k + 1}">a${k + 1}</a> ${esc(rot)}</b>${formatar(a, gl)}</div>`).join('');
 const escrever = (rel, html) => { const f = path.join(SAIDA, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 
@@ -171,15 +175,18 @@ ${grupos(o.capitulos).map(([livro, cs]) => `<h3 class="livro">${esc(livro)}</h3>
     const rotAc = o.meta.acrescimos?.rotulo || 'Acréscimo';
     const nomeOrig = (o.meta.idiomas?.la || 'Original').replace(/\s*\(.*$/, '');
     const temAc = la.trechos.some(t => t.acrescimos.length);
+    const temRa = la.trechos.some(t => t.rodapeAutor.length);
+    const lang = o.meta.lang || 'la';
+    const orig = nomeOrig === 'Latim' ? {} : { orig: nomeOrig.toLowerCase() };
     const linhas = la.trechos.map((t, i) => {
       const p = pt?.trechos[i];
       const num = t.id.slice(1);
-      indice.push({ obra: o.meta.titulo, cap: nomeCap(c), url: `${o.id}/${c.id}.html`, id: t.id, lg: 'la', txt: textoPlano(t.texto) });
-      if (p) indice.push({ obra: o.meta.titulo, cap: nomeCap(c), url: `${o.id}/${c.id}.html`, id: t.id, lg: 'pt', txt: textoPlano(p.texto) });
+      indice.push({ obra: o.meta.titulo, cap: nomeCap(c), url: `${o.id}/${c.id}.html`, id: t.id, lg: 'la', ...orig, txt: textoPlano([t.texto, ...t.rodapeAutor].join(' ')) });
+      if (p) indice.push({ obra: o.meta.titulo, cap: nomeCap(c), url: `${o.id}/${c.id}.html`, id: t.id, lg: 'pt', txt: textoPlano([p.texto, ...p.rodapeAutor].join(' ')) });
       return `<div class="t${t.paragrafo ? ' par' : ''}" id="${t.id}">
 <div class="gut"><a class="n" href="#${t.id}" title="Copiar o link deste trecho">§ ${num}</a>${t.col ? `<a class="c" href="${esc(scan || '#')}" title="Abrir o scan (${REF[o.meta.referencia] || 'col.'} ${esc(refTrecho(o, t.col))})">${REF[o.meta.referencia] || 'col.'} ${esc(refTrecho(o, t.col))}</a>` : ''}</div>
-<div class="la" lang="la"><p>${chamadas(formatar(t.texto, o.glossario), t.id, 'la')}</p>${t.margem.map(m => `<div class="mg">${formatar(m)}</div>`).join('')}${rodape(t.acrescimos, t.id, 'la', rotAc, o.glossario)}</div>
-<div class="pt">${p ? `<p>${chamadas(formatar(p.texto), t.id, 'pt')}</p>${rodape(p.acrescimos, t.id, 'pt', rotAc)}${p.notas.map(n => `<div class="nt"><b>Nota</b>${formatar(n)}</div>`).join('')}` : '<p class="nt">Tradução ainda não feita.</p>'}</div>
+<div class="la" lang="${lang}"><p>${chamadas(formatar(t.texto, o.glossario), t.id, 'la')}</p>${t.margem.map(m => `<div class="mg">${formatar(m)}</div>`).join('')}${rodapeAutor(t.rodapeAutor, t.id, 'la', o.glossario)}${rodape(t.acrescimos, t.id, 'la', rotAc, o.glossario)}</div>
+<div class="pt">${p ? `<p>${chamadas(formatar(p.texto), t.id, 'pt')}</p>${rodapeAutor(p.rodapeAutor, t.id, 'pt')}${rodape(p.acrescimos, t.id, 'pt', rotAc)}${p.notas.map(n => `<div class="nt"><b>Nota</b>${formatar(n)}</div>`).join('')}` : '<p class="nt">Tradução ainda não feita.</p>'}</div>
 </div>`;
     }).join('\n');
     if (c.contraponto) c.contraponto.blocos.filter(b => b.tipo === 'trecho').forEach((b, k) => {
@@ -193,13 +200,14 @@ ${grupos(o.capitulos).map(([livro, cs]) => `<h3 class="livro">${esc(livro)}</h3>
       extra: `<div class="seg ui" role="group" aria-label="Texto exibido">
 <button type="button" data-vista="ambos" aria-pressed="true">${esc(nomeOrig)} e português</button><button type="button" data-vista="la" aria-pressed="false">${esc(nomeOrig)}</button><button type="button" data-vista="pt" aria-pressed="false">Português</button></div>
 <label class="chk ui"><input type="checkbox" id="ver-notas" checked> Notas</label>${temAc ? `
-<label class="chk ui"><input type="checkbox" id="ver-acr" checked> Acréscimos</label>` : ''}
+<label class="chk ui"><input type="checkbox" id="ver-acr" checked> Acréscimos</label>` : ''}${temRa ? `
+<label class="chk ui"><input type="checkbox" id="ver-autor" checked> Notas do autor</label>` : ''}
 <label class="chk ui"><input type="checkbox" id="ver-glos" checked> Glossário</label>`,
       corpo: `<main class="wrap">
 <div class="cab">
 <p class="liv">${esc(o.meta.autor_pt || o.meta.autor)}, <i>${esc(o.meta.titulo)}</i>${la.meta.tomo ? ', tomo ' + esc(la.meta.tomo) : ''} · ${esc(pt?.meta.livro || la.meta.livro || '')}</p>
 <h1>${esc(titulo)}</h1>
-<p class="lat" lang="la">${esc(la.meta.capitulo)}. ${esc(la.meta.titulo)}</p>
+<p class="lat" lang="${lang}">${esc(la.meta.capitulo)}. ${esc(la.meta.titulo)}</p>
 <p class="aviso"><b>${esc(estadoTraducao(c, o).replace(/^./, s => s.toUpperCase()))}.</b> ${pt?.meta.tradutor ? 'Tradução de ' + esc(pt.meta.tradutor) + '. ' : ''}${pt?.meta.processo && limparProcesso(pt.meta.processo) ? esc(limparProcesso(pt.meta.processo)) + '. ' : ''}${historico(o, c)}${la.meta.colunas ? `${['pagina', 'lei'].includes(o.meta.referencia) ? 'Páginas' : 'Colunas'} ${esc(la.meta.colunas)} da edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}` : `Edição de ${esc(b.local_pt || b.local)}, ${esc(la.meta.ano || b.ano)}`}${scan ? `; <a href="${esc(scan)}">ver o scan</a>` : ''}.${c.contraponto ? ' <a href="#contraponto">Ver o contraponto católico</a>.' : ''}</p>
 </div>
 <div class="colhead"><span></span><span class="hla">${esc(nomeOrig)}</span><span class="hpt">Português</span></div>
@@ -207,7 +215,7 @@ ${grupos(o.capitulos).map(([livro, cs]) => `<h3 class="livro">${esc(livro)}</h3>
 ${linhas}
 </div>
 ${contraponto(c)}
-${usados.length ? `<section class="glos"><h2>Glossário deste capítulo</h2><dl>${usados.map(g => `<div><dt lang="la">${esc(g.lema)}<span>${esc(g.pt.join(', '))}</span></dt><dd>${formatar(g.nota)}</dd></div>`).join('')}</dl></section>` : ''}
+${usados.length ? `<section class="glos"><h2>Glossário deste capítulo</h2><dl>${usados.map(g => `<div><dt lang="${lang}">${esc(g.lema)}<span>${esc(g.pt.join(', '))}</span></dt><dd>${formatar(g.nota)}</dd></div>`).join('')}</dl></section>` : ''}
 <nav class="navcap">${ant ? `<a href="${ant.id}.html">← ${esc(nomeCap(ant))}</a>` : '<span></span>'}${prox ? `<a href="${prox.id}.html">${esc(nomeCap(prox))} →</a>` : '<span></span>'}</nav>
 </main>`,
       scripts: `<script type="application/json" id="glossario">${JSON.stringify(o.glossario).replace(/</g, '\\u003c')}</script>

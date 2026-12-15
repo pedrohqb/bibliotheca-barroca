@@ -27,7 +27,7 @@
       const li = document.createElement('li');
       const onde = document.createElement('div');
       onde.className = 'onde';
-      onde.textContent = `${r.obra} · ${r.cap} · § ${r.id.slice(1)} · ${r.lg === 'la' ? 'latim' : 'português'}`;
+      onde.textContent = `${r.obra} · ${r.cap} · § ${r.id.slice(1)} · ${r.lg === 'la' ? (r.orig || 'latim') : 'português'}`;
       const a = document.createElement('a');
       a.href = `${r.url}#${r.id}`;
       a.append(trecho(r.txt, termo));

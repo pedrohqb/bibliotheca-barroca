@@ -15,7 +15,14 @@ for (const o of obras) {
   if (!o.capitulos.length) avisos.push(`${o.id}: nenhum capítulo`);
   const lgs = o.idiomas.filter(l => l !== 'la');
   // Acréscimos (@a): âncoras {a1}…{an} na ordem, uma para cada @a do trecho.
+  // Notas do autor (@r): mesmas regras das âncoras, com {r1}…{rn}.
+  const conferirNotasAutor = (cap, t) => {
+    const nums = ancoras(t.texto, 'r'), n = t.rodapeAutor.length;
+    if (nums.join() !== Array.from({ length: n }, (_, k) => k + 1).join())
+      erros.push(`${rel(cap.arquivo)}:${t.linha}: trecho ${t.id} tem ${n} nota(s) @r, mas as âncoras no texto são [${nums.map(x => '{r' + x + '}').join(' ') || 'nenhuma'}] (esperado {r1}…{r${n}}, na ordem)`);
+  };
   const conferirAcrescimos = (cap, t) => {
+    conferirNotasAutor(cap, t);
     const nums = ancoras(t.texto), n = t.acrescimos.length;
     if (nums.join() !== Array.from({ length: n }, (_, k) => k + 1).join())
       erros.push(`${rel(cap.arquivo)}:${t.linha}: trecho ${t.id} tem ${n} acréscimo(s) @a, mas as âncoras no texto são [${nums.map(x => '{a' + x + '}').join(' ') || 'nenhuma'}] (esperado {a1}…{a${n}}, na ordem)`);
@@ -62,11 +69,14 @@ for (const o of obras) {
         conferirAcrescimos(tr, t);
         if (t.acrescimos.length !== la.trechos[i].acrescimos.length)
           erros.push(`${rel(tr.arquivo)}:${t.linha}: trecho ${t.id} tem ${t.acrescimos.length} acréscimo(s) @a e o latim tem ${la.trechos[i].acrescimos.length}`);
+        if (t.rodapeAutor.length !== la.trechos[i].rodapeAutor.length)
+          erros.push(`${rel(tr.arquivo)}:${t.linha}: trecho ${t.id} tem ${t.rodapeAutor.length} nota(s) @r e o original tem ${la.trechos[i].rodapeAutor.length}`);
       });
       if (lg !== 'pt') continue;
       // Glossário: se o latim do trecho (ou de um acréscimo) usa um termo, a tradução correspondente deve trazer uma das versões fixadas.
       la.trechos.forEach((t, i) => {
-        const pares = [[t.texto, tr.trechos[i].texto, t.id], ...t.acrescimos.map((a, k) => [a, tr.trechos[i].acrescimos[k] || '', `${t.id}, acréscimo a${k + 1}`])];
+        const pares = [[t.texto, tr.trechos[i].texto, t.id], ...t.acrescimos.map((a, k) => [a, tr.trechos[i].acrescimos[k] || '', `${t.id}, acréscimo a${k + 1}`]),
+          ...t.rodapeAutor.map((a, k) => [a, tr.trechos[i].rodapeAutor[k] || '', `${t.id}, nota do autor r${k + 1}`])];
         for (const [lat, trad, onde] of pares) {
           const ptTxt = textoPlano(trad).toLowerCase();
           for (const g of o.glossario) {

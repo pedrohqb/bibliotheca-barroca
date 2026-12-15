@@ -28,6 +28,7 @@
   alternar('ver-notas', 'sem-notas', 'notas');
   alternar('ver-glos', 'sem-glos', 'glos');
   alternar('ver-acr', 'sem-acr', 'acr');
+  alternar('ver-autor', 'sem-autor', 'autor');
 
   // Balão do glossário
   const dadosEl = document.getElementById('glossario');

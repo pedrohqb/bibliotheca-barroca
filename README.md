@@ -46,6 +46,7 @@ Ex qua fide Apostolus exserte pro se ipso dicit: *Gratia Dei sum id quod sum*; �
 
 - `@s5 2A` abre o trecho 5, que começa na coluna 2, seção A da impressão (no arquivo da tradução, só `@s5`);
 - `@m` registra nota marginal da impressão; `@n`, nota do tradutor;
+- `@r` registra nota de rodapé do próprio autor (Savigny, Windscheid): no texto fica a âncora `{r1}`, `{r2}`…, e cada `@r` traz, na ordem, a nota no original ou a tradução dela; original e tradução têm o mesmo número de notas. O idioma do original para o HTML vem de `obra.json` → `lang` (padrão `la`);
 - `@a` registra acréscimo de editor posterior (como os de Brederode na edição de 1610 do Covarrubias): o texto acrescentado sai do corpo do trecho, que guarda no lugar dele a âncora `{a1}`, `{a2}`… (colada à palavra anterior), e cada `@a` traz, na ordem das âncoras, o acréscimo em latim ou a tradução dele; o latim e a tradução têm os mesmos acréscimos, e a obra declara o rótulo em `obra.json` → `acrescimos`;
 - `@p` sozinho numa linha faz o trecho seguinte abrir parágrafo;
 - `*…*` marca itálico (citações).

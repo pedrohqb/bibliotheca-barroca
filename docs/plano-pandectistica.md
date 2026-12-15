@@ -248,23 +248,23 @@ Na VM, como nas outras obras: `~/bibliotheca-fontes/savigny-system/` e `~/biblio
 
 Tamanho: cerca de 4.300 páginas de scan no Savigny e 2.150 no Windscheid, com notas extensas; a contagem de palavras sai do OCR na etapa 0. Lote de sessão sugerido: até 10 mil palavras alemãs, terminando no fim de um §.
 
-## Decisões em aberto (perguntar ao Pedro antes da etapa 0)
+## Decisões (aprovadas pelo Pedro em 2026-12-14: "Sim, pode começar", sobre as propostas)
 
-1. **Notas do autor** (`@r`, acima) e o `lang` do original: aprovar o desenho e escolher o momento (outras sessões produzem no mesmo repositório). Os rótulos do idioma já foram resolvidos.
-2. **Concordância com as traduções no site** (links por §) ou só cotejo interno.
-3. ~~Ordem~~: decidida (ver "Ordem de produção").
-4. **Glossário**: aprovar as formas propostas, sobretudo *Rechtsfähigkeit*, *Handlungsfähigkeit* e *Anspruch*.
-5. **Apêndices de Savigny** (*Beylagen*): entram, na ordem dos volumes (proposta), ou ficam para o fim.
-6. **Windscheid com uma só tradução**: fica `cotejada` com Fadda e Bensa (regra atual) ou, por exceção, recebe também o debate.
-7. ~~Obras novas da ampliação~~: as quatro entram (Pedro, 2026-11-27).
-8. **Edição de base** do *Besitz* (6ª, 1837, ou 7ª, de Rudorff, 1865, com os acréscimos dele em rodapé), do *Beruf* (1828 ou 1814) e da *Culpa in contrahendo* (1861 ou 1881). Sem resposta, valem as propostas do plano (1837, 1828, 1861).
+1. **Notas do autor** (`@r`) e `lang` do original (`obra.json` → `lang: "de"`): aprovados e implementados em `tools/` e `site/` na etapa 0.
+2. **Concordância com as traduções no site**: por ora só cotejo interno.
+3. **Ordem**: ver "Ordem de produção".
+4. **Glossário**: *Rechtsfähigkeit* = capacidade de direito; *Handlungsfähigkeit* = capacidade de agir; *Geschäftsfähigkeit* = capacidade negocial; *Anspruch* = pretensão.
+5. **Apêndices de Savigny** (*Beylagen*): entram, na ordem dos volumes.
+6. **Windscheid**: fica `cotejada` com Fadda e Bensa, sem debate.
+7. **Obras da ampliação**: as quatro entram (Pedro, 2026-11-27).
+8. **Edições de base**: *Besitz* 1837, *Beruf* 1828, *Culpa in contrahendo* 1861.
 
 ## Prompt para retomar em outra sessão
 
 ```text
-Bibliotheca Barroca: Savigny (System des heutigen römischen Rechts) e Windscheid (Lehrbuch des Pandektenrechts), do alemão, com cotejo das traduções históricas. Projeto em estudo.
+Bibliotheca Barroca: Savigny (System des heutigen römischen Rechts) e Windscheid (Lehrbuch des Pandektenrechts), do alemão, com cotejo das traduções históricas. Em preparação (etapa 0 iniciada em 2026-12-14).
 
-Leia antes: CLAUDE.md, CRITERIOS.md, README.md, docs/plano-pandectistica.md e docs/pandectistica/fontes.json. Não crie obras/ para Savigny ou Windscheid nem mexa em tools/ ou site/ sem que eu tenha decidido as questões em aberto do plano.
+Leia antes: CLAUDE.md, CRITERIOS.md, README.md, docs/plano-pandectistica.md e docs/pandectistica/fontes.json. As decisões do plano estão aprovadas; a produção só começa depois da calibração aprovada.
 
 1. Diga em poucas linhas o estado do projeto e quais decisões em aberto ainda dependem de mim.
 2. Faça o que eu pedir ao final desta mensagem, pelo plano.
